@@ -35,7 +35,10 @@
   max-width:19ch;
   margin:15px 0 23px;
   font-size:clamp(2.1rem,3.85vw,3.65rem);
-  line-height:.96;
+  font-family:Sora,Inter,"Segoe UI",Arial,sans-serif;
+  font-weight:700;
+  letter-spacing:-.025em;
+  line-height:1.12;
   text-wrap:balance;
 }
 .home-hero h1 em{color:#ffca98;font-style:normal}

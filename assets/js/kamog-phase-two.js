@@ -259,6 +259,20 @@ for (const reel of document.querySelectorAll('[data-reel]')) {
   controls.hidden = false;
 }
 
+const aboutSubpages = new Map([
+  ['our-process', '/about/our-process'],
+  ['service-areas', '/about/service-areas'],
+  ['faqs', '/about/faqs'],
+  ['faq', '/about/faqs']
+]);
+for (const link of document.querySelectorAll('a[href*="/about#"], a[href*="/about/#"]')) {
+  const url = new URL(link.href);
+  const path = aboutSubpages.get(url.hash.slice(1));
+  if (path && (url.origin === location.origin || url.hostname === 'kamogartistry.com' || url.hostname === 'www.kamogartistry.com')) {
+    link.setAttribute('href', path);
+  }
+}
+
 for (const group of document.querySelectorAll('#site-menu .dialog-nav,.desktop-rail .dialog-nav')) {
   const sections=[...group.querySelectorAll(':scope > details')];
   for (const section of sections) section.addEventListener('toggle',()=>{
