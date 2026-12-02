@@ -39,6 +39,8 @@ const storage={
 };
 const copy={
  fr:{
+ "PPE and Branded Safety Wear in Uganda":"EPI et vêtements de sécurité personnalisés en Ouganda",
+ "Wipeable Wall Planners in Uganda":"Tableaux de planification muraux effaçables en Ouganda",
  "Tell us what you need made":"Parlons de ce que vous souhaitez produire",
  "Send your artwork, quantities and deadline. We’ll help you choose the right production option.":"Envoyez vos fichiers, les quantités et le délai souhaité. Nous vous aiderons à choisir le mode de production adapté.",
  "Get a production quote":"Demander un devis de production",
@@ -80,6 +82,8 @@ const copy={
  'Shop branded apparel, merchandise, event displays, stationery and signage for your business or event.':'Découvrez des vêtements, objets promotionnels, supports événementiels, articles de papeterie et enseignes personnalisés.',
  },
  sw:{
+ "PPE and Branded Safety Wear in Uganda":"Vifaa vya kujikinga na mavazi ya usalama vyenye chapa nchini Uganda",
+ "Wipeable Wall Planners in Uganda":"Mbao za kupanga ratiba za ukutani zinazofutika nchini Uganda",
  "Tell us what you need made":"Tuambie unachohitaji tutengeneze",
  "Send your artwork, quantities and deadline. We’ll help you choose the right production option.":"Tuma michoro yako, idadi ya bidhaa na tarehe ya mwisho. Tutakusaidia kuchagua njia inayofaa ya uzalishaji.",
  "Get a production quote":"Omba makadirio ya gharama za uzalishaji",
@@ -216,6 +220,7 @@ for (const reel of document.querySelectorAll('[data-reel]')) {
   const status = reel.querySelector('.reel-status');
   let position = 0;
   let timer = 0;
+  const interval = Number(reel.dataset.reelInterval) || 6800;
   function show(index) {
     position = (index + slides.length) % slides.length;
     for (const [i, slide] of slides.entries()) {
@@ -235,7 +240,7 @@ for (const reel of document.querySelectorAll('[data-reel]')) {
   function sync() {
     clearInterval(timer);
     if (visible && !reduced.matches && !document.hidden && !reel.querySelector('[data-slide]:focus-visible')) {
-      timer = setInterval(() => show(position + 1), 6800);
+      timer = setInterval(() => show(position + 1), interval);
     }
   }
   function moveBy(step) {
