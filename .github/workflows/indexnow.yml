@@ -1,0 +1,143 @@
+
+name: IndexNow - Production URL Discovery
+
+on:
+  repository_dispatch:
+    types:
+      - vercel.deployment.success
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+
+jobs:
+  submit-indexnow:
+    if: >-
+      github.event.client_payload.environment == 'production' &&
+      github.event.client_payload.git.ref == 'main' &&
+      github.event.client_payload.project.name == 'kamogartistry-website'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      SITE_URL: https://kamogartistry.com
+      INDEXNOW_KEY: 0e9c16a675824164a93150bd748de5d9
+
+    steps:
+      - name: Checkout deployed commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.client_payload.git.sha }}
+          fetch-depth: 0
+
+      - name: Detect changed pages and submit URLs
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import subprocess
+          import urllib.request
+          import urllib.error
+          from html.parser import HTMLParser
+          from urllib.parse import urlparse
+
+          site = os.environ["SITE_URL"]
+          key = os.environ["INDEXNOW_KEY"]
+          key_url = f"{site}/{key}.txt"
+
+          class CanonicalParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.url = None
+                  self.noindex = False
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "link":
+                      if "canonical" in (attrs.get("rel") or "").lower().split():
+                          self.url = attrs.get("href")
+                  if tag == "meta":
+                      if (attrs.get("name") or "").lower() == "robots":
+                          if "noindex" in (attrs.get("content") or "").lower():
+                              self.noindex = True
+
+          def git(*args):
+              return subprocess.check_output(
+                  ["git", *args], text=True
+              )
+
+          changed = git(
+              "diff", "--name-only", "--no-renames",
+              "HEAD^", "HEAD"
+          ).splitlines()
+
+          urls = set()
+
+          for path in changed:
+              if not path.endswith(".html"):
+                  continue
+
+              if path.startswith((".github/", "scripts/", "node_modules/")):
+                  continue
+
+              if os.path.isfile(path):
+                  with open(path, encoding="utf-8") as file:
+                      html = file.read()
+              else:
+                  html = git("show", f"HEAD^:{path}")
+
+              parser = CanonicalParser()
+              parser.feed(html)
+
+              if parser.noindex or not parser.url:
+                  continue
+
+              parsed = urlparse(parser.url)
+
+              if parsed.scheme == "https" and parsed.netloc == "kamogartistry.com":
+                  if not parsed.query and not parsed.fragment:
+                      urls.add(parser.url)
+
+          if not urls:
+              print("No changed canonical HTML pages. Nothing to submit.")
+              raise SystemExit(0)
+
+          with urllib.request.urlopen(key_url, timeout=30) as response:
+              if response.read().decode().strip() != key:
+                  raise RuntimeError("IndexNow verification key mismatch")
+
+          payload = {
+              "host": "kamogartistry.com",
+              "key": key,
+              "keyLocation": key_url,
+              "urlList": sorted(urls)
+          }
+
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  if response.status not in (200, 202):
+                      raise RuntimeError(f"Unexpected status: {response.status}")
+
+                  print(f"IndexNow HTTP status: {response.status}")
+                  print(f"Submitted {len(urls)} changed URLs")
+
+                  for url in sorted(urls):
+                      print(url)
+
+          except urllib.error.HTTPError as error:
+              print(f"IndexNow failed: HTTP {error.code}")
+              print(error.read().decode())
+              raise SystemExit(1)
+          PY
