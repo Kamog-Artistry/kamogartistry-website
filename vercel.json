@@ -727,6 +727,9 @@
   ],
   "buildCommand": "npm run build",
   "functions": {
+    "api/kamog-assistant.js": {
+      "maxDuration": 30
+    },
     "api/support-desk.js": {
       "maxDuration": 60
     }

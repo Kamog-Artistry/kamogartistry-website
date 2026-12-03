@@ -2,3 +2,5 @@
 .message-person{display:flex;align-items:center;gap:7px;margin-bottom:5px;font-size:13px}.message-person img{border-radius:50%;object-fit:cover} .msg>small:last-child{margin:5px 0 0;font-size:10px}
 
 .analytics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.analytics-grid>div{border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-wrap:anywhere}.analytics-grid h3{margin:0;font-size:14px}.analytics-grid p{margin:8px 0}@media(max-width:700px){.analytics-grid{grid-template-columns:1fr}}
+
+.notification-control{display:grid;gap:5px;align-self:stretch;align-content:center}.notification-control small{font-size:11px;line-height:1.4;max-width:200px}.conversation[data-waiting="true"]{border-inline-start:3px solid var(--accent)}

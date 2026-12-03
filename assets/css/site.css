@@ -400,10 +400,19 @@ dialog{border:1px solid var(--rule);padding:0;color:var(--ink);background:var(--
 #project-assistant .ka-support-controls{display:grid;gap:6px;flex:none}
 #project-assistant .ka-human{align-self:start;justify-self:start;min-height:36px;padding:5px 10px;color:var(--ink);background:var(--mist);border:1px solid var(--rule);border-radius:10px;font:inherit;font-size:.78rem;cursor:pointer}
 #project-assistant .ka-human:disabled{opacity:.75;cursor:default}
-#project-assistant .ka-consent{display:flex;align-items:flex-start;flex-wrap:wrap;gap:5px;font-size:.71rem;font-weight:400;line-height:1.4;color:var(--ink);margin:0}
-#project-assistant .ka-consent input{width:16px;height:16px;flex:none;margin:2px 0;accent-color:var(--orange)}
-#project-assistant .ka-consent span{flex:1;min-width:0}
-#project-assistant .ka-consent a{font-size:.71rem;text-decoration:underline}
+#project-assistant .ka-record-notice{display:grid;gap:3px;font-size:.72rem;line-height:1.4;color:var(--muted)}
+#project-assistant .ka-private-chat{justify-self:start;border:0;background:transparent;color:var(--ink);font:inherit;text-decoration:underline;cursor:pointer;padding:4px 0;min-height:28px}
+#project-assistant .ka-send.ka-send-record{width:auto;min-width:76px;max-width:144px;padding:0 10px;border-radius:19px;font:inherit;font-size:.76rem;font-weight:700;line-height:1.15}
+#project-assistant .ka-message-time{display:block;font-size:.65rem;color:var(--muted);margin-top:4px;line-height:1.2}
+#project-assistant .ka-wait-card{flex:none;border:1px solid var(--rule);border-radius:14px;padding:12px;background:var(--mist);color:var(--ink);display:grid;gap:8px}
+#project-assistant .ka-wait-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.85rem}
+#project-assistant .ka-wait-clock{font-variant-numeric:tabular-nums;font-size:.9rem;font-weight:700}
+#project-assistant .ka-wait-availability,#project-assistant .ka-wait-caption{font-size:.76rem;line-height:1.45;margin:0;color:var(--ink)}
+#project-assistant .ka-wait-projects{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:4px;overscroll-behavior-inline:contain}
+#project-assistant .ka-wait-project{flex:0 0 min(175px,75%);scroll-snap-align:start;overflow:hidden;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:.74rem;line-height:1.35}
+#project-assistant .ka-wait-project img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+#project-assistant .ka-wait-project span{display:block;padding:8px}
+#project-assistant .ka-wait-contact{justify-self:start;font-size:.76rem;text-decoration:underline;color:var(--ink)}
 #project-assistant .ka-staff-name{display:block;font-size:.75rem;margin-bottom:3px}
 #project-assistant .ka-row-staff>.ka-assistant-icon{border-radius:50%;object-fit:cover}
 #project-assistant .ka-row-system{justify-content:center}
