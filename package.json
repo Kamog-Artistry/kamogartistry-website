@@ -2,6 +2,11 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/agentic-build.js && node scripts/agentic-test.js",
+    "agentic:build": "node scripts/agentic-build.js",
+    "agentic:test": "node scripts/agentic-test.js",
     "indexnow": "node scripts/indexnow.js"
+  },
+  "dependencies": {
+    "web-push": "3.6.7"
   }
 }

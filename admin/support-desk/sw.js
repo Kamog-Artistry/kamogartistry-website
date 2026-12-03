@@ -1,0 +1,5 @@
+// Notification-only service worker: no fetch handler or public-site caching.
+self.addEventListener('install',()=>self.skipWaiting());
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('push',event=>{let data={};try{data=event.data?.json()||{};}catch{}event.waitUntil(self.registration.showNotification(typeof data.title==='string'?data.title:'K Assistant · New activity',{body:'Sign in to your support desk to view the enquiry.',icon:'/assets/img/assistant/support-icon-192.png',badge:'/assets/img/assistant/support-icon-192.png',tag:'kamog-support',data:{url:'/admin/support-desk'}}));});
+self.addEventListener('notificationclick',event=>{event.notification.close();event.waitUntil((async()=>{const all=await self.clients.matchAll({type:'window',includeUncontrolled:true});const existing=all.find(c=>new URL(c.url).pathname.replace(/\/$/,'')==='/admin/support-desk');if(existing){await existing.focus();}else{await self.clients.openWindow('/admin/support-desk');}})());});

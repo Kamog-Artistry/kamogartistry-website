@@ -395,3 +395,20 @@ dialog{border:1px solid var(--rule);padding:0;color:var(--ink);background:var(--
 #project-assistant .ka-chat-status:empty,#project-assistant [hidden]{display:none}
 @media(max-width:600px){#assistant-open{height:48px}#assistant-open .ka-assistant-icon{width:40px;height:40px}#project-assistant{inset:auto 6px max(6px,env(safe-area-inset-bottom)) 6px;width:calc(100% - 12px);height:calc(100dvh - 12px - env(safe-area-inset-bottom));max-height:calc(100dvh - 12px - env(safe-area-inset-bottom));border-radius:16px}#project-assistant .panel-body{padding:10px}#project-assistant .ka-assistant-logo{width:min(100%,190px)}}
 @media(prefers-reduced-motion:no-preference){#assistant-open .ka-assistant-icon{transition:transform .18s ease}#assistant-open:hover .ka-assistant-icon{transform:scale(1.06)}}
+
+/* K Assistant support additions — scoped to the existing interface. */
+#project-assistant .ka-support-controls{display:grid;gap:6px;flex:none}
+#project-assistant .ka-human{align-self:start;justify-self:start;min-height:36px;padding:5px 10px;color:var(--ink);background:var(--mist);border:1px solid var(--rule);border-radius:10px;font:inherit;font-size:.78rem;cursor:pointer}
+#project-assistant .ka-human:disabled{opacity:.75;cursor:default}
+#project-assistant .ka-consent{display:flex;align-items:flex-start;flex-wrap:wrap;gap:5px;font-size:.71rem;font-weight:400;line-height:1.4;color:var(--ink);margin:0}
+#project-assistant .ka-consent input{width:16px;height:16px;flex:none;margin:2px 0;accent-color:var(--orange)}
+#project-assistant .ka-consent span{flex:1;min-width:0}
+#project-assistant .ka-consent a{font-size:.71rem;text-decoration:underline}
+#project-assistant .ka-staff-name{display:block;font-size:.75rem;margin-bottom:3px}
+#project-assistant .ka-row-staff>.ka-assistant-icon{border-radius:50%;object-fit:cover}
+#project-assistant .ka-row-system{justify-content:center}
+#project-assistant .ka-row-system .ka-chat-text{font-size:.75rem;color:var(--muted);text-align:center}
+
+#project-assistant .ka-support-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#project-assistant .ka-support-row a,#project-assistant .ka-delete{font-size:.72rem;color:var(--muted);text-decoration:underline}
+#project-assistant .ka-delete{padding:4px 5px;border:0;background:transparent;cursor:pointer;min-height:32px;font:inherit;font-size:.72rem}
