@@ -1,0 +1,3 @@
+import data from '../assets/data/knowledge.json' with {type:'json'};
+import {tools,execute} from '../assets/js/agentic-core.js';
+export default function handler(req,res){res.setHeader('Cache-Control','no-store');if(req.method!=='GET')return res.status(405).json({error:'GET only'});try{const {tool,...params}=req.query;if(!tool)return res.json({tools:tools.filter(t=>t.name!=="prepare_rfq")});if(tool==='prepare_rfq')return res.status(405).json({error:'Prepare RFQ in the browser; do not put enquiry details in URLs.'});if(params.limit!==undefined)params.limit=Number(params.limit);return res.json({result:execute(tool,params,data)});}catch(e){return res.status(400).json({error:e.message});}}

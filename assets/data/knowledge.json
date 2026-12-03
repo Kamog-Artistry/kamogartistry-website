@@ -1,0 +1,2143 @@
+{
+  "company": {
+    "name": "Kamog Artistry (U) Ltd",
+    "url": "https://kamogartistry.com/",
+    "id": "https://kamogartistry.com/#organization",
+    "description": "Kamog Artistry (U) Ltd is a Kampala-based branding, graphic design, printing and signage company offering logo design, brand strategy, company profiles, brochures, commercial printing, large format printing, branded stationery, custom merchandise, event branding, outdoor advertising, vehicle branding, shop branding, office branding and installation support across Kampala, Wakiso, Mukono and Uganda.",
+    "email": "info@kamogartistry.com",
+    "telephone": "+256775251445",
+    "whatsapp": "https://wa.me/256775251445",
+    "contactUrl": "https://kamogartistry.com/contact",
+    "rfqUrl": "https://kamogartistry.com/contact/request-quotation",
+    "complianceUrl": "https://kamogartistry.com/compliance",
+    "corporateProfileUrl": "https://kamogartistry.com/corporate-profile",
+    "areaServed": "Uganda",
+    "location": "Kampala, Uganda"
+  },
+  "services": [
+    {
+      "url": "https://kamogartistry.com/services/branded-stationery-uganda",
+      "name": "Branded Stationery",
+      "description": "Letterheads, envelopes and invoice books",
+      "category": "branded-stationery-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branded-stationery-uganda/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "branded-stationery-uganda"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala",
+      "name": "Branding Kampala",
+      "lastmod": "2026-05-04",
+      "category": "branding-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-guidelines-design-kampala",
+      "name": "Brand Guidelines",
+      "description": "Practical brand manuals covering logo use, colours and typography.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-rollout-management-kampala",
+      "name": "Brand Rollout Management",
+      "description": "Consistent brand application across print, signage and other touchpoints.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-strategy-consulting-kampala",
+      "name": "Brand Strategy Consulting",
+      "description": "Positioning and audience direction to guide your visual identity.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/corporate-brand-identity-design-kampala",
+      "name": "Corporate Brand Identity Design",
+      "description": "A coordinated logo, colour and typography system for your organisation.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/event-branding-design-kampala",
+      "name": "Event Branding Design",
+      "description": "Clear event visuals for backdrops, banners and related materials.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/logo-design-kampala",
+      "name": "Logo Design",
+      "description": "Professional, production-ready logos for your business or organisation.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/packaging-design-kampala",
+      "name": "Packaging Design",
+      "description": "Print-ready packaging for boxes, pouches, sleeves and cartons.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "branding-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/product-label-design-kampala",
+      "name": "Product Label Design",
+      "description": "Print-ready labels for bottles, jars, containers and pouches.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/rebranding-services-kampala",
+      "name": "Rebranding Services",
+      "description": "Refresh your logo, identity system and rollout materials.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/sme-brand-development-kampala",
+      "name": "SME Brand Development",
+      "description": "Refine your logo and identity system as your business grows.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/social-media-brand-design-kampala",
+      "name": "Social Media Brand Design",
+      "description": "Consistent templates for posts, stories and social ads.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/startup-branding-packages-kampala",
+      "name": "Startup Branding Packages",
+      "description": "A launch-ready logo and starter identity system.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda",
+      "name": "Equip a team",
+      "category": "custom-merchandise-uganda"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-apparel-uganda",
+      "name": "Branded Apparel",
+      "description": "T-shirts, polos, caps, aprons and workwear with your branding.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-drinkware-uganda",
+      "name": "Branded Drinkware",
+      "description": "Mugs, water bottles and flasks for staff and client gifts.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-gift-boxes-packaging-uganda",
+      "name": "Branded Gift Boxes & Packaging",
+      "description": "Gift boxes, inserts and presentation packaging.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/conference-giveaways-uganda",
+      "name": "Conference Giveaways",
+      "description": "Delegate packs, workshop kits and branded lanyards.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/corporate-gifts-uganda",
+      "name": "Corporate Gifts",
+      "description": "Staff appreciation gifts, client handovers and executive sets.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/ngo-campaign-merchandise-uganda",
+      "name": "Campaign Merchandise",
+      "description": "Branded T-shirts for outreach, awareness campaigns and field teams.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "custom-merchandise-uganda"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/promotional-items-uganda",
+      "name": "Promotional Items",
+      "description": "Hard-cover notebooks with UV printing, plus pens, keyholders, lanyards and branded bags.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/event-branding-kampala",
+      "name": "Event Branding",
+      "description": "Backdrops, stage branding and step and repeat walls",
+      "category": "event-branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/event-branding-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "event-branding-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala",
+      "name": "Brand identity & graphic design",
+      "category": "graphic-design-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/brand-template-design-kampala",
+      "name": "Brand Template Design",
+      "description": "Editable proposal, report and presentation templates.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/brochure-design-kampala",
+      "name": "Brochure Design",
+      "description": "Sales, company and campaign brochures prepared for print or sharing.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/business-proposal-design-kampala",
+      "name": "Business Proposal Design",
+      "description": "Structured layouts for tenders, bids, investor and donor proposals.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/catalog-design-kampala",
+      "name": "Catalog Design",
+      "description": "Product and editorial catalogues organised for easy browsing.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/company-profile-design-kampala",
+      "name": "Company Profile Design",
+      "description": "Company profiles for tenders, partnerships and client introductions.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/design-retainer-kampala",
+      "name": "Design Retainer",
+      "description": "Ongoing design support for recurring weekly business needs.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/flyer-design-kampala",
+      "name": "Flyer Design",
+      "description": "Quick-read flyers for promotions, events and launches.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/menu-design-kampala",
+      "name": "Menu Design",
+      "description": "Readable restaurant menus for cafes, bars and hotels.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/poster-design-kampala",
+      "name": "Poster Design",
+      "description": "Campaign posters designed for clear, quick visibility.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/presentation-design-kampala",
+      "name": "Presentation Design",
+      "description": "Pitch, investor and boardroom presentations with a clear story.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "graphic-design-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/print-ready-artwork-kampala",
+      "name": "Print-Ready Artwork",
+      "description": "File preparation, bleed and margin checks before production.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/report-design-kampala",
+      "name": "Report Design",
+      "description": "Annual, donor and impact reports with clear information hierarchy.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/materials-and-finishing-options-uganda",
+      "name": "Materials & Finishing Options",
+      "description": "Designed and produced to fit your brief, quantity and deadline.",
+      "category": "materials-and-finishing-options-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/outdoor-advertising-kampala",
+      "name": "Outdoor Advertising",
+      "description": "Billboards, banners and street branding",
+      "category": "outdoor-advertising-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala",
+      "name": "Print a company profile",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/banner-printing-kampala",
+      "name": "Banner Printing",
+      "description": "PVC, Panaflex and blockout or greyback banners.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/banner-printing-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/book-printing-kampala",
+      "name": "Book Printing",
+      "description": "Paperback books, booklets, manuals, workbooks and duplicate business books.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/brochure-printing-kampala",
+      "name": "Brochure Printing",
+      "description": "Tri-fold and bi-fold brochures for sales and company information.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/brochure-printing-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/business-card-printing-kampala",
+      "name": "Business Card Printing",
+      "description": "Business cards with clean matte or gloss finishing.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/business-card-printing-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/calendar-printing-kampala",
+      "name": "Calendar Printing",
+      "description": "Custom wall and desk calendars for business promotion.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/catalog-printing-kampala",
+      "name": "Catalog Printing",
+      "description": "Product catalogues, company catalogues and price lists.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/digital-printing-kampala",
+      "name": "Digital Printing",
+      "description": "Short-run flyers, brochures and other business print.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/flyer-printing-kampala",
+      "name": "Flyer Printing",
+      "description": "A6 and A5 flyers and leaflets for promotions and events.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/flyer-printing-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/large-format-printing-kampala",
+      "name": "Large Format Printing",
+      "description": "Banners, Panaflex displays and event backdrops.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/magazine-printing-kampala",
+      "name": "Magazine Printing",
+      "description": "Corporate, school and community magazines.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/offset-printing-kampala",
+      "name": "Offset Printing",
+      "description": "Consistent colour for higher-volume brochures and catalogues.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/poster-printing-kampala",
+      "name": "Poster Printing",
+      "description": "Poster printing in A0, A1 and A2 sizes.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/pricing",
+      "name": "Pricing",
+      "lastmod": "2026-05-04",
+      "category": "printing-services-kampala"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/print-finishing-services-kampala",
+      "name": "Print Finishing",
+      "description": "Lamination, spot UV and other finishing options.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/sticker-printing-kampala",
+      "name": "Sticker Printing",
+      "description": "Vinyl stickers and clear labels for products and campaigns.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/signage-and-branding-kampala",
+      "name": "Signage & Branding",
+      "description": "3D signs, acrylic signs and LED signage",
+      "category": "signage-and-branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/vehicle-branding-kampala",
+      "name": "Vehicle Branding",
+      "description": "Car wraps, fleet graphics and decals",
+      "category": "vehicle-branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/web-design-uganda",
+      "name": "Web Design",
+      "description": "Kamog Artistry builds SEO-ready business websites and company websites",
+      "category": "web-design-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/wipeable-wall-planners-uganda",
+      "name": "Wipeable Wall Planners",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Custom layouts with dry-erase laminate and PVC board backing."
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/ppe-safety-wear-uganda",
+      "name": "PPE Safety Wear",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Reflective overalls, vests and gumboots with optional branding."
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/produce-crate-branding-uganda",
+      "name": "Produce Crate Branding",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Branded produce crates for field supply and distribution."
+    }
+  ],
+  "projects": [
+    {
+      "url": "https://kamogartistry.com/portfolio/ability-pharmacy",
+      "name": "Ability Pharmacy",
+      "lastmod": "2026-03-15"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/abundance-herbal-products",
+      "name": "Abundance Herbal Products",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/all-parents-primary-school-vehicle-branding-mubende",
+      "name": "All Parents Primary School Vehicle Branding Mubende",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/birdc-photo-frames-kololo-nrm",
+      "name": "BIRDC — Photo Frames, Kololo NRM Campaign",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/blue-crane-renewable-energy-company-profile-design",
+      "name": "Blue Crane Renewable Energy Company Profile Design",
+      "lastmod": "2026-03-15"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies",
+      "name": "Branding and Print for Chester Zoo’s Uganda Team",
+      "description": "Land Cruiser vehicle branding, custom stationery, travel logbooks and framed wall planners for Chester Zoo’s Uganda conservation team, produced in Kampala.",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/05-pangolin-cover-print-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/07-fitted-covers-rear-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/04-thumb-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/05-a5-petty-cash-book-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/07-travel-logbook-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/09-annual-planner-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/10-monthly-planner-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/11-duplicate-inserts-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/01-hero-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/02-og-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/03-schema-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/04-thumb-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/12-logo-transfer-prep-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/15-door-logo-fitting-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/20-branded-cruiser-side-chester-zoo-kamog-artistry-u-ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners",
+      "name": "Custom Stationery and Wall Planners",
+      "description": "Custom petty cash voucher books, goods received notes, vehicle travel logbooks and reusable framed planners for Chester Zoo’s Uganda conservation team.",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/05-pangolin-cover-print-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/01-hero-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/02-og-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/03-schema-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/05-a5-petty-cash-book-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/06-a6-petty-cash-book-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/07-travel-logbook-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/08-grn-book-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/09-annual-planner-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/10-monthly-planner-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/11-duplicate-inserts-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/12-annual-planner-mockup-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/13-grn-cover-mockup-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/14-monthly-planner-mockup-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/15-voucher-book-mockup-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/16-logbook-mockup-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/04-thumb-vehicle-chester-zoo-kamog-artistry-u-ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding",
+      "name": "Land Cruiser Vehicle Branding in Kampala",
+      "description": "Land Cruiser vinyl branding for Chester Zoo Uganda, from body-panel measurement and UK artwork adaptation to cut-vinyl preparation and fitting in Kampala.",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/05-pangolin-cover-print-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/04-thumb-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/01-hero-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/02-og-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/03-schema-vehicle-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/05-cruiser-before-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/06-panel-measuring-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/07-teal-respray-prep-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/08-body-before-decals-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/09-masked-body-side-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/10-rear-body-prep-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/11-garage-respray-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/12-logo-transfer-prep-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/13-vinyl-weeding-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/14-transfer-preparation-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/15-door-logo-fitting-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/16-logo-pattern-fitting-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/17-fender-vinyl-detail-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/18-side-pattern-fitting-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/19-panel-alignment-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/20-branded-cruiser-side-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/21-front-reassembly-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/22-milo-front-rear-design-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/23-milo-left-side-design-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/24-milo-right-side-design-chester-zoo-kamog-artistry-u-ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/spare-wheel-cover-branding",
+      "name": "Pangolin Spare Wheel Cover Branding",
+      "description": "Pangolin artwork and yellow Chester Zoo Uganda branding adapted for spare wheel cover printing, with print-detail and fitted-cover photographs.",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/05-pangolin-cover-print-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/06-fitted-cover-detail-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/07-fitted-covers-rear-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/covers/08-pangolin-artwork-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/04-thumb-stationery-chester-zoo-kamog-artistry-u-ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/04-thumb-vehicle-chester-zoo-kamog-artistry-u-ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/create-and-cook-competition",
+      "name": "Create And Cook Competition",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro",
+      "name": "Equinox Restaurant Menu Design Kisasi Kulambiro",
+      "lastmod": "2026-07-02"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro/digital-menu",
+      "name": "Digital Menu",
+      "lastmod": "2026-07-02"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/exam-gifts",
+      "name": "Exam Gifts",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo",
+      "name": "Feliz Tropical Safaris event branding",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage",
+      "name": "Goodwill Ceramics"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing",
+      "name": "Fabrication Finishing"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation",
+      "name": "Goodwill & Crown Crane signage rollout"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing",
+      "name": "Large Format Printing"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard",
+      "name": "Goodwill’s Nakasero rooftop billboard"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda",
+      "name": "Wenzo Fresh branded supplies for Îles de Paix",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/01_hero_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/02_og_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/03_schema_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/04_thumbnail_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/09_multihead_embroidery_wenzo_fresh_overall_front_logos_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/04_thumbnail_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/09_durable_wenzo_fresh_logo_closeup_on_pvc_gumboot_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/04_thumbnail_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/07_completed_green_white_wenzo_fresh_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/04_thumbnail_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/06_wenzo_fresh_produce_crate_branding_in_progress_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/04_thumbnail_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear",
+      "name": "Branded Apparel Workwear",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/01_hero_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/02_og_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/03_schema_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/05_premium_green_apron_before_logo_embroidery_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/06_large_wenzo_fresh_logo_embroidery_on_premium_green_apron_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/07_completed_green_reflective_field_overalls_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/08_green_reflective_overalls_tailoring_and_construction_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/09_multihead_embroidery_wenzo_fresh_overall_front_logos_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/10_finished_wenzo_fresh_front_logo_on_reflective_overall_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/11_packed_wenzo_fresh_reflective_overalls_ready_for_dispatch_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/12_polo_back_slogan_embroidery_purely_fresh_naturally_healthy_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/13_completed_wenzo_fresh_polo_back_slogan_embroidery_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/14_completed_black_white_wenzo_fresh_polo_front_logos_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/15_dtf_pattern_heat_application_on_wenzo_fresh_polos_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/16_completed_premium_wenzo_fresh_polos_embroidery_dtf_pattern_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/17_folded_wenzo_fresh_polo_shirts_ready_for_handover_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/04_thumbnail_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/04_thumbnail_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-packaging",
+      "name": "Branded Packaging",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/01_hero_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/02_og_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/03_schema_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/05_completed_green_wenzo_fresh_non_woven_bag_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/06_completed_white_wenzo_fresh_non_woven_bag_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/07_completed_green_white_wenzo_fresh_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/08_stacked_green_wenzo_fresh_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/09_stacked_green_white_non_woven_bags_at_heat_press_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/10_bundled_wenzo_fresh_non_woven_bags_packed_for_dispatch_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/04_thumbnail_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/04_thumbnail_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/produce-crates-field-logistics",
+      "name": "Produce Crates Field Logistics",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/04_thumbnail_idp_wenzo_fresh_branded_apparel_workwear_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/01_hero_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/02_og_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/03_schema_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/05_bulk_red_green_ventilated_produce_crates_in_store_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/06_wenzo_fresh_produce_crate_branding_in_progress_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/07_wenzo_fresh_logo_closeup_on_red_produce_crate_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/08_stacking_bundling_produce_crates_for_transport_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/09_loading_branded_produce_crates_for_delivery_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/04_thumbnail_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/product-identification-decals",
+      "name": "Product Identification Decals",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/04_thumbnail_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/04_thumbnail_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/01_hero_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/02_og_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/03_schema_idp_wenzo_fresh_uv_transfer_logo_decals_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/05_white_background_wenzo_fresh_uv_transfer_decals_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/05-Branding-and-Product-Identification/06_white_dark_green_wenzo_fresh_uv_transfer_decal_variants_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe",
+      "name": "Protective Footwear Field Ppe",
+      "images": [
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/01_hero_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/02_og_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/03_schema_idp_wenzo_fresh_branded_pvc_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/05_rida_green_pvc_gumboot_sample_for_physical_review_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/06_tanko_green_yellow_sole_gumboot_sample_for_review_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/07_boxed_tanko_gumboot_sample_with_size_label_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/08_approved_green_pvc_gumboots_before_branding_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/09_durable_wenzo_fresh_logo_closeup_on_pvc_gumboot_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/10_completed_wenzo_fresh_branded_field_gumboots_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/04_thumbnail_idp_wenzo_fresh_branded_non_woven_bags_kamog_artistry_u_ltd.webp",
+        "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/04_thumbnail_idp_wenzo_fresh_branded_produce_crates_kamog_artistry_u_ltd.webp"
+      ]
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/kiosa",
+      "name": "Kiosa",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/liberation-community-finance-snapper-frames-teardrops-supply",
+      "name": "Liberation Community Finance Snapper Frames Teardrops Supply",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/masakaki-engineering-company-branding-jinja",
+      "name": "Masakaki Engineering Company Branding Jinja",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/mobile-money-branding",
+      "name": "Mobile Money Branding",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/modva-updf-spouses-desk",
+      "name": "MODVA — UPDF Spouses Desk",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/motion-graphics",
+      "name": "Motion Graphics",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/mountains-of-the-moon-tourism",
+      "name": "Mountains Of The Moon Tourism",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/papan-ssd-company-profile-calendars-business-cards-south-sudan",
+      "name": "PAPAN SSD — Company Profile, Calendars & Cards",
+      "lastmod": "2026-03-27"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/rbm-partnership-end-malaria-ministry-health-uganda-event-branding-kampala",
+      "name": "RBM Partnership to End Malaria",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/rokastars-film-productions",
+      "name": "Rokastars Film Productions",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/sbl-intel-systems",
+      "name": "SBL Intel Systems (U) Ltd",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/sme-branding-showcase",
+      "name": "Sme Branding Showcase",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/social-media-designs",
+      "name": "Social Media Designs",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/tooke-birdc-uma-2025",
+      "name": "TOOKE / BIRDC — UMA 2025",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/tooke-run-2026-event-branding-bushenyi",
+      "name": "Tooke Run event branding",
+      "lastmod": "2026-06-23"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/traditional-painting",
+      "name": "Traditional Painting",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/voltech-branding",
+      "name": "Voltech Engineering — Rebrand & Office Branding",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/waka-waka-movie-screening-tour-branding-kampala",
+      "name": "Waka Waka Movie Screening Tour Branding",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/yabx-christmas-package",
+      "name": "YABX — Corporate Christmas Gift Package",
+      "lastmod": "2026-03-15"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/framed-monthly-planner",
+      "name": "Chester Zoo Uganda framed monthly planner",
+      "description": "A short workshop view shows the Chester Zoo Uganda monthly planning grid in its silver frame.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/10-monthly-planner-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/02-monthly-planner-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 1
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/goods-received-note-printing",
+      "name": "Printed Chester Zoo Uganda goods received notes",
+      "description": "A short vertical clip shows the Chester Zoo Uganda goods received note header and ruled item table.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/08-grn-book-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/01-grn-interior-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 1
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/stationery-duplicate-inserts-printing",
+      "name": "Chester Zoo Uganda stationery inserts in production",
+      "description": "Printed GRN pages and petty cash vouchers are shown with pale-yellow duplicate inserts during stationery production.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/11-duplicate-inserts-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/stationery/03-stationery-printing-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 11
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/branded-land-cruiser-garage-reassembly",
+      "name": "Reassembling the branded Land Cruiser",
+      "description": "The garage team refits the front of the Land Cruiser with the Chester Zoo Uganda side graphics already in place.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/21-front-reassembly-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/05-vehicle-reassembly-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 34
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/door-logo-vinyl-application",
+      "name": "Applying the Chester Zoo Uganda door logo",
+      "description": "An installer smooths the vinyl beside the yellow Chester Zoo Uganda logo on the teal Land Cruiser door.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/15-door-logo-fitting-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/07-door-logo-fitting-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 21
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/front-body-snorkel-refitting",
+      "name": "Front body and snorkel refitting after branding",
+      "description": "Close-up garage footage shows work around the Land Cruiser snorkel and front body panels after the graphics were fitted.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/17-fender-vinyl-detail-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/01-front-snorkel-refit-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 14
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/land-cruiser-branding-walkaround",
+      "name": "Chester Zoo Land Cruiser branding walkaround",
+      "description": "A close walkaround shows the yellow Chester Zoo Uganda logo and pale graphic pattern on the Land Cruiser’s teal body.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/17-fender-vinyl-detail-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/06-branding-walkaround-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 53
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/land-cruiser-garage-respray",
+      "name": "Land Cruiser respray at Joseph’s garage",
+      "description": "The Land Cruiser is sprayed at Joseph’s garage during preparation for the Chester Zoo Uganda vehicle graphics.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/11-garage-respray-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/04-garage-respray-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 7
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/teal-bodywork-before-branding",
+      "name": "Land Cruiser bodywork before branding",
+      "description": "A garage walkaround shows the teal Land Cruiser body, masked windows and prepared panels before the Chester Zoo graphics were applied.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/09-masked-body-side-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/03-body-before-graphics-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 49
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/vehicle-graphics-after-decal-transfer",
+      "name": "Land Cruiser graphics after decal transfer",
+      "description": "A garage walkaround follows the Chester Zoo Uganda graphics across the rear, side and front panels after vinyl transfer.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/20-branded-cruiser-side-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/08-after-decal-transfer-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 79
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/vinyl-logo-plotter-cutting",
+      "name": "Cutting Chester Zoo Uganda logo vinyl",
+      "description": "A vinyl plotter cuts the yellow Chester Zoo Uganda logo from a roll before weeding and transfer-tape preparation.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/12-logo-transfer-prep-chester-zoo-kamog-artistry-u-ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/vehicle/02-logo-vinyl-cutting-chester-zoo-kamog-artistry-u-ltd.mp4",
+      "durationSeconds": 17
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo/watch/event-backdrop-printing-the-lawns-kololo",
+      "name": "3 m × 2.4 m Feliz Tropical Safaris Event Backdrop Printing in Kampala",
+      "description": "An 8.5-second portrait video showing the large-format printer producing the Feliz Tropical Safaris tourism event backdrop before delivery and installation at The Lawns, Kololo.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo/14_feliz-tropical-safaris-event-backdrop-large-format-printing-kampala_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/img/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo/01_feliz-tropical-safaris-event-backdrop-printing-the-lawns-kololo_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 9,
+      "uploadDate": "2026-07-28T18:48:49+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/aluminium-frame-fastening",
+      "name": "Goodwill signage aluminium-frame fastening in Kampala",
+      "description": "Production footage of aluminium edging being fastened to stretched Goodwill framed PVC hardware signage in Kampala.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/12_goodwill-signage-aluminium-frame-drilling-fastening_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/goodwill-signage-aluminium-frame-fastening_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 8,
+      "uploadDate": "2026-08-08T19:30:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/completed-framed-hardware-signage",
+      "name": "Completed Goodwill and Crown Crane framed hardware signage walkthrough",
+      "description": "Workshop walkthrough of completed Goodwill and Crown Crane framed PVC signs after fabrication, stretching and aluminium finishing.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/14_goodwill-completed-framed-pvc-signage-ready-for-dispatch_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/goodwill-completed-framed-hardware-signage-inside-workshop-walkthrough_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 29,
+      "uploadDate": "2026-08-08T19:30:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/framed-pvc-signage-ready-for-dispatch",
+      "name": "Goodwill framed PVC hardware signage ready for dispatch",
+      "description": "Outside walkthrough of completed Goodwill and Crown Crane framed PVC signage after workshop production and before field installation.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/16_goodwill-completed-aluminium-framed-pvc-signage_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/goodwill-framed-pvc-signage-outside-ready-for-dispatch-walkthrough_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 42,
+      "uploadDate": "2026-08-08T19:30:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/printed-vinyl-stickers",
+      "name": "Goodwill hardware-shop vinyl graphics production in Kampala",
+      "description": "Production footage of printed Goodwill adhesive graphics prepared for specified hardware-shop front and glass branding applications.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/17_goodwill-printed-vinyl-shopfront-graphics_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/goodwill-hardware-shop-vinyl-sticker-production_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 18,
+      "uploadDate": "2026-08-08T19:30:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation/watch/framed-signage-route-dispatch",
+      "name": "Goodwill framed hardware signage route dispatch",
+      "description": "A completed Goodwill framed sign moving from the Kampala workshop dispatch line into route deployment.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/field-installation/002_goodwill-framed-hardware-signage-route-sorting_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/field-installation/goodwill-framed-hardware-signage-route-dispatch_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 4,
+      "uploadDate": "2026-08-19T08:00:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation/watch/kisenka-cheap-general-hardware-signage-installation",
+      "name": "Kisekka Cheap General Hardware signage installation",
+      "description": "A field walkthrough of the completed Goodwill and Crown Crane framed signs across Kisekka Cheap General Hardware in Kansanga.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/field-installation/015_goodwill-kisekka-cheap-general-hardware-signage-installation_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/field-installation/goodwill-crown-crane-kisenka-cheap-general-hardware-signage-installation_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 27,
+      "uploadDate": "2026-08-19T08:00:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/watch/goodwill-crown-crane-signage-printing",
+      "name": "Goodwill and Crown Crane Hardware Banner Printing in Kampala",
+      "description": "Production footage of a Goodwill and Crown Crane hardware-front banner artwork running through large-format printing in Kampala for the ongoing Central Uganda signage rollout.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/video-poster_goodwill-crown-crane-large-format-printing_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/goodwill-crown-crane-large-format-signage-printing-kampala_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 10,
+      "uploadDate": "2026-08-06T12:44:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/watch/hardware-signage-production",
+      "name": "Goodwill Hardware Banner Printing in Kampala for Central Uganda",
+      "description": "Production footage showing another Goodwill hardware-front banner artwork moving through large-format printing in Kampala for the ongoing Central Uganda signage rollout.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/video-poster_goodwill-hardware-signage-print-production_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/goodwill-hardware-front-signage-printing-central-uganda_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 11,
+      "uploadDate": "2026-08-06T12:44:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/20m-pvc-billboard-rooftop-unfolding",
+      "name": "Unfolding the 20 m × 5 m Goodwill PVC Billboard on the Nakasero Rooftop",
+      "description": "Two team members open and spread the extra-large printed PVC face across the rooftop before it is raised onto the existing structure.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/005_goodwill-20m-billboard-unfolded-across-rooftop_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/goodwill-20m-x-5m-pvc-billboard-rooftop-unfolding_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 59,
+      "uploadDate": "2026-09-28T19:25:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/completed-street-view",
+      "name": "Completed 20 m × 5 m Goodwill Nakasero Rooftop Billboard Street View",
+      "description": "A street-level reveal records the completed billboard above the building and shows the scale achieved across the Nakasero rooftop.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/013_goodwill-extra-large-billboard-street-view-nakasero-kampala_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/goodwill-20m-x-5m-nakasero-billboard-completed-street-view_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 6,
+      "uploadDate": "2026-09-28T19:25:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/lower-edge-spanner-tensioning",
+      "name": "Goodwill Nakasero Billboard Lower-Edge Spanner Tensioning",
+      "description": "The natural sound of spanners accompanies the lower-edge tightening that draws the printed face firmly against the frame.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/009_goodwill-nakasero-billboard-side-view-tensioning_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/goodwill-nakasero-billboard-lower-edge-spanner-tensioning_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 32,
+      "uploadDate": "2026-09-28T19:25:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/ppe-tools-and-team-preparation",
+      "name": "Goodwill Nakasero Billboard PPE, Tools and Team Preparation",
+      "description": "The rooftop team assembled helmets, protective wear, tools and the printed face before the 100 m² installation began.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/002_goodwill-20m-x-5m-printed-billboard-prepared-onsite_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/goodwill-nakasero-billboard-ppe-tools-and-team-preparation_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 12,
+      "uploadDate": "2026-09-28T19:25:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/upper-edge-tensioning",
+      "name": "Goodwill Nakasero Rooftop Billboard Upper-Edge Tensioning",
+      "description": "A team member works high on the right-side support while the billboard’s upper edge is aligned and brought under tension.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/007_goodwill-rooftop-billboard-upper-edge-alignment_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/goodwill-nakasero-rooftop-billboard-upper-edge-tensioning_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 9,
+      "uploadDate": "2026-09-28T19:25:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/embroidered-aprons",
+      "name": "Completed embroidered Wenzo Fresh aprons",
+      "description": "Finished green aprons with the multicolour Wenzo Fresh mark stitched across the front.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/06_large_wenzo_fresh_logo_embroidery_on_premium_green_apron_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/01_completed_premium_green_wenzo_fresh_embroidered_aprons_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 21,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/embroidered-dtf-polos",
+      "name": "Completed Wenzo Fresh embroidered and DTF polos",
+      "description": "The finished polos show how the embroidered mark and heat-applied pattern sit together on the garment.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/16_completed_premium_wenzo_fresh_polos_embroidery_dtf_pattern_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/02_completed_premium_wenzo_fresh_polos_embroidery_dtf_pattern_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 27,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/finished-black-white-polos",
+      "name": "Final Wenzo Fresh branded polo shirts",
+      "description": "The black and white shirts are shown together so the branding can be compared across both colourways.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/17_folded_wenzo_fresh_polo_shirts_ready_for_handover_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/04_final_black_white_wenzo_fresh_polo_shirts_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 31,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/multihead-overall-embroidery",
+      "name": "Wenzo Fresh overall logo embroidery in progress",
+      "description": "A multihead machine stitches the Wenzo Fresh front logo onto green reflective overalls.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/09_multihead_embroidery_wenzo_fresh_overall_front_logos_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/05_multihead_embroidery_wenzo_fresh_overall_front_logos_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 4,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/polo-back-slogan-embroidery",
+      "name": "Wenzo Fresh polo back embroidery in progress",
+      "description": "The machine stitches the polo back slogan, “Purely Fresh, Naturally Healthy.”",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/12_polo_back_slogan_embroidery_purely_fresh_naturally_healthy_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/06_polo_back_slogan_embroidery_in_progress_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 19,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/polo-embroidery-before-dtf",
+      "name": "Wenzo Fresh polos before DTF pattern application",
+      "description": "This production check shows the polos after embroidery and before the DTF pattern was added.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/14_completed_black_white_wenzo_fresh_polo_front_logos_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/01-Branded-Apparel-and-Workwear/03_embroidered_wenzo_fresh_polos_before_dtf_pattern_application_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 42,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-packaging/watch/completed-non-woven-bags-and-supplies",
+      "name": "Completed Wenzo Fresh bags and branded supplies",
+      "description": "The green and white completed bags are shown with other branded supplies from the Wenzo Fresh order.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/07_completed_green_white_wenzo_fresh_non_woven_bags_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/03-Branded-Packaging-Materials/01_completed_wenzo_fresh_non_woven_bags_and_supplies_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 23,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/produce-crates-field-logistics/watch/produce-crate-branding",
+      "name": "Wenzo Fresh produce crate branding in progress",
+      "description": "A team member applies the Wenzo Fresh identity to stacked ventilated produce crates before bundling and loading.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/06_wenzo_fresh_produce_crate_branding_in_progress_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/04-Produce-Handling-and-Field-Logistics/01_wenzo_fresh_produce_crate_branding_in_progress_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 25,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/boxed-tanko-gumboot-sample",
+      "name": "Boxed Tanko gumboot sample",
+      "description": "The boxed Tanko sample shows the boot colour, sole and identifying label before physical review.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/07_boxed_tanko_gumboot_sample_with_size_label_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/02_boxed_tanko_gumboot_sample_for_client_review_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 6,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/gumboot-logo-scrub-test",
+      "name": "Wenzo Fresh gumboot branding durability test",
+      "description": "Detergent is applied over the logo on a green PVC gumboot. The branded area is scrubbed with a brush and rinsed. The logo is still visible in the final close-up.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/09_durable_wenzo_fresh_logo_closeup_on_pvc_gumboot_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/01_branded_pvc_gumboot_scrub_durability_test_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 131,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/tanko-gumboot-sample-packaging",
+      "name": "Packed Tanko gumboot sample",
+      "description": "This second sample view shows the Tanko gumboot and its packaging for identification before submission.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/06_tanko_green_yellow_sole_gumboot_sample_for_review_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/idp-wenzo-fresh-institutional-supply/02-Protective-Footwear-and-Field-PPE/03_tanko_gumboot_sample_packaging_and_identification_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 6,
+      "uploadDate": "2026-11-30"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/completed-school-van-branding-showcase",
+      "name": "Completed School Van Branding Showcase",
+      "description": "Final showcase video of the completed All Parents Primary School Mubende school van branding project by Kamog Artistry (U) Ltd.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/all-parents-primary-school-vehicle-branding-mubende/15_completed_school_van_branding_project_all_parents_primary_school_mubende_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/all-parents-primary-school-vehicle-branding-mubende/completed_school_van_branding_project_all_parents_primary_school_mubende_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 28,
+      "uploadDate": "2025-01-01T00:00:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/rain-challenge-vehicle-branding",
+      "name": "Rain Challenge During Vehicle Branding",
+      "description": "Rain interrupted the All Parents Primary School Mubende vehicle branding installation during the evening work by Kamog Artistry (U) Ltd.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/all-parents-primary-school-vehicle-branding-mubende/07_school_van_branding_vehicle_graphics_application_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/all-parents-primary-school-vehicle-branding-mubende/vehicle_branding_installation_challenge_rain_interruption_project_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 18,
+      "uploadDate": "2025-01-01T00:00:00+03:00"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/school-van-branding-installation-mubende",
+      "name": "School Van Branding Installation in Mubende",
+      "description": "Rear-view graphics installation during the All Parents Primary School Mubende school van branding project by Kamog Artistry (U) Ltd.",
+      "thumbnail": "https://kamogartistry.com/assets/img/portfolio/all-parents-primary-school-vehicle-branding-mubende/11_school_transport_vehicle_branding_rear_view_installation_kamog_artistry_u_ltd.webp",
+      "contentUrl": "https://kamogartistry.com/assets/video/portfolio/all-parents-primary-school-vehicle-branding-mubende/vehicle_branding_installation_applying_rare_view_graphics_night_hours_kamog_artistry_u_ltd.mp4",
+      "durationSeconds": 21,
+      "uploadDate": "2025-01-01T00:00:00+03:00"
+    }
+  ],
+  "materials": [
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/event-branding-design-kampala",
+      "name": "Event Branding Design",
+      "description": "Clear event visuals for backdrops, banners and related materials.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/packaging-design-kampala",
+      "name": "Packaging Design",
+      "description": "Print-ready packaging for boxes, pouches, sleeves and cartons.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/product-label-design-kampala",
+      "name": "Product Label Design",
+      "description": "Print-ready labels for bottles, jars, containers and pouches.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/rebranding-services-kampala",
+      "name": "Rebranding Services",
+      "description": "Refresh your logo, identity system and rollout materials.",
+      "category": "branding-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-drinkware-uganda",
+      "name": "Branded Drinkware",
+      "description": "Mugs, water bottles and flasks for staff and client gifts.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-gift-boxes-packaging-uganda",
+      "name": "Branded Gift Boxes & Packaging",
+      "description": "Gift boxes, inserts and presentation packaging.",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/print-ready-artwork-kampala",
+      "name": "Print-Ready Artwork",
+      "description": "File preparation, bleed and margin checks before production.",
+      "category": "graphic-design-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/materials-and-finishing-options-uganda",
+      "name": "Materials & Finishing Options",
+      "description": "Designed and produced to fit your brief, quantity and deadline.",
+      "category": "materials-and-finishing-options-uganda",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/book-printing-kampala",
+      "name": "Book Printing",
+      "description": "Paperback books, booklets, manuals, workbooks and duplicate business books.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/business-card-printing-kampala",
+      "name": "Business Card Printing",
+      "description": "Business cards with clean matte or gloss finishing.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/print-finishing-services-kampala",
+      "name": "Print Finishing",
+      "description": "Lamination, spot UV and other finishing options.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/sticker-printing-kampala",
+      "name": "Sticker Printing",
+      "description": "Vinyl stickers and clear labels for products and campaigns.",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/wipeable-wall-planners-uganda",
+      "name": "Wipeable Wall Planners",
+      "category": "printing-services-kampala",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Custom layouts with dry-erase laminate and PVC board backing."
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/ppe-safety-wear-uganda",
+      "name": "PPE Safety Wear",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Reflective overalls, vests and gumboots with optional branding."
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/produce-crate-branding-uganda",
+      "name": "Produce Crate Branding",
+      "category": "custom-merchandise-uganda",
+      "sourceUrl": "https://kamogartistry.com/services",
+      "description": "Branded produce crates for field supply and distribution."
+    }
+  ],
+  "compliance": [
+    {
+      "url": "https://kamogartistry.com/compliance",
+      "name": "Compliance documents"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile",
+      "name": "Corporate profile"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kamogartistry.com/blog",
+      "lastmod": "2026-08-02"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/3d-signage-vs-light-boxes-uganda",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/bobby-otto-gentleman-hippo-sculpture-kampala-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/branding-checklist-for-kampala-businesses",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/branding-printing-signage-in-uganda-practical-guide",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/flyer-vs-brochure-printing-kampala",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/goodwill-hardware-signage-production-central-uganda"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/inno-mighty-media-mulinde-innocent-uganda-digital-media",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/print-file-checklist-kampala",
+      "lastmod": "2026-08-02"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/print-file-formats-uganda",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/signage-cost-uganda",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/waka-waka-uganda-film-festival-2026-nominations",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/blog/why-strong-branding-matters-for-movie-premieres-in-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies",
+      "name": "Branding and Print for Chester Zoo’s Uganda Team",
+      "description": "Land Cruiser vehicle branding, custom stationery, travel logbooks and framed wall planners for Chester Zoo’s Uganda conservation team, produced in Kampala."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners",
+      "name": "Custom Stationery and Wall Planners",
+      "description": "Custom petty cash voucher books, goods received notes, vehicle travel logbooks and reusable framed planners for Chester Zoo’s Uganda conservation team."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/framed-monthly-planner",
+      "name": "Chester Zoo Uganda framed monthly planner",
+      "description": "A short workshop view shows the Chester Zoo Uganda monthly planning grid in its silver frame."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/goods-received-note-printing",
+      "name": "Printed Chester Zoo Uganda goods received notes",
+      "description": "A short vertical clip shows the Chester Zoo Uganda goods received note header and ruled item table."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/branded-stationery-planners/watch/stationery-duplicate-inserts-printing",
+      "name": "Chester Zoo Uganda stationery inserts in production",
+      "description": "Printed GRN pages and petty cash vouchers are shown with pale-yellow duplicate inserts during stationery production."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding",
+      "name": "Land Cruiser Vehicle Branding in Kampala",
+      "description": "Land Cruiser vinyl branding for Chester Zoo Uganda, from body-panel measurement and UK artwork adaptation to cut-vinyl preparation and fitting in Kampala."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/branded-land-cruiser-garage-reassembly",
+      "name": "Reassembling the branded Land Cruiser",
+      "description": "The garage team refits the front of the Land Cruiser with the Chester Zoo Uganda side graphics already in place."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/door-logo-vinyl-application",
+      "name": "Applying the Chester Zoo Uganda door logo",
+      "description": "An installer smooths the vinyl beside the yellow Chester Zoo Uganda logo on the teal Land Cruiser door."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/front-body-snorkel-refitting",
+      "name": "Front body and snorkel refitting after branding",
+      "description": "Close-up garage footage shows work around the Land Cruiser snorkel and front body panels after the graphics were fitted."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/land-cruiser-branding-walkaround",
+      "name": "Chester Zoo Land Cruiser branding walkaround",
+      "description": "A close walkaround shows the yellow Chester Zoo Uganda logo and pale graphic pattern on the Land Cruiser’s teal body."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/land-cruiser-garage-respray",
+      "name": "Land Cruiser respray at Joseph’s garage",
+      "description": "The Land Cruiser is sprayed at Joseph’s garage during preparation for the Chester Zoo Uganda vehicle graphics."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/teal-bodywork-before-branding",
+      "name": "Land Cruiser bodywork before branding",
+      "description": "A garage walkaround shows the teal Land Cruiser body, masked windows and prepared panels before the Chester Zoo graphics were applied."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/vehicle-graphics-after-decal-transfer",
+      "name": "Land Cruiser graphics after decal transfer",
+      "description": "A garage walkaround follows the Chester Zoo Uganda graphics across the rear, side and front panels after vinyl transfer."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/land-cruiser-vehicle-branding/watch/vinyl-logo-plotter-cutting",
+      "name": "Cutting Chester Zoo Uganda logo vinyl",
+      "description": "A vinyl plotter cuts the yellow Chester Zoo Uganda logo from a roll before weeding and transfer-tape preparation."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/chester-zoo-uganda-vehicle-branding-stationery-supplies/spare-wheel-cover-branding",
+      "name": "Pangolin Spare Wheel Cover Branding",
+      "description": "Pangolin artwork and yellow Chester Zoo Uganda branding adapted for spare wheel cover printing, with print-detail and fitted-cover photographs."
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/embroidered-aprons"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/embroidered-dtf-polos"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/finished-black-white-polos"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/multihead-overall-embroidery"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/polo-back-slogan-embroidery"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-apparel-workwear/watch/polo-embroidery-before-dtf"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-packaging"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/branded-packaging/watch/completed-non-woven-bags-and-supplies"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/produce-crates-field-logistics"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/produce-crates-field-logistics/watch/produce-crate-branding"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/product-identification-decals"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/boxed-tanko-gumboot-sample"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/gumboot-logo-scrub-test"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/idp-wenzo-fresh-institutional-supply-field-branding-uganda/protective-footwear-field-ppe/watch/tanko-gumboot-sample-packaging"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/brand-template-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/brochure-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/business-proposal-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/catalog-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/company-profile-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/design-retainer-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/flyer-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/menu-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/poster-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/presentation-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/print-ready-artwork-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/report-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio",
+      "lastmod": "2026-08-02"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/ability-pharmacy",
+      "lastmod": "2026-03-15"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/abundance-herbal-products",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/all-parents-primary-school-vehicle-branding-mubende",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/birdc-photo-frames-kololo-nrm",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/blue-crane-renewable-energy-company-profile-design",
+      "lastmod": "2026-03-15"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/create-and-cook-competition",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro",
+      "lastmod": "2026-07-02"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro/digital-menu",
+      "lastmod": "2026-07-02"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/exam-gifts",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/kiosa",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/liberation-community-finance-snapper-frames-teardrops-supply",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/masakaki-engineering-company-branding-jinja",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/mobile-money-branding",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/modva-updf-spouses-desk",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/motion-graphics",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/mountains-of-the-moon-tourism",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/papan-ssd-company-profile-calendars-business-cards-south-sudan",
+      "lastmod": "2026-03-27"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/rbm-partnership-end-malaria-ministry-health-uganda-event-branding-kampala",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/rokastars-film-productions",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/sbl-intel-systems",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/sme-branding-showcase",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/social-media-designs",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/tooke-birdc-uma-2025",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/tooke-run-2026-event-branding-bushenyi",
+      "lastmod": "2026-06-23"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/traditional-painting",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/voltech-branding",
+      "lastmod": "2026-03-01"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/waka-waka-movie-screening-tour-branding-kampala",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/yabx-christmas-package",
+      "lastmod": "2026-03-15"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/feliz-tropical-safaris-international-tourism-event-branding-kololo/watch/event-backdrop-printing-the-lawns-kololo",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/aluminium-frame-fastening"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/completed-framed-hardware-signage"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/framed-pvc-signage-ready-for-dispatch"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/fabrication-finishing/watch/printed-vinyl-stickers"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation/watch/framed-signage-route-dispatch"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/field-installation/watch/kisenka-cheap-general-hardware-signage-installation"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/watch/goodwill-crown-crane-signage-printing"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/large-format-printing/watch/hardware-signage-production"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/20m-pvc-billboard-rooftop-unfolding"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/completed-street-view"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/lower-edge-spanner-tensioning"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/ppe-tools-and-team-preparation"
+    },
+    {
+      "url": "https://kamogartistry.com/portfolio/goodwill-ceramics-hardware-signage/nakasero-rooftop-billboard/watch/upper-edge-tensioning"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/completed-school-van-branding-showcase",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/rain-challenge-vehicle-branding",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende/school-van-branding-installation-mubende",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/",
+      "lastmod": "2026-07-29",
+      "name": "Branding, Graphic Design, Printing & Signage Company in Kampala, Uganda",
+      "description": "Kamog Artistry (U) Ltd is a Kampala-based branding, graphic design, printing and signage company offering logo design, brand strategy, company profiles, brochures, commercial printing, large format printing, branded stationery, custom merchandise, event branding, outdoor advertising, vehicle branding, shop branding, office branding and installation support across Kampala, Wakiso, Mukono and Uganda."
+    },
+    {
+      "url": "https://kamogartistry.com/about",
+      "lastmod": "2026-08-01"
+    },
+    {
+      "url": "https://kamogartistry.com/about/faqs"
+    },
+    {
+      "url": "https://kamogartistry.com/about/our-process"
+    },
+    {
+      "url": "https://kamogartistry.com/about/service-areas"
+    },
+    {
+      "url": "https://kamogartistry.com/assets/docs/kamog-artistry-capability-statement-2026.pdf"
+    },
+    {
+      "url": "https://kamogartistry.com/clients"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/bank-details-bank-reference-request",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/company-documents",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/document-request",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/kyc-director-documents-request",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/procurement-pack-request",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/secure-document-sharing-policy",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/tax-clearance-trading-license-request",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/compliance/vendor-onboarding",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact",
+      "lastmod": "2026-07-30",
+      "name": "Contact Kamog Artistry in Kampala",
+      "description": "Request a quote, send an RFQ or ask about branding, printing, signage and institutional supply in Uganda."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/document-request-form",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/free-10-minute-consult",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/general-inquiry",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/request-proposal",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/request-quotation",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/tender-rfq-upload",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/vendor-onboarding-form",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile",
+      "lastmod": "2026-08-01"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile/capability-statement",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile/company-profile-download",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile/institutional-supplier-profile",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile/procurement-support",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/corporate-profile/request-for-proposal",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/gallery"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace/categories",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace/category/apparels",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace/category/branded-merchandise",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace/category/stationery",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/marketplace/products",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/privacy-policy",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services",
+      "lastmod": "2026-08-01",
+      "name": "Creative Services in Kampala",
+      "description": "Kamog Artistry (U) Ltd supports businesses across Uganda with brand identity, design, printing, signage, vehicle graphics and branded products."
+    },
+    {
+      "url": "https://kamogartistry.com/services/branded-stationery-uganda",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branded-stationery-uganda/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-guidelines-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-rollout-management-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/brand-strategy-consulting-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/corporate-brand-identity-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/event-branding-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/logo-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/packaging-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/product-label-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/rebranding-services-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/sme-brand-development-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/social-media-brand-design-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/branding-kampala/startup-branding-packages-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-apparel-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-drinkware-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/branded-gift-boxes-packaging-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/conference-giveaways-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/corporate-gifts-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/ngo-campaign-merchandise-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/custom-merchandise-uganda/promotional-items-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/event-branding-kampala",
+      "lastmod": "2026-05-13"
+    },
+    {
+      "url": "https://kamogartistry.com/services/event-branding-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/graphic-design-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/materials-and-finishing-options-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/services/outdoor-advertising-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/banner-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/banner-printing-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/book-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/brochure-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/brochure-printing-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/business-card-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/business-card-printing-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/calendar-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/catalog-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/digital-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/flyer-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/flyer-printing-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/large-format-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/magazine-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/offset-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/poster-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/pricing",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/print-finishing-services-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/printing-services-kampala/sticker-printing-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/signage-and-branding-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/vehicle-branding-kampala",
+      "lastmod": "2026-05-04"
+    },
+    {
+      "url": "https://kamogartistry.com/services/web-design-uganda",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/site-index",
+      "lastmod": "2026-08-02"
+    },
+    {
+      "url": "https://kamogartistry.com/testimonials",
+      "lastmod": "2026-08-02"
+    },
+    {
+      "url": "https://kamogartistry.com/videos/all-parents-primary-school-vehicle-branding-mubende",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://kamogartistry.com/contact/document-request-form/",
+      "name": "Request company documents",
+      "description": "Request the Kamog Artistry company profile, compliance records or supplier documents for onboarding and procurement."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/free-10-minute-consult/",
+      "name": "Book a free 10-minute consultation",
+      "description": "Talk through artwork, print finishes or signage materials before you order. Tell us what you need to decide."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/general-inquiry/",
+      "name": "Send a general enquiry",
+      "description": "Ask about a service, follow up on a project or arrange a visit to Kamog Artistry in Kampala."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/request-quotation/",
+      "name": "Request a quotation",
+      "description": "Request pricing for branding, printing, signage, workwear or institutional supply. Tell us what you need, where it goes and when it’s due."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/request-proposal/",
+      "name": "Request a proposal",
+      "description": "Send a project brief for a technical, financial or combined proposal covering deliverables, timing and cost."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/tender-rfq-upload/",
+      "name": "Submit a tender or RFQ",
+      "description": "Send an RFQ, bill of quantities or terms of reference. Include the issuing organisation, closing time and submission instructions."
+    },
+    {
+      "url": "https://kamogartistry.com/contact/vendor-onboarding-form/",
+      "name": "Onboard Kamog Artistry as a supplier",
+      "description": "Send your supplier registration checklist, portal reference or vendor form to Kamog Artistry (U) Ltd."
+    }
+  ]
+}

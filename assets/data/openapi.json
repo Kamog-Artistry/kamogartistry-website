@@ -1,0 +1,77 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kamog Artistry Public Knowledge API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://kamogartistry.com"
+    }
+  ],
+  "paths": {
+    "/api/knowledge": {
+      "get": {
+        "operationId": "queryPublicKnowledge",
+        "description": "Without tool, lists available tools. For searches supply query; for detail supply url.",
+        "parameters": [
+          {
+            "name": "tool",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "search_services",
+                "get_service_details",
+                "search_projects",
+                "get_project_details",
+                "find_project_videos",
+                "find_materials",
+                "get_company_details",
+                "get_compliance_details",
+                "get_contact_channels"
+              ]
+            }
+          },
+          {
+            "name": "query",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "description": "Search words or requirements",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 25
+            }
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "description": "Exact canonical page URL or site-relative path",
+              "minLength": 1,
+              "maxLength": 500
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Public knowledge result or list of tools"
+          },
+          "400": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    }
+  }
+}

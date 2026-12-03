@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://kamogartistry.com/sitemap-blog.xml
+Sitemap: https://kamogartistry.com/sitemap-images.xml
+Sitemap: https://kamogartistry.com/sitemap-portfolio.xml
+Sitemap: https://kamogartistry.com/sitemap-videos.xml
 Sitemap: https://kamogartistry.com/sitemap.xml
+Agentmap: https://kamogartistry.com/.well-known/ard.json

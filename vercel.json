@@ -48,6 +48,28 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    },
+    {
+      "source": "/.well-known/ard.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kamogartistry.com/.well-known/ard.json>; rel=\"ard\""
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -641,7 +663,6 @@
       "destination": "/compliance",
       "permanent": true
     },
-   
     {
       "source": "/testimonials.html",
       "destination": "/testimonials",
@@ -682,5 +703,6 @@
       "destination": "/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro/digital-menu",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "npm run build"
 }
