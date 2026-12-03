@@ -1,6 +1,7 @@
 {
   "type": "module",
   "scripts": {
-    "build": "node inject-head.js"
+    "build": "node scripts/agentic-build.js && node scripts/agentic-test.js",
+    "indexnow": "node scripts/indexnow.js"
   }
 }
