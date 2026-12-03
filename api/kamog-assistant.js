@@ -58,16 +58,35 @@ export default async function assistant(req,res){
  let body=req.body;try{if(typeof body==='string'){if(body.length>16000)throw Error();body=JSON.parse(body);}if(!body||typeof body!=='object'||JSON.stringify(body).length>16000)throw Error();}catch{return res.status(400).json({error:'Invalid request'});}
  const question=typeof body.question==='string'?body.question.trim():'';if(!question||question.length>600)return res.status(400).json({error:'Enter a question of up to 600 characters'});
  const lang=Object.hasOwn(languages,body.language)?body.language:'en';const history=Array.isArray(body.history)?body.history.slice(-8).filter(x=>x&&['user','assistant'].includes(x.role)&&typeof x.content==='string').map(x=>({role:x.role,content:x.content.slice(0,800)})):[];
+ // Handle conversational small talk locally, without sending names to a free AI service.
+ const social=normalize(question).trim().replace(/[!?.]+$/g,'');
+ const greeting=/^(?:(?:hi|hello|hey|good morning|good afternoon|good evening)(?:[, ]+(?:how are you(?: today)?|how are things))?|how are you(?: today)?|bonjour|salut|habari|jambo|thanks|thank you|merci|asante)$/i.test(social);
+ const intro=/^(?:i am|i'm|im|my name is)\s+[\p{L}][\p{L} .'-]{0,60}$/iu.test(question.trim());
+ if(greeting||intro){const thanks=/^(thanks|thank you|merci|asante)$/.test(social);const answer=lang==='fr'?(thanks?'Avec plaisir !':'Bonjour ! Comment puis-je vous aider ?'):lang==='sw'?(thanks?'Karibu!':'Habari! Ninaweza kukusaidia vipi?'):(thanks?'You’re welcome!':intro?'Nice to meet you! How can I help?':/how are/.test(social)?'I’m doing well, thanks! How can I help you today?':'Hello! How can I help you today?');return res.status(200).json({answer,links:[],mode:'catalogue'});}
  const result=resolve(question,history,lang),pages=publicRecords(question,history,catalogue);const links=[...new Map([...pages.slice(0,2).map(card).filter(Boolean),...result.links].map(x=>[x.url,x])).values()].slice(0,4);
  const fallback=(reason)=>{console.info('K Assistant catalogue:',reason);return res.status(200).json({answer:result.answer,links,mode:'catalogue'});};
  if(sensitive.test(question)||history.some(x=>x.role==='user'&&sensitive.test(x.content)))return res.status(200).json({answer:lang==='fr'?'Pour protéger vos informations, utilisez notre formulaire officiel.':lang==='sw'?'Ili kulinda taarifa zako, tumia fomu yetu rasmi.':'Please keep personal or confidential details out of this chat. Our official contact form can help.',links:[link('/contact',copy[lang].contact)],mode:'catalogue'});
  // Keep private order handling local; never send order references to Gemini.
  if(/\b(track|tracking|order status|suivi|fuatilia)\b/i.test(question))return fallback('order');
- const {GEMINI_API_KEY:key,UPSTASH_REDIS_REST_URL:redis,UPSTASH_REDIS_REST_TOKEN:token,KAMOG_GEMINI_MODEL:model='gemini-3.1-flash-lite'}=process.env;
- if(!key||!redis||!token)return fallback('missing_config');if(!/^gemini-[a-z0-9.-]+$/.test(model))return fallback('invalid_model');
- try{const proxy=req.headers['x-vercel-forwarded-for'];const ip=typeof proxy==='string'?proxy.split(',')[0].trim():req.socket?.remoteAddress;if(!await allow(redis,token,ip))return fallback('quota');
- const context={company:{name:catalogue.company.name,description:redact(catalogue.company.description)},records:result.records.slice(0,6).map(({name,description,url,category})=>({name:redact(name),description:redact(description),url,category})),pages:pages.map(r=>({...r,name:redact(r.name),description:redact(r.description),text:redact(r.text)}))};
- const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'x-goog-api-key':key,'Content-Type':'application/json'},body:JSON.stringify({systemInstruction:{parts:[{text:rules+' Language: '+languages[lang]}]},contents:[{role:'user',parts:[{text:JSON.stringify({publicCatalogue:context,history:history.filter(x=>x.role==='user').map(x=>redact(x.content)),question:redact(question)})}]}],generationConfig:{maxOutputTokens:1024,temperature:0.3}}),signal:AbortSignal.timeout(9500)});
- if(!response.ok)return fallback('gemini_http_'+response.status);const payload=await response.json();const candidate=payload.candidates?.[0];if(candidate?.finishReason!=='STOP')return fallback('incomplete');const answer=candidate.content?.parts?.filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join('\n').trim();if(!answer||answer.length>2500)return fallback('empty_or_long');return res.status(200).json({answer,links,mode:'ai'});
- }catch{return fallback('provider_or_rate_error');}
+ const {GEMINI_API_KEY:key,UPSTASH_REDIS_REST_URL:redis,UPSTASH_REDIS_REST_TOKEN:token}=process.env;
+ if(!key||!redis||!token)return fallback('missing_config');
+ const models=['gemini-3.5-flash-lite','gemini-3.1-flash-lite'];
+ const proxy=req.headers['x-vercel-forwarded-for'];const ip=typeof proxy==='string'?proxy.split(',')[0].trim():req.socket?.remoteAddress;
+ const deadline=Date.now()+10500;
+ const context={company:{name:catalogue.company.name,description:redact(catalogue.company.description)},records:result.records.slice(0,4).map(({name,description,url,category})=>({name:redact(name),description:redact(description).slice(0,500),url,category})),pages:pages.slice(0,4).map(r=>({...r,name:redact(r.name),description:redact(r.description).slice(0,400),text:redact(r.text).slice(0,1800)}))};
+ const requestBody=JSON.stringify({systemInstruction:{parts:[{text:rules+' Language: '+languages[lang]}]},contents:[{role:'user',parts:[{text:JSON.stringify({publicCatalogue:context,history:history.filter(x=>x.role==='user').slice(-4).map(x=>redact(x.content)),question:redact(question)})}]}],generationConfig:{maxOutputTokens:1024,temperature:0.3}});
+ let last='provider_unavailable';
+ for(const model of models){
+  if(deadline-Date.now()<2300)break;
+  try{if(!await allow(redis,token,ip))return fallback('quota');}catch{console.info('K Assistant rate: unavailable');return fallback('rate_error');}
+  const remaining=deadline-Date.now();if(remaining<300)break;
+  try{
+   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'x-goog-api-key':key,'Content-Type':'application/json'},body:requestBody,signal:AbortSignal.timeout(Math.min(4500,remaining))});
+   if(!response.ok){last='gemini_http_'+response.status;console.info('K Assistant Gemini:',model,last);if([404,408,429,500,502,503,504].includes(response.status))continue;return fallback(last);}
+   const payload=await response.json();const candidate=payload.candidates?.[0];if(candidate?.finishReason!=='STOP'){last='incomplete';console.info('K Assistant Gemini:',model,last);if(candidate?.finishReason==='SAFETY'||payload.promptFeedback?.blockReason)return fallback(last);continue;}
+   const answer=candidate.content?.parts?.filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join('\n').trim();if(!answer||answer.length>2500){last='empty_or_long';continue;}
+   console.info('K Assistant Gemini:',model,'success');return res.status(200).json({answer,links,mode:'ai',model});
+  }catch(e){last=e?.name==='TimeoutError'||e?.name==='AbortError'?'gemini_timeout':'gemini_network_error';console.info('K Assistant Gemini:',model,last);}
+ }
+ return fallback(last);
 }
