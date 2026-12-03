@@ -34,3 +34,18 @@ const sections=[['Services',d.services],['Portfolio',d.projects],['Production vi
 const lines=['# '+d.company.name,'','> '+d.company.description,''];for(const [title,rows] of sections){lines.push('## '+title,'');for(const r of rows)lines.push(`- [${clean(r.name).replace(/[\[\]]/g,'')}](${r.url})${r.description?': '+clean(r.description):''}`);lines.push('');}write('llms.txt',lines.join('\n'));write('llms-full.txt',lines.join('\n')+'\n## Contact\n\n'+d.company.email+' · '+d.company.telephone+'\n\n## Source catalogue\n\n'+base+'/assets/data/knowledge.json\n');
 const robots=read('robots.txt').replace(/^Sitemap:.*(?:\r?\n|$)/gmi,'').replace(/^Agentmap:.*(?:\r?\n|$)/gmi,'').trim();write('robots.txt',robots+'\n\n'+sitemapFiles.map(f=>'Sitemap: '+base+'/'+f).join('\n')+'\n');
 json('scripts/build-report.json',{pages:snapshots,formsAnnotated:forms,services:d.services.length,projects:d.projects.length,videos:d.videos.length,sitemapFiles,scope:'Local build only; live HTTP, browser and accessibility tests required.'});console.log(`Agentic build: ${snapshots.length} pages, ${forms} forms, ${d.services.length} services, ${d.projects.length} projects, ${d.videos.length} videos`);
+
+// Assistant-only corpus: published canonical HTML, never private routes or hidden form values.
+const assistantPages=[];
+const blockedAssistantPath=/^\/(?:admin|api|clients|checkout|cart|track-order|account|login|private|internal)(?:\/|$)/i;
+const stripContent=html=>clean(html.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style|noscript|template|form|nav|footer|header|svg|dialog)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ').replace(/<[^>]*\b(?:hidden|aria-hidden=["']true["'])[^>]*>[\s\S]*?<\/[^>]+>/gi,' '));
+for(const f of files){
+ const html=read(f),u=canonical(html);if(!u||!u.startsWith(base+'/')||!pageSitemap.has(u)&&!d.pages.some(r=>r.url===u)||redirects.has(u)||excluded.has(u)||/noindex/i.test(meta(html,'robots')))continue;
+ const parsed=new URL(u);if(parsed.origin!==base||parsed.search||parsed.hash||blockedAssistantPath.test(parsed.pathname)||/\b(?:draft|preview|test|staging|backup)\b/i.test(parsed.pathname))continue;
+ const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main\s*>/i)?.[1]||html.match(/<body\b[^>]*>([\s\S]*?)<\/body\s*>/i)?.[1]||'';
+ const text=stripContent(main).slice(0,24000);if(!text)continue;
+ const name=clean(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]);
+ assistantPages.push({url:u,name,description:meta(html,'description'),text});
+}
+d.assistantPages=[...new Map(assistantPages.map(r=>[r.url,r])).values()];json(dataPath,d);
+console.log(`K Assistant public knowledge: ${d.assistantPages.length} canonical pages`);
