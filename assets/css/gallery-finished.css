@@ -150,10 +150,14 @@
 @media(max-width:760px){.kgallery-showcase-inner{grid-template-columns:1fr;gap:1.3rem;padding-block:1.3rem 2.2rem}.kgallery-showcase-reel .feature{aspect-ratio:1.65}.kgallery-showcase h1{font-size:clamp(2rem,7.7vw,3.1rem)}}
 @media(prefers-reduced-motion:reduce){.kgallery-showcase-reel *{animation:none!important;transition:none!important}}
 
-.kgallery-viewer-image{position:relative;display:flex;align-items:center;justify-content:center;flex:1 1 auto;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;overflow:hidden}
-.kgallery-viewer-image img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-.kgallery-viewer-image.watermarked::after{bottom:12px;right:12px;z-index:3}
-@media(max-width:760px){.kgallery-viewer-image img{max-width:100%;max-height:100%}}
+/* The wordmark is positioned against the VISIBLE image, not the full-screen stage.
+   Gallery JS measures each original landscape/portrait/square image and sets exact
+   rendered pixel dimensions on this wrapper. This is viewer-only; thumbnails stay clean. */
+.kgallery-viewer-image{position:relative;display:block;flex:none;width:min(100%,var(--kg-image-width,100%));height:var(--kg-image-height,auto);max-width:100%;max-height:100%;min-width:0;min-height:0;overflow:hidden;line-height:0;isolation:isolate}
+.kgallery-viewer-image img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;box-shadow:none}
+.kgallery-viewer-image.watermarked::after{bottom:clamp(5px,1.5%,12px);right:clamp(5px,1.5%,12px);width:clamp(48px,24%,124px);max-width:calc(100% - 12px);height:clamp(16px,5%,28px);z-index:3;opacity:.83;background-size:contain}
+@media(max-width:760px){.kgallery-viewer-image.watermarked::after{width:clamp(44px,27%,96px);height:22px}}
+
 
 .kgallery-item figcaption{cursor:pointer}
 

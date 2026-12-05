@@ -12,6 +12,25 @@
     const label=document.getElementById('kgallery-caption');
     const position=document.getElementById('kgallery-position');
     const stage=document.getElementById('kgallery-stage');
+    const imageFrame=large.closest('.kgallery-viewer-image');
+    // Position the approved CSS wordmark on the rendered PHOTO rather than on
+    // unused black letterbox space. Works for portrait, panoramic and square files.
+    function fitOpenedImage(){
+      if(!stage||!imageFrame||!dialog.open)return;
+      const source=figures[current]?.querySelector('.kgallery-open img');
+      const w=large.naturalWidth||Number(figures[current]?.dataset.width)||Number(source?.getAttribute('width'));
+      const h=large.naturalHeight||Number(figures[current]?.dataset.height)||Number(source?.getAttribute('height'));
+      if(!(w>0&&h>0))return;
+      const css=getComputedStyle(stage);
+      const roomW=Math.max(1,stage.clientWidth-(parseFloat(css.paddingLeft)||0)-(parseFloat(css.paddingRight)||0));
+      const roomH=Math.max(1,stage.clientHeight-(parseFloat(css.paddingTop)||0)-(parseFloat(css.paddingBottom)||0));
+      const scale=Math.min(1,roomW/w,roomH/h);
+      imageFrame.style.setProperty('--kg-image-width',`${Math.max(1,Math.floor(w*scale))}px`);
+      imageFrame.style.setProperty('--kg-image-height',`${Math.max(1,Math.floor(h*scale))}px`);
+    }
+    large.addEventListener('load',fitOpenedImage);
+    window.addEventListener('resize',fitOpenedImage,{passive:true});
+    if(stage&&typeof ResizeObserver!=='undefined')new ResizeObserver(fitOpenedImage).observe(stage);
     let visible=figures.map((_,index)=>index),current=0,trigger=null,started=null,lastWheel=0;
     function show(index){
       if(!visible.length)return;
@@ -19,6 +38,9 @@
       const figure=figures[current],image=figure.querySelector('.kgallery-open img');
       if(!image)return;
       const full=figure.dataset.full||figure.querySelector('.kgallery-open')?.getAttribute('href')||image.currentSrc||image.src;
+      // Reset previous photo dimensions before a different aspect ratio loads.
+      imageFrame?.style.removeProperty('--kg-image-width');
+      imageFrame?.style.removeProperty('--kg-image-height');
       large.src=full;
       large.alt=image.alt||'';
       large.title=image.title||image.alt||'';
@@ -28,6 +50,7 @@
       if(Number.isFinite(h)&&h>0)large.height=h;
       if(label)label.textContent=[figure.querySelector('figcaption span')?.textContent,figure.querySelector('figcaption small')?.textContent].filter(Boolean).join(' · ')||large.alt;
       if(position)position.textContent='Photograph viewer';
+      if(large.complete&&large.naturalWidth)fitOpenedImage();
     }
     function open(index,source){
       if(!visible.length)return;
@@ -37,6 +60,7 @@
         try{dialog.showModal();}
         catch{dialog.setAttribute('open','');}
       }
+      fitOpenedImage();
     }
     function close(){
       if(!dialog.open)return;
