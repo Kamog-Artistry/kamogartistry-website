@@ -1,8 +1,8 @@
 {
   "type": "module",
   "scripts": {
-    "build": "node scripts/agentic-build.js && node scripts/agentic-test.js",
-    "agentic:build": "node scripts/agentic-build.js",
+    "build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js",
+    "agentic:build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js",
     "agentic:test": "node scripts/agentic-test.js",
     "indexnow": "node scripts/indexnow.js"
   },
