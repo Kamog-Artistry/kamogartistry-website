@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 132" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="cap" x1="21" y1="20" x2="115" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97D9EF"/>
+      <stop offset=".22" stop-color="#0A7EB1"/>
+      <stop offset=".67" stop-color="#04689A"/>
+      <stop offset="1" stop-color="#092D40"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="88" y1="34" x2="125" y2="91" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFAD64"/>
+      <stop offset="1" stop-color="#F68521"/>
+    </linearGradient>
+    <linearGradient id="fleece" x1="34" y1="81" x2="66" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".65" stop-color="#EFFAFF"/>
+      <stop offset="1" stop-color="#97D9EF"/>
+    </linearGradient>
+  </defs>
+  <!-- An original Kamog Artistry seasonal cap; separate from the company logos. -->
+  <path d="M22 86C25 57 44 27 68 18c20-8 42-2 54 16 9 14 8 29 1 38l-15 21c-13-13-30-14-43-10L22 94Z" fill="url(#cap)" stroke="#F5FCFF" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M90 20c16 1 29 10 35 25 6 16 2 28-10 40l-8 9c-4-10-11-19-18-25 17-13 19-28 1-49Z" fill="url(#fold)" stroke="#F5FCFF" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M26 82c11-25 26-45 45-55" stroke="#B9EAFE" stroke-width="3.2" stroke-linecap="round" opacity=".83"/>
+  <path d="M44 68c9-7 20-12 31-12" stroke="#F68521" stroke-width="3" stroke-linecap="round" opacity=".97"/>
+  <!-- A tiny four-pointed orange embroidery detail. -->
+  <path d="m62 43 2.9 5.4 5.4 2.9-5.4 2.9-2.9 5.4-2.9-5.4-5.4-2.9 5.4-2.9Z" fill="#FFAD64" stroke="#FFF7EA" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Cloud-like fleece band with a blue contrast edge, readable on any header theme. -->
+  <path d="M18 83c7-5 15-5 22-2 7-4 15-3 21 1 7-4 16-3 22 2 8-2 16 1 19 8 2 4 1 9-2 12-2 7-10 10-16 8-6 6-15 5-20 2-7 5-15 4-21 1-8 4-16 1-19-3-7 0-12-5-13-11-2-7 0-14 7-18Z" fill="url(#fleece)" stroke="#092D40" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M24 92c11-3 20-3 29 1m9 2c12-3 22-2 31 2" stroke="#97D9EF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Soft pompom at the end of the orange fold. -->
+  <path d="M111 78c-5-2-8-7-6-13 3-5 8-7 13-6 5-6 13-6 18 0 6 1 9 7 8 13 4 5 3 11-2 16 0 7-5 12-12 12-4 5-12 6-17 1-6 0-11-5-11-11-3-5-1-10 4-12Z" fill="#F9FEFF" stroke="#092D40" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M116 72c5-3 11-3 15 1m-17 12c5 4 11 4 16 0" stroke="#97D9EF" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

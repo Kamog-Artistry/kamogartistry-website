@@ -523,3 +523,39 @@ const copyrightYear = new Intl.DateTimeFormat('en-UG', {
 document.querySelectorAll('[data-copyright-year]').forEach((element) => {
   element.textContent = copyrightYear;
 });
+
+/* KA FESTIVE GLOBAL LOADER — seasonal, additive and deferred; does not touch existing UI. */
+;(() => {
+  'use strict';
+  if (window.__kaFestiveLoaderQueued || window.__kaFestiveControllerStarted) return;
+  const override = new URLSearchParams(location.search).get('ka-festive');
+  if (override === 'off') return;
+  if (/^\/(?:admin|api|payments|checkout|track-order)(?:\/|$)/.test(location.pathname) ||
+      /^\/marketplace\/(?:checkout|cart|orders|payment)(?:\/|$)/.test(location.pathname)) return;
+  if (override !== 'on' && override !== 'all') {
+    try {
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Africa/Kampala', month: 'numeric', day: 'numeric'
+      }).formatToParts(new Date());
+      const month = Number(parts.find(p => p.type === 'month')?.value);
+      const day = Number(parts.find(p => p.type === 'day')?.value);
+      if (!(month === 12 || (month === 1 && day <= 5))) return;
+    } catch (_) { return; }
+  }
+  window.__kaFestiveLoaderQueued = true;
+  function mountController() {
+    if (document.querySelector('script[data-ka-festive-controller]')) return;
+    if (!document.querySelector('#global-header a.brand, header.header nav img.logo')) return;
+    const script = document.createElement('script');
+    script.src = '/assets/js/ka-festive.js';
+    script.async = true;
+    script.dataset.kaFestiveController = '';
+    document.head.appendChild(script);
+  }
+  function schedule() {
+    if ('requestIdleCallback' in window) requestIdleCallback(mountController, { timeout: 1800 });
+    else setTimeout(mountController, 400);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, { once: true });
+})();

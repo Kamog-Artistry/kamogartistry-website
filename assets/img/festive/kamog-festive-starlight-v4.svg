@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 74" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="ribbon" x1="5" y1="40" x2="554" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F68521" stop-opacity=".12"/>
+      <stop offset=".18" stop-color="#F68521"/>
+      <stop offset=".48" stop-color="#FFDDA5"/>
+      <stop offset=".75" stop-color="#97D9EF"/>
+      <stop offset="1" stop-color="#F68521" stop-opacity=".72"/>
+    </linearGradient>
+  </defs>
+  <!-- A single light ribbon under the wordmark, never over the logo artwork. -->
+  <path d="M7 44C64 18 98 59 163 39S274 29 338 41S462 56 552 27" stroke="url(#ribbon)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M7 44C64 18 98 59 163 39S274 29 338 41S462 56 552 27" stroke="#FFFFFF" stroke-opacity=".42" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M12 51C72 30 113 61 163 45S270 37 335 47S460 60 550 33" stroke="#F68521" stroke-opacity=".43" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="m527 17 2.5 8.5 8.5 2.5-8.5 2.5-2.5 8.5-2.5-8.5-8.5-2.5 8.5-2.5Z" fill="#FFDDA5"/>
+  <circle cx="545" cy="18" r="2.7" fill="#97D9EF"/>
+</svg>

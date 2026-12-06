@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 154" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="velvet" x1="35" y1="25" x2="135" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F25562"/>
+      <stop offset=".34" stop-color="#D52C40"/>
+      <stop offset=".71" stop-color="#B91C34"/>
+      <stop offset="1" stop-color="#86172F"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="113" y1="30" x2="151" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB5961"/>
+      <stop offset="1" stop-color="#95172D"/>
+    </linearGradient>
+    <linearGradient id="fleece" x1="29" y1="95" x2="76" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".56" stop-color="#FEFCF6"/>
+      <stop offset="1" stop-color="#CEEAF0"/>
+    </linearGradient>
+    <radialGradient id="pompom" cx="0" cy="0" r="1" gradientTransform="translate(142 78) rotate(58) scale(28 26)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".68" stop-color="#FFF9EF"/>
+      <stop offset="1" stop-color="#BCE4EE"/>
+    </radialGradient>
+  </defs>
+  <!-- Crisp pale contour makes the cap readable against navy or white headers. -->
+  <path d="M21 105C25 72 47 37 77 19C89 12 101 14 113 24C129 37 131 60 145 69C152 72 155 78 152 87C149 98 137 101 127 96C116 91 119 76 105 65C91 53 77 63 67 76L51 108Z" fill="url(#velvet)" stroke="#FFFAF2" stroke-width="5.3" stroke-linejoin="round"/>
+  <path d="M21 105C25 72 47 37 77 19C89 12 101 14 113 24C129 37 131 60 145 69C152 72 155 78 152 87C149 98 137 101 127 96C116 91 119 76 105 65C91 53 77 63 67 76L51 108Z" stroke="#0B455A" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Deep red folds, fine brand-orange embroidery and velvet highlight. -->
+  <path d="M99 19C121 23 134 46 136 60C138 69 144 70 148 75C138 75 133 81 128 88C122 78 119 65 110 59C121 48 117 31 99 19Z" fill="url(#fold)" opacity=".86"/>
+  <path d="M39 82C53 53 67 35 82 26" stroke="#FFB2AD" stroke-width="5.2" stroke-linecap="round" opacity=".58"/>
+  <path d="M67 41C79 34 88 34 98 37" stroke="#FC9D9D" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+  <path d="M104 31C116 41 120 52 120 63" stroke="#F68521" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3 6" opacity=".96"/>
+  <!-- One small Kamog-blue embroidered snowflake, deliberately simple at favicon size. -->
+  <g stroke="#97D9EF" stroke-width="2.5" stroke-linecap="round" opacity=".96">
+    <path d="M70 60v14m-7-7h14m-12-5 10 10m0-10-10 10"/>
+  </g>
+  <circle cx="70" cy="67" r="2.1" fill="#FFF7EB"/>
+  <!-- Genuine fluffy fur cuff with a full, recognizable Santa-hat silhouette. -->
+  <path d="M23 95C29 89 38 89 44 92C52 87 61 89 66 93C74 89 84 92 88 97C96 95 104 98 106 105C109 112 106 117 101 120C99 127 91 130 85 127C78 133 70 131 65 129C58 134 49 131 46 129C37 132 31 128 28 124C19 125 13 119 14 111C11 103 16 98 23 95Z" fill="url(#fleece)" stroke="#0B455A" stroke-width="3.3" stroke-linejoin="round"/>
+  <path d="M23 99C33 94 38 96 45 100C53 95 60 96 68 100C78 95 86 99 93 104" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity=".88"/>
+  <path d="M24 114c7 5 13 4 20 1m11 4c7 3 15 2 21-1m10-3 10-1" stroke="#A4CFDC" stroke-width="2.8" stroke-linecap="round" opacity=".85"/>
+  <!-- Puffy, large pompom at the folded end. -->
+  <path d="M143 68C148 64 154 67 157 71C163 71 168 77 165 83C170 89 167 95 162 98C162 105 155 109 149 108C144 113 137 111 134 107C127 108 123 103 124 97C118 92 121 84 127 82C128 75 135 70 143 68Z" fill="url(#pompom)" stroke="#FFFBF5" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M143 68C148 64 154 67 157 71C163 71 168 77 165 83C170 89 167 95 162 98C162 105 155 109 149 108C144 113 137 111 134 107C127 108 123 103 124 97C118 92 121 84 127 82C128 75 135 70 143 68Z" stroke="#0B455A" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M136 79c5-5 10-4 14-1m-13 17c6 5 12 5 18-1" stroke="#B5DCE6" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M137 67c-4 5-7 10-8 17" stroke="#F68521" stroke-width="2.9" stroke-linecap="round" opacity=".9"/>
+</svg>
