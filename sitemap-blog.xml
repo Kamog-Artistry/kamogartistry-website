@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://kamogartistry.com/blog</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://kamogartistry.com/blog/3d-signage-vs-light-boxes-uganda</loc>
@@ -171,5 +171,62 @@
   <url>
     <loc>https://kamogartistry.com/blog/why-strong-branding-matters-for-movie-premieres-in-uganda</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-launch-kampala-uganda</loc>
+    <lastmod>2026-12-05T16:00:00+03:00</lastmod>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala/watch/artists-kengere-umoja-gallery-gathering</loc>
+    <lastmod>2026-12-06</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://kamogartistry.com/assets/img/post/artists-kengere-officially-launched-kampala/artists-kengere-umoja-gallery-gathering-poster.webp</video:thumbnail_loc>
+      <video:title>Scenes from the Artists Kengere Launch at Umoja Art Gallery</video:title>
+      <video:description>Watch scenes from the Artists Kengere official launch at Umoja Art Gallery Terraces in Bukoto, Kampala, on 5 December 2026.</video:description>
+      <video:content_loc>https://kamogartistry.com/assets/video/blog/artists-kengere-officially-launched-kampala/artists-kengere-umoja-gallery-gathering.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-06</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala/watch/dr-lilian-nabulime-signs-artists-kengere-launch-canvas</loc>
+    <lastmod>2026-12-06</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://kamogartistry.com/assets/img/post/artists-kengere-officially-launched-kampala/dr-lilian-nabulime-signs-artists-kengere-launch-canvas-poster.webp</video:thumbnail_loc>
+      <video:title>Dr. Lilian Mary Nabulime Signs the Artists Kengere Launch Canvas</video:title>
+      <video:description>Watch Ugandan sculptor and Makerere University lecturer Dr. Lilian Mary Nabulime add her signature during the Artists Kengere official launch at Umoja Art Gallery in Kampala.</video:description>
+      <video:content_loc>https://kamogartistry.com/assets/video/blog/artists-kengere-officially-launched-kampala/dr-lilian-nabulime-signs-artists-kengere-launch-canvas.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-06</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala/watch/kenny-saxophone-performance-artists-kengere</loc>
+    <lastmod>2026-12-06</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://kamogartistry.com/assets/img/post/artists-kengere-officially-launched-kampala/kenny-saxophone-performance-artists-kengere-poster.webp</video:thumbnail_loc>
+      <video:title>Kenny Sax Performs Saxophone at Artists Kengere Launch in Kampala</video:title>
+      <video:description>Watch saxophonist Kenny Sax perform at the Artists Kengere official launch at Umoja Art Gallery Terraces, Bukoto, Kampala, on 5 December 2026.</video:description>
+      <video:content_loc>https://kamogartistry.com/assets/video/blog/artists-kengere-officially-launched-kampala/kenny-saxophone-performance-artists-kengere.mp4</video:content_loc>
+      <video:duration>76</video:duration>
+      <video:publication_date>2026-12-06</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala/watch/philip-balimunsi-signs-artists-kengere-launch-canvas</loc>
+    <lastmod>2026-12-06</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://kamogartistry.com/assets/img/post/artists-kengere-officially-launched-kampala/philip-balimunsi-signs-artists-kengere-launch-canvas-poster.webp</video:thumbnail_loc>
+      <video:title>Philip Balimunsi Signs the Artists Kengere Launch Canvas in Kampala</video:title>
+      <video:description>Watch Balimunsi Philip, the UNCC–Nommo Gallery Curator, sign the commemorative canvas at the official Artists Kengere launch in Kampala.</video:description>
+      <video:content_loc>https://kamogartistry.com/assets/video/blog/artists-kengere-officially-launched-kampala/philip-balimunsi-signs-artists-kengere-launch-canvas.mp4</video:content_loc>
+      <video:duration>9</video:duration>
+      <video:publication_date>2026-12-06</video:publication_date>
+    </video:video>
   </url>
 </urlset>
