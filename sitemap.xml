@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kamogartistry.com/</loc>
-    <lastmod>2026-07-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://kamogartistry.com/about</loc>
@@ -540,4 +540,8 @@
 <url><loc>https://kamogartistry.com/gallery/wenzo-fresh</loc></url>
 <url><loc>https://kamogartistry.com/gallery/feliz-tropical-safaris</loc></url>
 <url><loc>https://kamogartistry.com/gallery/finished-work</loc></url>
+  <url>
+    <loc>https://kamogartistry.com/image-rights</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
 </urlset>

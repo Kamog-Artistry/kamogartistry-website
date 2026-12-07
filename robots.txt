@@ -8,3 +8,4 @@ Sitemap: https://kamogartistry.com/sitemap-videos.xml
 Sitemap: https://kamogartistry.com/sitemap.xml
 Sitemap: https://kamogartistry.com/api/news-sitemap
 Sitemap: https://kamogartistry.com/exhibitions/sitemap.xml
+Sitemap: https://kamogartistry.com/sitemap-home-images.xml
