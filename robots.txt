@@ -7,3 +7,4 @@ Sitemap: https://kamogartistry.com/sitemap-portfolio.xml
 Sitemap: https://kamogartistry.com/sitemap-videos.xml
 Sitemap: https://kamogartistry.com/sitemap.xml
 Sitemap: https://kamogartistry.com/api/news-sitemap
+Sitemap: https://kamogartistry.com/exhibitions/sitemap.xml
