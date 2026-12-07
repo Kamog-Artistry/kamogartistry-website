@@ -91,6 +91,32 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/blog/feed.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/rss+xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/blog/atom.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/atom+xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -590,16 +616,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/feed.xml",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/blog/atom.xml",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
       "source": "/portfolio/mountains-of-moon-tourism",
       "destination": "/portfolio/mountains-of-the-moon-tourism",
       "permanent": true
@@ -732,6 +748,9 @@
     },
     "api/support-desk.js": {
       "maxDuration": 60
+    },
+    "api/news-sitemap.js": {
+      "includeFiles": "assets/data/editorial-news.json"
     }
   }
 }

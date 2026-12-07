@@ -1,4 +1,4 @@
-import { prepareEdition } from './editorial-edition.mjs';
+
 import {annotateContactForms,stripManagedFormAnnotations} from './agentic-forms.js';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
 const base='https://kamogartistry.com',root=process.cwd(), dataPath='assets/data/knowledge.json';
@@ -14,7 +14,7 @@ function sitemapLocation(value) {
   url.pathname = url.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/\/+$/, '') || '/';
   return url.href;
 }
-await prepareEdition({ root, firstRelease: process.env.VERCEL_ENV === 'production' ? 'production' : 'review' });
+// MANUAL SITEMAPS: editorial release and sitemap mutation disabled.
 const files=[];function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name.startsWith('.')||['node_modules','assets','api','scripts','dist','_agentic'].includes(e.name))continue;const f=path.join(d,e.name);if(e.isDirectory())walk(f);else if(e.name.endsWith('.html')&&e.name!=='404.html')files.push(f);}}walk(root);
 const d=JSON.parse(read(dataPath));const services=new Map(d.services.map(r=>[r.url,r])), projects=new Map(d.projects.map(r=>[r.url,r]));
 const sitemapFiles=fs.readdirSync(root).filter(f=>/^sitemap(?:-[\w-]+)?\.xml$/.test(f)).sort();
@@ -36,11 +36,11 @@ for(const f of files){let s=read(f);if(!/<\/head>/i.test(s))continue;const origi
 }
 // Retain only canonical catalogue URLs present in the supplied sitemap or actual HTML; exclude known unconditional redirects.
 const config=JSON.parse(read('vercel.json'));const redirects=new Set((config.redirects||[]).filter(r=>!r.has&&!r.missing&&!r.source.includes(':')).map(r=>base+r.source));
-for(const [f,urls] of additions){const safe=[...urls].filter(u=>!redirects.has(u));if(!safe.length||!fs.existsSync(f))continue;const xml=read(f);if(!/<\/urlset>/i.test(xml))continue;const esc=u=>u.replace(/&/g,'&amp;').replace(/</g,'&lt;');write(f,xml.replace(/<\/urlset>/i,safe.map(u=>'  <url><loc>'+esc(u)+'</loc></url>').join('\n')+'\n</urlset>'));}
+// Manual sitemap mode: discovered URLs are not written to XML.
 const keep=r=>(sitemapPages.has(r.url)||pageRecords.has(r.url)||hubListed.has(r.url))&&!redirects.has(r.url)&&!excluded.has(r.url);d.services=[...services.values()].filter(keep);d.projects=[...projects.values()].filter(keep);d.pages=[...pageRecords.values()].filter(keep);if(videoRecords.length)d.videos=videoRecords.filter(keep);d.materials=d.services.filter(r=>/material|finish|sticker|packaging|paper|vinyl|laminat|print-ready|ppe|crate|drinkware/i.test(r.name+' '+r.description));json(dataPath,d);
 const sections=[['Services',d.services],['Portfolio',d.projects],['Production videos',d.videos],['Company and compliance',[{name:'About',url:base+'/about'},{name:'Corporate profile',url:d.company.corporateProfileUrl},{name:'Compliance',url:d.company.complianceUrl},{name:'Contact',url:d.company.contactUrl},{name:'Request a quotation',url:d.company.rfqUrl}]]];
 const lines=['# '+d.company.name,'','> '+d.company.description,''];for(const [title,rows] of sections){lines.push('## '+title,'');for(const r of rows)lines.push(`- [${clean(r.name).replace(/[\[\]]/g,'')}](${r.url})${r.description?': '+clean(r.description):''}`);lines.push('');}write('llms.txt',lines.join('\n'));write('llms-full.txt',lines.join('\n')+'\n## Contact\n\n'+d.company.email+' · '+d.company.telephone+'\n\n## Source catalogue\n\n'+base+'/assets/data/knowledge.json\n');
-const robots=read('robots.txt').replace(/^Sitemap:.*(?:\r?\n|$)/gmi,'').replace(/^Agentmap:.*(?:\r?\n|$)/gmi,'').trim();write('robots.txt',robots+'\n\n'+[...sitemapFiles.map(f=>'Sitemap: '+base+'/'+f),'Sitemap: '+base+'/api/news-sitemap'].join('\n')+'\n');
+// Manual robots.txt mode: keep existing sitemap declarations unchanged.
 json('scripts/build-report.json',{pages:snapshots,formsAnnotated:forms,services:d.services.length,projects:d.projects.length,videos:d.videos.length,sitemapFiles,scope:'Local build only; live HTTP, browser and accessibility tests required.'});console.log(`Agentic build: ${snapshots.length} pages, ${forms} forms, ${d.services.length} services, ${d.projects.length} projects, ${d.videos.length} videos`);
 
 // Assistant-only corpus: published canonical HTML, never private routes or hidden form values.

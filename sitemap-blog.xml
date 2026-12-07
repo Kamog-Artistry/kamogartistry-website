@@ -1,8 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kamogartistry.com/blog</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://kamogartistry.com/blog/3d-signage-vs-light-boxes-uganda</loc>
@@ -172,7 +172,6 @@
     <loc>https://kamogartistry.com/blog/why-strong-branding-matters-for-movie-premieres-in-uganda</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
-
   <url>
     <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala</loc>
     <lastmod>2026-12-06</lastmod>
@@ -196,5 +195,119 @@
   <url>
     <loc>https://kamogartistry.com/blog/artists-kengere-officially-launched-kampala/watch/philip-balimunsi-signs-artists-kengere-launch-canvas</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/agwara-alur-cultural-heritage-art-uganda</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-agwara-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-dance-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/bigwala-busoga-cultural-heritage-paintings</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-dance-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-coronation-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/digital-exhibition-platform-african-art-uganda</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-coronation-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-agwara-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-market-queens-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/exhibit-your-art-uganda-online-gallery</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-agwara-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-coronation-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-bride-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/ijele-masquerade-igbo-heritage-african-art</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-ijere-masquarade-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-coronation-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/market-queens-women-traders-ugandan-art</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-market-queens-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/peddle-1-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/peddle-2-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/peddle-3-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/ugandan-introduction-ceremonies-through-art</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-bride-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-gifting-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-grooms-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/what-we-carry-art-exhibition-uganda</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-coronation-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-dance-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-agwara-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/the-market-queens-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/leave-our-home-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kamogartistry.com/blog/wildlife-conservation-african-paintings-uganda</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/leave-our-home-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kamogartistry.com/exhibitions/assets/images/stampede-for-justice-detail.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
