@@ -1,14 +1,17 @@
 {
   "type": "module",
   "scripts": {
-    "build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs",
+    "build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs && node scripts/analytics-test.js && node scripts/analytics-build.js && node scripts/analytics-build.js --check",
     "agentic:build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/news-discovery.mjs",
     "agentic:test": "node scripts/agentic-test.js",
     "indexnow": "node scripts/indexnow.js",
     "news:check": "node scripts/news-discovery.mjs --check",
     "news:check:strict": "node scripts/news-discovery.mjs --check --strict",
     "news:feeds": "node scripts/news-discovery.mjs",
-    "news:test": "node scripts/news-discovery-test.mjs"
+    "news:test": "node scripts/news-discovery-test.mjs",
+    "analytics:build": "node scripts/analytics-build.js",
+    "analytics:check": "node scripts/analytics-build.js --check",
+    "analytics:test": "node scripts/analytics-test.js"
   },
   "dependencies": {
     "web-push": "3.6.7"
