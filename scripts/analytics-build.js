@@ -3,7 +3,7 @@ import path from 'node:path';
 const root = process.cwd(), check = process.argv.includes('--check');
 const block = '<!-- kamog-analytics:start -->\n<link rel="stylesheet" href="/assets/css/analytics-consent.css">\n<script defer src="/assets/js/analytics.js"></script>\n<!-- kamog-analytics:end -->';
 const managed = /(?:\r?\n)?<!-- kamog-analytics:start -->[\s\S]*?<!-- kamog-analytics:end -->(?:\r?\n)?/g;
-const privacyBlock = '<!-- kamog-analytics-policy:start --><p>With your permission, we use Google Analytics 4 through Google Tag Manager to measure page visits and interactions with our services. Analytics is optional; declining does not prevent use of the website. You can change your choice using Analytics preferences. We do not intentionally send enquiry contents, order references, or contact details to Analytics. Advertising consent remains disabled in this setup. Google processes Analytics data under its <a href="https://policies.google.com/privacy">privacy policy</a>.</p><!-- kamog-analytics-policy:end -->';
+const privacyBlock = '<!-- kamog-analytics-policy:start --><p>With your permission, we use Google Analytics 4 through Google Tag Manager to measure page visits and interactions with our services. Optional analytics cookies, including <code>_ga</code> and <code>_ga_*</code>, help distinguish browsers and maintain session information. These cookies may persist for up to two years by default, subject to browser limits and tag configuration. Your analytics choice is remembered in browser local storage. You can decline without losing access to the website, or change your choice at any time under Options → Analytics &amp; privacy or in the controls below. We do not intentionally send enquiry contents, order references, or contact details to Analytics. Advertising consent remains disabled in this setup. Google processes Analytics data under its <a href="https://policies.google.com/privacy">privacy policy</a>.</p><!-- kamog-analytics-policy:end -->';
 const privatePath = /(?:^|\/)(?:admin|api|private|account|auth|login|checkout|cart|track-order|order-tracking|orders?|support-desk|compliance|document-request|vendor-onboarding|tender-rfq-upload|secure-document-sharing|payment|payments|invoice|invoices|receipt|receipts|kyc|reset-password|dashboard)(?:[\/.-]|$)/i;
 const skip = new Set(['node_modules','assets','api','scripts','dist','_agentic','vendor','coverage']);
 const origin = 'https://kamogartistry.com';
@@ -26,10 +26,11 @@ function processFile(file){
     next=next.replace(/<\/head>/i,'\n'+block+'\n</head>');
     included++;
   } else excluded++;
-  if(relative==='privacy-policy.html' && !next.includes('<!-- kamog-analytics-policy:start -->')){
+  if(relative==='privacy-policy.html'){
+    const policyManaged=/<!-- kamog-analytics-policy:start -->[\s\S]*?<!-- kamog-analytics-policy:end -->/g;
     const section=/<section\b[^>]*\bid=["']cookies-and-analytics["'][^>]*>[\s\S]*?<\/section>/i;
     if(!section.test(next)){errors.push('Privacy policy section missing');return;}
-    next=next.replace(section,s=>s.replace(/<\/section>$/i,privacyBlock+'\n</section>'));
+    next=next.replace(section,s=>s.includes('<!-- kamog-analytics-policy:start -->')?s.replace(policyManaged,privacyBlock):s.replace(/<\/section>$/i,privacyBlock+'\n</section>'));
   }
   if(next!==old){changed++;if(check)errors.push('Missing or stale managed block: '+relative);else fs.writeFileSync(file,next);}
 }

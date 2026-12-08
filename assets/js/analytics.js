@@ -67,17 +67,58 @@
     else if(e.type==='ended'&&s.played&&!s.ended){s.ended=true;event('project_video_complete',{...m,video_percent:100});}}
   for(const name of ['play','timeupdate','ended'])document.addEventListener(name,videoEvent,true);
   function ui(){
-    const panel=document.createElement('section');panel.className='ka-analytics-panel';panel.setAttribute('aria-label','Analytics preferences');
-    const p=document.createElement('p');p.textContent='May we use optional analytics to understand how visitors use our website?';
-    const link=document.createElement('a');link.href='/privacy-policy#cookies-and-analytics';link.textContent='Privacy policy';
-    const actions=document.createElement('div');actions.className='ka-analytics-actions';
-    function button(text,fn){const b=document.createElement('button');b.type='button';b.textContent=text;b.addEventListener('click',fn);return b;}
-    const prefs=button('Analytics preferences',()=>{panel.hidden=!panel.hidden;});prefs.className='ka-analytics-prefs';
-    const close=()=>{panel.hidden=true;prefs.focus();};
-    actions.append(button('Accept analytics',()=>{setChoice('granted');start();close();}),button('Decline analytics',()=>{const wasStarted=started;setChoice('denied');window['ga-disable-'+GA]=true;removeCookies();if(wasStarted){location.reload();return;}close();}));
-    panel.append(p,link,actions);panel.hidden=choice==='granted'||choice==='denied';
-    (document.querySelector('footer')||document.body).append(prefs);document.body.append(panel);
-    if(choice==='granted')start();
+    // Reuse the existing Site options dialog; never create a floating preferences button.
+    const strings={
+      en:{title:'Analytics cookies',notice:'We use optional analytics cookies to understand visits and improve our website. You can decline and continue browsing.',policy:'Privacy policy',yes:'Accept analytics',no:'Decline analytics',prefs:'Analytics & privacy',help:'Optional analytics cookies measure visits and interactions. Advertising cookies are off.',on:'Analytics is allowed.',off:'Analytics is declined.',pending:'Analytics is off until you accept.',enable:'Allow analytics',disable:'Decline analytics',fallback:'Privacy & analytics settings'},
+      fr:{title:'Cookies de mesure d’audience',notice:'Nous utilisons des cookies de mesure d’audience facultatifs pour comprendre les visites et améliorer notre site. Vous pouvez refuser et continuer à naviguer.',policy:'Politique de confidentialité',yes:'Accepter',no:'Refuser',prefs:'Audience et confidentialité',help:'Les cookies facultatifs mesurent les visites et les interactions. Les cookies publicitaires sont désactivés.',on:'Mesure d’audience autorisée.',off:'Mesure d’audience refusée.',pending:'La mesure d’audience reste désactivée sans votre accord.',enable:'Autoriser',disable:'Refuser',fallback:'Confidentialité et audience'},
+      sw:{title:'Vidakuzi vya uchanganuzi',notice:'Tunatumia vidakuzi vya hiari vya uchanganuzi kuelewa ziara na kuboresha tovuti. Unaweza kukataa na kuendelea kuvinjari.',policy:'Sera ya faragha',yes:'Kubali uchanganuzi',no:'Kataa uchanganuzi',prefs:'Uchanganuzi na faragha',help:'Vidakuzi vya hiari hupima ziara na matumizi ya tovuti. Vidakuzi vya matangazo vimezimwa.',on:'Uchanganuzi umeruhusiwa.',off:'Uchanganuzi umekataliwa.',pending:'Uchanganuzi umezimwa hadi ukubali.',enable:'Ruhusu uchanganuzi',disable:'Kataa uchanganuzi',fallback:'Mipangilio ya faragha na uchanganuzi'}
+    };
+    const options=document.getElementById('site-settings');
+    const optionsBody=options?.querySelector('.panel-body');
+    const policySection=document.getElementById('cookies-and-analytics');
+    const controls=[];
+    const make=(tag,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;return e;};
+    const button=(fn)=>{const b=make('button');b.type='button';b.addEventListener('click',fn);return b;};
+    const policyLink=()=>{const a=make('a','ka-analytics-policy-link');a.href='/privacy-policy#cookies-and-analytics';return a;};
+    const panel=make('section','ka-analytics-panel');panel.setAttribute('aria-labelledby','ka-analytics-title');
+    const head=make('h2');head.id='ka-analytics-title';const p=make('p');const link=policyLink();
+    const actions=make('div','ka-analytics-actions');
+    const accept=button(()=>applyChoice('granted',true));const decline=button(()=>applyChoice('denied',true));
+    actions.append(accept,decline);panel.append(head,p,actions,link);document.body.append(panel);
+    panel.hidden=choice==='granted'||choice==='denied';
+    function preferences(parent){
+      const field=make('fieldset','ka-analytics-options');const legend=make('legend');const help=make('p');const status=make('p','ka-analytics-status');status.setAttribute('aria-live','polite');
+      const group=make('div','ka-analytics-actions');const allow=button(()=>applyChoice('granted'));const deny=button(()=>applyChoice('denied'));
+      group.append(allow,deny);field.append(legend,help,status,group);
+      const privacy=parent===policySection?null:policyLink();if(privacy)field.append(privacy);
+      parent.append(field);controls.push({legend,help,status,allow,deny,privacy});
+    }
+    if(optionsBody)preferences(optionsBody);
+    if(policySection)preferences(policySection);
+    // Legacy pages without Site options: keep withdrawal accessible through a plain privacy link, not a new button.
+    let fallback=null;
+    if(!optionsBody&&!policySection&&!document.querySelector('a[href="/privacy-policy"],a[href="/privacy-policy/"],a[href="/privacy-policy.html"],a[href^="/privacy-policy#"],a[href^="https://kamogartistry.com/privacy-policy"]')){
+      fallback=policyLink();fallback.classList.add('ka-analytics-fallback');
+      (document.querySelector('footer .footer-bottom')||document.querySelector('footer')||document.body).append(fallback);
+    }
+    function sync(){
+      const selected=document.querySelector('button[data-language][aria-pressed="true"]')?.dataset.language;
+      const lang=selected||document.documentElement.lang.split('-')[0];const t=strings[lang]||strings.en;
+      head.textContent=t.title;p.textContent=t.notice;link.textContent=t.policy;accept.textContent=t.yes;decline.textContent=t.no;
+      if(fallback)fallback.textContent=t.fallback;
+      for(const c of controls){c.legend.textContent=t.prefs;c.help.textContent=t.help;c.status.textContent=choice==='granted'?t.on:choice==='denied'?t.off:t.pending;c.allow.textContent=t.enable;c.deny.textContent=t.disable;c.allow.setAttribute('aria-pressed',String(choice==='granted'));c.deny.setAttribute('aria-pressed',String(choice==='denied'));if(c.privacy)c.privacy.textContent=t.policy;}
+    }
+    function applyChoice(value,fromNotice=false){
+      const wasStarted=started;setChoice(value);panel.hidden=true;sync();
+      if(value==='granted')start();
+      else {window['ga-disable-'+GA]=true;removeCookies();if(wasStarted){location.reload();return;}}
+      // Do not focus the old footer (which used to jump visitors to the bottom of the page).
+      if(fromNotice&&panel.contains(document.activeElement))document.getElementById('settings-open')?.focus({preventScroll:true});
+    }
+    document.addEventListener('click',e=>{if(e.target.closest?.('button[data-language]'))queueMicrotask(sync);});
+    if(optionsBody&&'MutationObserver' in window){const observer=new MutationObserver(sync);for(const b of optionsBody.querySelectorAll('button[data-language]'))observer.observe(b,{attributes:true,attributeFilter:['aria-pressed']});}
+    window.addEventListener('storage',e=>{if(e.key!==key&&e.key!==null)return;let saved=null;try{saved=localStorage.getItem(key);}catch{}if(saved===choice)return;if(saved==='granted'){choice=saved;panel.hidden=true;sync();start();}else{choice=saved;window['ga-disable-'+GA]=true;removeCookies();if(started){location.reload();return;}panel.hidden=choice==='denied';sync();}});
+    sync();if(choice==='granted')start();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ui,{once:true});else ui();
 })();
