@@ -9,28 +9,64 @@
   gtag('consent','default',defaults);
   let choice=null, started=false;
   try{choice=localStorage.getItem(key);}catch{}
+  window['ga-disable-'+GA]=true;
   const canonical=()=>{try{const u=new URL(document.querySelector('link[rel="canonical"]')?.href);return u.origin===location.origin&&!u.search&&!u.hash?u:null;}catch{return null;}};
-  // Only known static public routes and query-free URLs. Tag Assistant's numeric debug flag is allowed.
-  const safeURL=()=>{const u=canonical();return !!u && u.pathname.replace(/\/$/,'')===location.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/\/$/,'')&&!location.hash&&(!location.search||/^\?gtm_debug=\d+$/.test(location.search));};
-  const active=()=>started&&choice==='granted'&&safeURL();
+  const privatePath=/(?:^|\/)(?:admin|api|private|account|auth|login|checkout|cart|track-order|order-tracking|orders?|support-desk|compliance|document-request|vendor-onboarding|tender-rfq-upload|secure-document-sharing|payment|payments|invoice|invoices|receipt|receipts|kyc|reset-password|dashboard)(?:[\/.-]|$)/i;
+  const route=p=>p.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/\/$/,'');
+  const campaignFields={utm_source:'campaign_source',utm_medium:'campaign_medium',utm_campaign:'campaign_name',utm_content:'campaign_content',utm_term:'campaign_term',utm_id:'campaign_id',utm_source_platform:null};
+  const autoIds=new Set(['gclid','dclid','gbraid','wbraid','msclkid','fbclid','ttclid','twclid','li_fat_id','igshid','srsltid','epik','_gl','mc_eid','mkt_tok']);
+  const slug=v=>/^[a-z0-9][a-z0-9_-]{0,79}$/i.test(v)&&!/[0-9]{7,}/.test(v)&&!/[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}/i.test(v);
+  function attribution(){
+    const u=canonical();
+    if(!u||route(u.pathname)!==route(location.pathname)||privatePath.test(u.pathname)||/^\/contact\//i.test(u.pathname)||location.hash)return null;
+    if(location.search.length>2048)return null;
+    const actual=new URL(location.href), fields={}, used=new Set(), strip=[];
+    for(const [name,value] of actual.searchParams){
+      if(used.has(name))return null;used.add(name);
+      if(Object.hasOwn(campaignFields,name)){
+        if(!slug(value))return null;
+        u.searchParams.set(name,value);
+        const field=campaignFields[name];if(field)fields[field]=value;
+      }else if(name==='gtm_debug'&&/^\d{1,20}$/.test(value)){}
+      else if(autoIds.has(name)&&/^[a-z0-9._~*+\-/=]{1,512}$/i.test(value)){strip.push(name);}
+      else return null;
+    }
+    return {url:u.href,fields,strip};
+  }
+  const active=()=>started&&choice==='granted'&&!!attribution();
   const setChoice=value=>{choice=value;try{localStorage.setItem(key,value);}catch{}};
   const section=()=>{const s=location.pathname.split('/')[1]?.replace(/\.html$/,'');return ['services','portfolio','gallery','campaigns','blog','marketplace','exhibitions','videos','contact','corporate-profile'].includes(s)?s:(!s?'home':'other');};
-  const blank={asset_id:null,asset_name:null,video_percent:null,site_language:null,gallery_direction:null};
+  const blank={asset_id:null,asset_name:null,video_percent:null,site_language:null,gallery_direction:null,social_platform:null,download_type:null,enquiry_type:null};
   function event(name,details={}){if(active())layer.push({event:name,commercial_section:section(),...blank,...details});}
   // Accept only same-origin published media paths, never link queries, captions, user input or form values.
   function media(raw,kind){try{const u=new URL(raw,location.href);const p=u.pathname;const rule=kind==='video'?/^\/assets\/(?:video|videos)\/[a-z0-9_./-]+\.(?:mp4|webm|ogg)$/i:/^\/assets\/img\/[a-z0-9_./-]+\.(?:webp|avif|png|jpe?g|gif)$/i;if(u.origin!==location.origin||u.search||u.hash||!rule.test(p)||p.includes('..')||/\/(?:brand|favicon|icons?|logos?|clients?|ui|private|uploads?)\//i.test(p))return null;let h=2166136261;for(const c of p)h=Math.imul(h^c.charCodeAt(0),16777619);return {asset_id:(h>>>0).toString(16).padStart(8,'0'),asset_name:p.split('/').pop().slice(0,100)};}catch{return null;}}
   function start(){
-    if(started||choice!=='granted'||!safeURL())return;
+    if(started||choice!=='granted')return;
+    const tracking=attribution();if(!tracking)return;
+    // Strip recognised click identifiers before loading Google; retain approved UTMs and debug flag.
+    if(tracking.strip.length){
+      try{const current=new URL(location.href);for(const name of tracking.strip)current.searchParams.delete(name);history.replaceState(history.state,'',current.href);}catch{return;}
+      if(!attribution())return;
+    }
     started=true; window['ga-disable-'+GA]=false;
     gtag('consent','update',{...defaults,analytics_storage:'granted'});
-    let ref='';try{if(document.referrer)ref=new URL(document.referrer).origin+'/';}catch{}
-    gtag('set',{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:canonical().href,page_referrer:ref});
-    layer.push({'gtm.start':Date.now(),event:'gtm.js',ka_page_location:canonical().href,ka_page_referrer:ref});
+    let ref='';try{if(document.referrer){const r=new URL(document.referrer);if(/^https?:$/.test(r.protocol))ref=r.origin+'/';}}catch{}
+    gtag('set',{allow_google_signals:false,allow_ad_personalization_signals:false,ads_data_redaction:true,url_passthrough:false,page_location:tracking.url,page_referrer:ref,...tracking.fields});
+    layer.push({'gtm.start':Date.now(),event:'gtm.js',ka_page_location:tracking.url,ka_page_referrer:ref});
     const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtm.js?id='+GTM;document.head.append(script);
     const name={services:'service_view',portfolio:'portfolio_view',gallery:'gallery_view',campaigns:'campaign_view',marketplace:'marketplace_view',exhibitions:'exhibition_view'}[section()];if(name)event(name);
+    if(/^\/marketplace\/products\/[^/]+/i.test(location.pathname))event('marketplace_product_view');
     watchImages();watchViewer();
   }
   function removeCookies(){for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const d of ['', '; domain=kamogartistry.com','; domain=.kamogartistry.com'])document.cookie=n+'=; Max-Age=0; path=/; Secure; SameSite=Lax'+d;}}}
+  const socialHosts={pinterest:['pinterest.com','pin.it','pinterest.co.uk'],linkedin:['linkedin.com','lnkd.in'],instagram:['instagram.com'],facebook:['facebook.com','fb.com','fb.me'],tiktok:['tiktok.com'],youtube:['youtube.com','youtu.be'],x:['x.com','twitter.com'],threads:['threads.net','threads.com']};
+  const socialPlatform=host=>Object.keys(socialHosts).find(key=>socialHosts[key].some(domain=>host===domain||host.endsWith('.'+domain)));
+  const enquiries={
+    'request-quotation':['rfq_click','quotation'], 'quotation-request':['rfq_click','quotation'],
+    'request-proposal':['proposal_request_click','proposal'], 'tender-rfq-upload':['tender_rfq_click','tender'],
+    'free-10-minute-consult':['consultation_click','consultation'], 'general-inquiry':['general_enquiry_click','general']
+  };
+  const publicPDF=p=>/^\/assets\/docs\/kamog-artistry-[a-z0-9_-]+\.pdf$/i.test(p)||/^\/assets\/docs\/(?:public|brochures|catalogues)\/[a-z0-9_-]+\.pdf$/i.test(p);
   document.addEventListener('click',e=>{
     if(!active())return;
     const target=e.target;
@@ -38,12 +74,17 @@
     if(['en','fr','sw'].includes(lang))event('language_switch',{site_language:lang});
     const a=target.closest?.('a[href]');if(!a)return;
     let u;try{u=new URL(a.getAttribute('href'),location.href);}catch{return;}
-    if(u.protocol==='tel:')event('phone_click');
-    else if(u.protocol==='mailto:')event('email_click');
-    else if(['wa.me','api.whatsapp.com','web.whatsapp.com','www.whatsapp.com'].includes(u.hostname))event('whatsapp_click');
-    else if(u.origin===location.origin&&/^\/contact\/(request-quotation|tender-rfq-upload|request-proposal|quotation-request)(?:\/|$)/.test(u.pathname))event('rfq_click');
-    else if(u.origin===location.origin&&a.hasAttribute('download')){const m=media(a.href,'image');if(m)event('image_download',m);}
-    else if(u.origin===location.origin&&/^\/assets\/docs\/kamog-artistry-[a-z0-9_-]+\.pdf$/i.test(u.pathname)&&!u.search&&!u.hash)event('profile_download');
+    if(u.protocol==='tel:')event('phone_click',{enquiry_type:'phone'});
+    else if(u.protocol==='mailto:')event('email_click',{enquiry_type:'email'});
+    else if(u.protocol==='https:'&&['wa.me','api.whatsapp.com','web.whatsapp.com','www.whatsapp.com','whatsapp.com'].includes(u.hostname))event('whatsapp_click',{enquiry_type:'whatsapp'});
+    else if(u.origin===location.origin){
+      const match=u.pathname.match(/^\/contact\/([^/]+)(?:\/|$)/i);const type=match?.[1].toLowerCase();const entry=type&&Object.hasOwn(enquiries,type)?enquiries[type]:null;
+      if(entry){event(entry[0],{enquiry_type:entry[1]});if(entry[0]==='proposal_request_click'||entry[0]==='tender_rfq_click')event('rfq_click',{enquiry_type:entry[1]});return;}
+      if(!u.search&&!u.hash&&publicPDF(u.pathname)){
+        const profile=/^\/assets\/docs\/kamog-artistry-[a-z0-9_-]+\.pdf$/i.test(u.pathname);
+        event(profile?'profile_download':'file_download',{download_type:profile?'company_document':'public_document'});
+      }else if(a.hasAttribute('download')){const m=media(a.href,'image');if(m)event('image_download',m);}
+    }else if(u.protocol==='https:'){const platform=socialPlatform(u.hostname);if(platform)event('social_profile_click',{social_platform:platform});}
   },true);
   // One view per distinct published asset per page after >=50% visibility for a full second.
   const seen=new Set(), timers=new Map();let io,domObserver;
@@ -69,9 +110,9 @@
   function ui(){
     // Reuse the existing Site options dialog; never create a floating preferences button.
     const strings={
-      en:{title:'Analytics cookies',notice:'We use optional analytics cookies to understand visits and improve our website. You can decline and continue browsing.',policy:'Privacy policy',yes:'Accept analytics',no:'Decline analytics',prefs:'Analytics & privacy',help:'Optional analytics cookies measure visits and interactions. Advertising cookies are off.',on:'Analytics is allowed.',off:'Analytics is declined.',pending:'Analytics is off until you accept.',enable:'Allow analytics',disable:'Decline analytics',fallback:'Privacy & analytics settings'},
-      fr:{title:'Cookies de mesure d’audience',notice:'Nous utilisons des cookies de mesure d’audience facultatifs pour comprendre les visites et améliorer notre site. Vous pouvez refuser et continuer à naviguer.',policy:'Politique de confidentialité',yes:'Accepter',no:'Refuser',prefs:'Audience et confidentialité',help:'Les cookies facultatifs mesurent les visites et les interactions. Les cookies publicitaires sont désactivés.',on:'Mesure d’audience autorisée.',off:'Mesure d’audience refusée.',pending:'La mesure d’audience reste désactivée sans votre accord.',enable:'Autoriser',disable:'Refuser',fallback:'Confidentialité et audience'},
-      sw:{title:'Vidakuzi vya uchanganuzi',notice:'Tunatumia vidakuzi vya hiari vya uchanganuzi kuelewa ziara na kuboresha tovuti. Unaweza kukataa na kuendelea kuvinjari.',policy:'Sera ya faragha',yes:'Kubali uchanganuzi',no:'Kataa uchanganuzi',prefs:'Uchanganuzi na faragha',help:'Vidakuzi vya hiari hupima ziara na matumizi ya tovuti. Vidakuzi vya matangazo vimezimwa.',on:'Uchanganuzi umeruhusiwa.',off:'Uchanganuzi umekataliwa.',pending:'Uchanganuzi umezimwa hadi ukubali.',enable:'Ruhusu uchanganuzi',disable:'Kataa uchanganuzi',fallback:'Mipangilio ya faragha na uchanganuzi'}
+      en:{title:'Website analytics',notice:'Help us understand how our website is used by allowing analytics cookies.',policy:'Privacy policy',yes:'Allow',no:'Decline',prefs:'Cookie preferences',help:'Analytics cookies measure visits and interactions.',on:'Allowed',off:'Declined',pending:'Not selected',enable:'Allow',disable:'Decline',fallback:'Cookie preferences',change:'Change your preference under Options.'},
+      fr:{title:'Mesure d’audience',notice:'Autorisez les cookies de mesure d’audience pour nous aider à comprendre comment notre site est utilisé.',policy:'Confidentialité',yes:'Autoriser',no:'Refuser',prefs:'Préférences de cookies',help:'Ces cookies mesurent les visites et les interactions.',on:'Autorisés',off:'Refusés',pending:'Aucun choix',enable:'Autoriser',disable:'Refuser',fallback:'Préférences de cookies',change:'Modifiez votre choix dans Options.'},
+      sw:{title:'Takwimu za tovuti',notice:'Ruhusu vidakuzi vya uchanganuzi ili kutusaidia kuelewa jinsi tovuti yetu inavyotumiwa.',policy:'Sera ya faragha',yes:'Ruhusu',no:'Kataa',prefs:'Mipangilio ya vidakuzi',help:'Vidakuzi hivi hupima ziara na matumizi ya tovuti.',on:'Vimeruhusiwa',off:'Vimekataliwa',pending:'Bado hujachagua',enable:'Ruhusu',disable:'Kataa',fallback:'Mipangilio ya vidakuzi',change:'Badili chaguo lako kwenye Mipangilio.'}
     };
     const options=document.getElementById('site-settings');
     const optionsBody=options?.querySelector('.panel-body');
@@ -84,7 +125,8 @@
     const head=make('h2');head.id='ka-analytics-title';const p=make('p');const link=policyLink();
     const actions=make('div','ka-analytics-actions');
     const accept=button(()=>applyChoice('granted',true));const decline=button(()=>applyChoice('denied',true));
-    actions.append(accept,decline);panel.append(head,p,actions,link);document.body.append(panel);
+    const foot=make('div','ka-analytics-foot');const change=make('span');foot.append(change,link);
+    actions.append(accept,decline);panel.append(head,p,actions,foot);document.body.append(panel);
     panel.hidden=choice==='granted'||choice==='denied';
     function preferences(parent){
       const field=make('fieldset','ka-analytics-options');const legend=make('legend');const help=make('p');const status=make('p','ka-analytics-status');status.setAttribute('aria-live','polite');
@@ -104,7 +146,7 @@
     function sync(){
       const selected=document.querySelector('button[data-language][aria-pressed="true"]')?.dataset.language;
       const lang=selected||document.documentElement.lang.split('-')[0];const t=strings[lang]||strings.en;
-      head.textContent=t.title;p.textContent=t.notice;link.textContent=t.policy;accept.textContent=t.yes;decline.textContent=t.no;
+      head.textContent=t.title;p.textContent=t.notice;link.textContent=t.policy;accept.textContent=t.yes;decline.textContent=t.no;change.textContent=optionsBody?t.change:'';change.hidden=!optionsBody;
       if(fallback)fallback.textContent=t.fallback;
       for(const c of controls){c.legend.textContent=t.prefs;c.help.textContent=t.help;c.status.textContent=choice==='granted'?t.on:choice==='denied'?t.off:t.pending;c.allow.textContent=t.enable;c.deny.textContent=t.disable;c.allow.setAttribute('aria-pressed',String(choice==='granted'));c.deny.setAttribute('aria-pressed',String(choice==='denied'));if(c.privacy)c.privacy.textContent=t.policy;}
     }
