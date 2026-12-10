@@ -362,11 +362,6 @@
       "permanent": true
     },
     {
-      "source": "/services/custom-merchandise-uganda/branded-notebooks-uganda",
-      "destination": "/services/custom-merchandise-uganda/promotional-items-uganda",
-      "permanent": true
-    },
-    {
       "source": "/services/event-branding-kampala/event-flyer-poster-printing-kampala",
       "destination": "/services/event-branding-kampala",
       "permanent": true
@@ -738,6 +733,26 @@
     {
       "source": "/menu/equinox",
       "destination": "/portfolio/equinox-restaurant-menu-design-kisasi-kulambiro/digital-menu",
+      "permanent": true
+    },
+    {
+      "source": "/services/printing-services-kampala/business-card-printing-kampala/pricing",
+      "destination": "/services/printing-services-kampala/business-card-printing-prices-kampala",
+      "permanent": true
+    },
+    {
+      "source": "/services/printing-services-kampala/banner-printing-prices-kampala",
+      "destination": "/services/printing-services-kampala/banner-printing-kampala/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/services/printing-services-kampala/flyer-printing-prices-kampala",
+      "destination": "/services/printing-services-kampala/flyer-printing-kampala/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/services/printing-services-kampala/brochure-printing-prices-kampala",
+      "destination": "/services/printing-services-kampala/brochure-printing-kampala/pricing",
       "permanent": true
     }
   ],
