@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 
 const file = new URL('../assets/data/editorial-news.json', import.meta.url);
+const PUBLICATION = 'Kamog Artistry Insights';
 const SITE = 'https://kamogartistry.com';
 const period = 48 * 60 * 60 * 1000;
 const MAX_NEWS = 1000;
@@ -14,7 +15,7 @@ function timestampOf(value) {
 }
 
 function valid(item) {
-  if (!item || typeof item.title !== 'string' || !item.title.trim() || !Number.isFinite(timestampOf(item.publishedAt))) return false;
+  if (!item || typeof item.title !== 'string' || !item.title.trim() || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(item.title) || !Number.isFinite(timestampOf(item.publishedAt))) return false;
   try {
     const u = new URL(item.url);
     return u.origin === SITE && !u.hash && !u.search && /^\/blog\/[a-z0-9][a-z0-9-]*(?:\/[a-z0-9][a-z0-9-]*)*$/.test(u.pathname)
@@ -29,11 +30,11 @@ function valid(item) {
 export function newsSitemap(records, now = Date.now()) {
   if (!Array.isArray(records)) throw Error('Invalid manual news registry');
   const seen = new Set();
-  const accepted = records.filter(valid).filter(item => {
+  const accepted = records.filter(valid).filter(item => timestampOf(item.publishedAt) <= now).sort((a, b) => timestampOf(b.publishedAt) - timestampOf(a.publishedAt)).filter(item => {
     if (seen.has(item.url)) return false;
     seen.add(item.url);
-    return timestampOf(item.publishedAt) <= now;
-  }).sort((a, b) => timestampOf(b.publishedAt) - timestampOf(a.publishedAt));
+    return true;
+  });
 
   const fresh = accepted.filter(item => now - timestampOf(item.publishedAt) < period).slice(0, MAX_NEWS);
   const older = fresh.length ? [] : accepted.filter(item => now - timestampOf(item.publishedAt) >= period).slice(0, 1);
@@ -42,7 +43,7 @@ export function newsSitemap(records, now = Date.now()) {
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
     + rows.map(item => '  <url>\n    <loc>' + escapeXML(item.url) + '</loc>\n'
       + (fresh.includes(item) ? '    <news:news>\n'
-        + '      <news:publication><news:name>Kamog Artistry (U) Ltd</news:name><news:language>en</news:language></news:publication>\n'
+        + '      <news:publication><news:name>' + escapeXML(PUBLICATION) + '</news:name><news:language>en</news:language></news:publication>\n'
         + '      <news:publication_date>' + escapeXML(item.publishedAt) + '</news:publication_date>\n'
         + '      <news:title>' + escapeXML(item.title) + '</news:title>\n'
         + '    </news:news>\n' : '')

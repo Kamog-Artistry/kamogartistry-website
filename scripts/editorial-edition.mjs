@@ -76,6 +76,13 @@ async function firstPublication(record, firstRelease, now, readPublic) {
 function setPublication(source, timestamp) {
   const date = new Date(timestamp);
   const label = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Kampala', day: 'numeric', month: 'long', year: 'numeric' }).format(date);
+  // A dated article or an unrelated page must never be re-stamped.
+  if (!/<meta\b[^>]*name=["']kamog-edition["'][^>]*>/i.test(source)) return source;
+  if (/<meta\b[^>]*property=["']article:published_time["'][^>]*>/i.test(source)) return source;
+  for (const match of source.matchAll(graphPattern)) {
+    const graph = JSON.parse(match[2]);
+    if ((graph['@graph'] || [graph]).some(node => ['NewsArticle','BlogPosting','Article'].includes(node['@type']) && node.datePublished)) return source;
+  }
   let output = source.replace(/<time data-edition-date="2026-12"[^>]*>[^<]*<\/time>/g,
     '<time data-edition-date="2026-12" datetime="' + timestamp + '">' + label + '</time>');
   if (!output.includes('<meta name="kamog-edition" content="' + edition + '">')) return output;
@@ -102,42 +109,18 @@ export async function prepareEdition({ root = process.cwd(), firstRelease = 'rev
   const recordFile = path.join(root, recordPath);
   const record = JSON.parse(await fs.readFile(recordFile, 'utf8'));
   const timestamp = await firstPublication(record, firstRelease, now, readPublic);
-  const news = [];
-  const members = new Set([site + '/blog']);
-
+  // Keep editorial-news.json and sitemap-blog.xml manually curated. Review
+  // and repeat builds must be read-only for all previously published pages.
+  const registry = JSON.parse(await fs.readFile(path.join(root, 'assets/data/editorial-news.json'), 'utf8'));
+  if (!Array.isArray(registry)) throw new Error('Invalid manual news registry');
+  if (!timestamp || record.publishedAt) return { publishedAt: record.publishedAt || null, recordedNewsArticles: registry.length };
   for (const file of await articles(root)) {
     const before = await fs.readFile(file, 'utf8');
-    const source = timestamp ? setPublication(before, timestamp) : before;
+    const source = setPublication(before, timestamp);
     if (source !== before) await atomicText(file, source);
-    const canonical = source.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
-    if (!canonical || !canonical.startsWith(site + '/blog')) continue;
-    if (source.includes('<meta name="kamog-edition" content="' + edition + '">')) members.add(canonical);
-    for (const match of source.matchAll(graphPattern)) {
-      const graph = JSON.parse(match[2]);
-      for (const node of graph['@graph'] || [graph]) {
-        if (node['@type'] !== 'NewsArticle' || !node.datePublished || !node.headline) continue;
-        if (node.url && node.url !== canonical) continue;
-        news.push({ url: canonical, title: node.headline, publishedAt: publicationValue(node.datePublished) });
-      }
-    }
   }
-  if (timestamp) {
-    const file = path.join(root, 'sitemap-blog.xml');
-    const source = await fs.readFile(file, 'utf8');
-    const date = kampalaTime(new Date(timestamp)).slice(0, 10);
-    const sitemap = source.replace(/<url>[\s\S]*?<\/url>/g, block => {
-      if (!members.has(block.match(/<loc>([^<]*)<\/loc>/)?.[1])) return block;
-      return block.replace(/<lastmod>([^<]+)<\/lastmod>/, (tag, previous) =>
-        previous < date ? '<lastmod>' + cleanText(date) + '</lastmod>' : tag);
-    });
-    if (sitemap !== source) await atomicText(file, sitemap);
-  }
-
-  const byURL = new Map(news.map(item => [item.url, item]));
-  const ordered = Array.from(byURL.values()).sort((a, b) => timestampOf(b.publishedAt) - timestampOf(a.publishedAt));
-  await atomicText(path.join(root, 'assets/data/editorial-news.json'), pretty(ordered));
-  if (timestamp && !record.publishedAt) await atomicText(recordFile, pretty({ ...record, publishedAt: timestamp }));
-  return { publishedAt: timestamp, recordedNewsArticles: ordered.length };
+  await atomicText(recordFile, pretty({ ...record, publishedAt: timestamp }));
+  return { publishedAt: timestamp, recordedNewsArticles: registry.length };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
