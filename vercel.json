@@ -667,27 +667,17 @@
     },
     {
       "source": "/marketplace/products/signage/single-pole-road-light-box-signage/index.html",
-      "destination": "/marketplace/category/signage",
+      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
       "permanent": true
     },
     {
       "source": "/marketplace/products/signage/double-sided-road-light-box-signage/index.html",
-      "destination": "/marketplace/category/signage",
+      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
       "permanent": true
     },
     {
       "source": "/marketplace/products/signage/light-box-signage-single-side/index.html",
-      "destination": "/marketplace/category/signage",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/category/banners",
-      "destination": "/marketplace/categories",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/category/signage",
-      "destination": "/marketplace/categories",
+      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
       "permanent": true
     },
     {
@@ -753,6 +743,131 @@
     {
       "source": "/services/printing-services-kampala/brochure-printing-prices-kampala",
       "destination": "/services/printing-services-kampala/brochure-printing-kampala/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/signage/single-pole-road-light-box-signage",
+      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/single-pole-road-light-box-signage",
+      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/signage/double-sided-road-light-box-signage",
+      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/double-sided-road-light-box-signage",
+      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/signage/light-box-signage-single-side",
+      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/light-box-signage-single-side",
+      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/screen-printed-tshirts",
+      "destination": "/marketplace/products/apparels/screen-printed-tshirts",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/school-sportswear-tshirts",
+      "destination": "/marketplace/products/apparels/school-sportswear-tshirts",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/embroidered-polo-shirts",
+      "destination": "/marketplace/products/apparels/embroidered-polo-shirts",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/embroidered-caps",
+      "destination": "/marketplace/products/apparels/embroidered-caps",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/painted-metal-road-signage",
+      "destination": "/marketplace/products/signage/painted-metal-road-signage",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/insulated-bamboo-flasks",
+      "destination": "/marketplace/products/branded-merchandise/insulated-bamboo-flasks",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/travel-mugs",
+      "destination": "/marketplace/products/branded-merchandise/travel-mugs",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/normal-mugs",
+      "destination": "/marketplace/products/branded-merchandise/normal-mugs",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/branded-corporate-umbrellas-big-with-dtf-printing",
+      "destination": "/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/aluminium-broad-base-roll-up-banners",
+      "destination": "/marketplace/products/banners/aluminium-broad-base-roll-up-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/l-shape-tear-drop-banners",
+      "destination": "/marketplace/products/banners/l-shape-tear-drop-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/x-stand-banners",
+      "destination": "/marketplace/products/banners/x-stand-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/backdrop-banners",
+      "destination": "/marketplace/products/banners/backdrop-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/small-base-roll-up-banners",
+      "destination": "/marketplace/products/banners/small-base-roll-up-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/door-frame-banners",
+      "destination": "/marketplace/products/banners/door-frame-banners",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/pastel-cream-certificate",
+      "destination": "/marketplace/products/stationery/pastel-cream-certificate",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/printed-a4-certificates-normal-artboard-paper",
+      "destination": "/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/branded-plastic-pens",
+      "destination": "/marketplace/products/stationery/branded-plastic-pens",
+      "permanent": true
+    },
+    {
+      "source": "/marketplace/products/metalic-branded-pens",
+      "destination": "/marketplace/products/stationery/metalic-branded-pens",
       "permanent": true
     }
   ],
