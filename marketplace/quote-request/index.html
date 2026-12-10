@@ -1007,6 +1007,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon/favicon.svg">
+<script defer src="/assets/js/contact-forms.js"></script>
 </head>
 
 <body class="marketplace-body">
@@ -1393,8 +1394,8 @@
                       <button class="form-btn primary" type="submit">Generate Quote Summary</button>
                       <button class="form-btn secondary" type="button" id="loadCartIntoFormBtn">Use Saved Cart Items</button>
                     </div>
-                    <div class="status-line" id="formStatus">Your draft saves automatically in this browser.</div>
-                  </form>
+                    <div class="status-line" id="formStatus">Your details remain on this page until you submit.</div>
+                  <div class="field" style="grid-column:1/-1"><label for="ka-enquiry-files">Attachments (optional)</label><input type="file" id="ka-enquiry-files" multiple accept=".pdf,.docx,.xlsx,.pptx,.csv,.jpg,.jpeg,.png,.webp,.tif,.tiff"><small>Up to five files, 10 MB combined. Files await security inspection.</small><div data-enquiry-panel></div><small>Details and files are handled according to our <a href="/privacy-policy">privacy policy</a>.</small><button type="button" class="btn btn-primary" id="ka-submit-enquiry" disabled>Submit quotation request</button><noscript><p>Online submission requires JavaScript. Use email or WhatsApp instead.</p></noscript></div></form>
                 </div>
               </article>
 
@@ -1772,8 +1773,8 @@
 
       function saveDraftState() {
         const payload = getFormFields();
-        localStorage.setItem(QUOTE_DRAFT_KEY, JSON.stringify(payload));
-        els.formStatus.textContent = 'Your draft saves automatically in this browser.';
+        try { localStorage.removeItem(QUOTE_DRAFT_KEY); } catch {}
+        els.formStatus.textContent = 'Your details remain on this page until you submit.';
       }
 
       function restoreDraftState() {
@@ -1930,11 +1931,12 @@
       }
 
       function init() {
-        restoreDraftState();
+        try { localStorage.removeItem(QUOTE_DRAFT_KEY); } catch {}
         renderSavedCart();
         updateCartCountBadges();
         updateSendLinks(els.quoteDraft.value);
         bindEvents();
+        if(window.KamogEnquiry){window.KamogEnquiry.mount({form:els.quoteRequestForm,button:document.getElementById('ka-submit-enquiry'),panel:document.querySelector('[data-enquiry-panel]'),attachment:document.getElementById('ka-enquiry-files'),type:'marketplace_quote',fields:()=>{const f=getFormFields();return {name:f.fullName,email:f.emailAddress,phone_whatsapp:f.phoneNumber||'',organization:f.companyName||'',summary:buildQuoteSummary()};},onSuccess:()=>{try{localStorage.removeItem(QUOTE_DRAFT_KEY)}catch{}}});}
       }
 
       if (document.readyState === 'loading') {

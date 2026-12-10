@@ -13,7 +13,7 @@
   <title>Checkout | Marketplace | Kamog Artistry (U) Ltd</title>
   <meta
     name="description"
-    content="Complete your marketplace checkout with Kamog Artistry (U) Ltd. Review final items, submit customer details and send your order by WhatsApp or email with an invoice PDF."
+    content="Complete your marketplace checkout with Kamog Artistry (U) Ltd. Review final items, submit customer details and send your order by WhatsApp or email with an order request PDF."
   />
   <link rel="canonical" href="https://kamogartistry.com/marketplace/checkout/" />
 
@@ -21,13 +21,13 @@
   <meta property="og:site_name" content="Kamog Artistry (U) Ltd" />
   <meta property="og:locale" content="en_UG" />
   <meta property="og:title" content="Checkout | Marketplace | Kamog Artistry (U) Ltd" />
-  <meta property="og:description" content="Send your final marketplace order by WhatsApp or email with a generated invoice PDF." />
+  <meta property="og:description" content="Send your final marketplace order by WhatsApp or email with a generated order request PDF." />
   <meta property="og:url" content="https://kamogartistry.com/marketplace/checkout/" />
   <meta property="og:image" content="https://kamogartistry.com/assets/img/og/home-og.jpg" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Checkout | Marketplace | Kamog Artistry (U) Ltd" />
-  <meta name="twitter:description" content="Send your final marketplace order by WhatsApp or email with a generated invoice PDF." />
+  <meta name="twitter:description" content="Send your final marketplace order by WhatsApp or email with a generated order request PDF." />
   <meta name="twitter:image" content="https://kamogartistry.com/assets/img/og/home-og.jpg" />
 
   <link rel="preconnect" href="https://kamogartistry.com" crossorigin />
@@ -330,6 +330,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png">
 <link rel="apple-touch-icon" href="/assets/img/favicon/apple-touch-icon.png">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon/favicon.svg">
+<script defer src="/assets/js/contact-forms.js"></script>
 </head>
 
 <body class="marketplace-body">
@@ -460,7 +461,7 @@
             Review your final cart items, fill in customer details, then send the full order to Kamog Artistry by WhatsApp or email.
           </p>
           <p>
-            A branded invoice PDF is generated first, then your order summary opens with the same order reference.
+            A branded order request PDF is generated first, then your order summary opens with the same order reference.
           </p>
 
           <div class="hero-actions">
@@ -486,8 +487,8 @@
           </div>
           <div class="hero-stat">
             <div>
-              <strong>Order reference</strong>
-              <span>Generated automatically for invoice and checkout</span>
+              <strong>Provisional cart reference</strong>
+              <span>Generated automatically for order request and checkout</span>
             </div>
             <div class="value" id="heroOrderRef">KA-ORDER-00000000-0100</div>
           </div>
@@ -500,14 +501,14 @@
             <div class="section-head">
               <div class="section-head-copy">
                 <h2 id="customer-details-title">Customer details</h2>
-                <p>These details are added to the invoice and final order message sent to our team.</p>
+                <p>These details are added to the order request and final order message sent to our team.</p>
               </div>
             </div>
 
             <div class="notice" role="note" aria-label="Checkout note">
               <div aria-hidden="true">📝</div>
               <p>
-                <strong>Please note:</strong> clicking WhatsApp or Email checkout first generates and downloads your invoice PDF, then opens the order message with the same reference.
+                <strong>Please note:</strong> clicking WhatsApp or Email checkout first generates and downloads your order request PDF, then opens the order message with the same reference.
               </p>
             </div>
 
@@ -524,7 +525,7 @@
 
               <div class="field">
                 <label for="customerEmail">Email address</label>
-                <input id="customerEmail" name="customerEmail" type="email" placeholder="you@example.com" />
+                <input id="customerEmail" name="customerEmail" type="email" required placeholder="you@example.com" />
               </div>
 
               <div class="field">
@@ -569,9 +570,9 @@
               <div class="field is-full">
                 <label for="checkoutNotes">Final checkout notes</label>
                 <textarea id="checkoutNotes" name="checkoutNotes" placeholder="Any final message, branding direction, procurement note or approval reference."></textarea>
-                <small>This is separate from saved cart notes and will be added to the final checkout message and invoice note section.</small>
+                <small>This is separate from saved cart notes and will be added to the final checkout message and order request note section.</small>
               </div>
-            </form>
+            <div class="field" style="grid-column:1/-1"><label for="ka-enquiry-files">Attachments (optional)</label><input type="file" id="ka-enquiry-files" multiple accept=".pdf,.docx,.xlsx,.pptx,.csv,.jpg,.jpeg,.png,.webp,.tif,.tiff"><small>Up to five files, 10 MB combined. Files await security inspection.</small><div data-enquiry-panel></div><small>Details and files are handled according to our <a href="/privacy-policy">privacy policy</a>.</small><button type="button" class="btn btn-primary" id="ka-submit-enquiry" disabled>Submit order request</button><noscript><p>Online submission requires JavaScript. Use email or WhatsApp instead.</p></noscript></div></form>
           </section>
 
           <section class="section-card" aria-labelledby="final-items-title">
@@ -598,7 +599,7 @@
 
             <div class="summary-lines">
               <div class="summary-line">
-                <span>Order reference</span>
+                <span>Provisional cart reference</span>
                 <span id="summaryOrderRef">KA-ORDER-00000000-0100</span>
               </div>
               <div class="summary-line">
@@ -628,8 +629,8 @@
             </p>
 
             <div class="summary-actions">
-              <button class="btn btn-primary" id="completeCheckoutBtn" type="button">Complete Checkout</button>
-              <button class="btn btn-secondary" id="emailCheckoutBtn" type="button">Checkout by Email</button>
+              <button class="btn btn-primary" id="completeCheckoutBtn" type="button">Continue via WhatsApp</button>
+              <button class="btn btn-secondary" id="emailCheckoutBtn" type="button">Continue via Email</button>
               <a class="btn btn-dark" href="/marketplace/cart/">Back to Cart</a>
             </div>
           </section>
@@ -867,7 +868,7 @@
       }
 
       function saveCheckoutDetails() {
-        localStorage.setItem(CHECKOUT_DETAILS_KEY, JSON.stringify(readCheckoutDetails()));
+        try { localStorage.removeItem(CHECKOUT_DETAILS_KEY); } catch {}
       }
 
       function currencyToNumber(value) {
@@ -1168,7 +1169,7 @@
         const lines = [];
         lines.push("Hello Kamog Artistry, I would like to complete this marketplace order:");
         lines.push("");
-        lines.push(`ORDER REFERENCE: ${orderRef}`);
+        lines.push(`PROVISIONAL CART REFERENCE: ${orderRef}`);
         lines.push(`VALIDITY: ${validity}`);
         lines.push("");
         lines.push("CUSTOMER DETAILS");
@@ -1352,7 +1353,7 @@
         doc.setTextColor(...blue);
         doc.setFont("helvetica", "bold");
         doc.setFontSize(34);
-        doc.text("INVOICE", 448, 192, { angle: 270 });
+        doc.text("ORDER REQUEST", 448, 192, { angle: 270 });
         doc.restoreGraphicsState();
 
         doc.setFillColor(...yellow);
@@ -1361,7 +1362,7 @@
         doc.setTextColor(...dark);
         doc.setFont("helvetica", "bold");
         doc.setFontSize(14);
-        doc.text("INVOICE No.", 521, 73, { align: "center" });
+        doc.text("DRAFT No.", 521, 73, { align: "center" });
         doc.text("DATE:", 521, 139, { align: "center" });
 
         doc.setDrawColor(...dark);
@@ -1394,7 +1395,7 @@
         drawDetailLine("CONTACT:", details.customerPhone || "-", rightColStart, 412, y, rightColEnd);
         y += rowGap;
         drawDetailLine("VALIDITY:", validity, left, 116, y, leftColEnd);
-        drawDetailLine("INVOICE REF. NO:", printableInvoiceRef, rightColStart, 472, y, rightColEnd);
+        drawDetailLine("DRAFT REF. NO:", printableInvoiceRef, rightColStart, 472, y, rightColEnd);
 
         const tableTop = 366;
         doc.setFillColor(...blue);
@@ -1498,7 +1499,7 @@
       async function handleCheckout(channel) {
         if (!validateForm()) return;
         if (!window.jspdf || !window.jspdf.jsPDF) {
-          showToast("PDF unavailable", "The invoice library failed to load. Please refresh and try again.");
+          showToast("PDF unavailable", "The PDF library failed to load. Please refresh and try again.");
           return;
         }
 
@@ -1508,18 +1509,18 @@
           const message = buildOrderMessage();
 
           if (channel === "whatsapp") {
-            showToast("Invoice downloaded", `Opening WhatsApp. Attach ${pdfName} if needed.`);
+            showToast("Order request downloaded", `Opening WhatsApp. Attach ${pdfName} if needed.`);
             const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
             setTimeout(() => { window.location.href = url; }, 600);
             return;
           }
 
           const subject = encodeURIComponent(`Marketplace Checkout Order ${getOrCreateOrderReference()} - Kamog Artistry`);
-          const body = encodeURIComponent(`${message}\n\nInvoice PDF downloaded separately: ${pdfName}`);
-          showToast("Invoice downloaded", `Opening email. Attach ${pdfName} if needed.`);
+          const body = encodeURIComponent(`${message}\n\nOrder request PDF downloaded separately: ${pdfName}`);
+          showToast("Order request downloaded", `Opening email. Attach ${pdfName} if needed.`);
           setTimeout(() => { window.location.href = `mailto:${SALES_EMAIL}?subject=${subject}&body=${body}`; }, 600);
         } catch (error) {
-          showToast("Checkout error", error.message || "Unable to generate invoice PDF.");
+          showToast("Checkout error", error.message || "Unable to generate order request PDF.");
         }
       }
 
@@ -1547,10 +1548,12 @@
       }
 
       function boot() {
+        try { localStorage.removeItem(CHECKOUT_DETAILS_KEY); } catch {}
         hydrateCheckoutDetails();
         renderItems();
         updateSummary();
         bindEvents();
+        if(window.KamogEnquiry){window.KamogEnquiry.mount({form:els.checkoutForm||document.getElementById('checkoutForm'),button:document.getElementById('ka-submit-enquiry'),panel:document.querySelector('[data-enquiry-panel]'),attachment:document.getElementById('ka-enquiry-files'),type:'marketplace_order',validate:()=>getNormalizedCart().length>0&&validateForm()!==false,fields:()=>{const f=readCheckoutDetails();return {name:f.customerName,email:f.customerEmail,phone_whatsapp:f.customerPhone||'',organization:f.companyName||'',summary:'Order request only; prices and delivery subject to company confirmation.\n'+buildOrderMessage()};},onSuccess:(x)=>{els.heroOrderRef.textContent=x.reference;els.summaryOrderRef.textContent=x.reference;try{localStorage.removeItem(CHECKOUT_DETAILS_KEY)}catch{}}});}
       }
 
       if (document.readyState === "loading") {

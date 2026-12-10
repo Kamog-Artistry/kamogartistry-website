@@ -1,33 +1,32 @@
-const maxAttachmentBytes = 10_000_000;
-
-for (const form of document.querySelectorAll('.contact-form')) {
-  const attachment = form.querySelector('input[type="file"]');
-  const error = form.querySelector('.contact-file-error');
-  const whatsapp = form.querySelector('[data-contact-whatsapp]');
-
-  function checkAttachments() {
-    const bytes = Array.from(attachment.files).reduce((total, file) => total + file.size, 0);
-    const message = bytes > maxAttachmentBytes
-      ? 'Attachments exceed 10 MB. Remove a file or include a share link in your message.'
-      : '';
-    attachment.setCustomValidity(message);
-    error.textContent = message;
-    error.hidden = !message;
-  }
-
-  attachment.addEventListener('change', checkAttachments);
-  whatsapp.addEventListener('click', (event) => {
-    if (!form.reportValidity()) {
-      event.preventDefault();
-      return;
-    }
-    const lines = [form.dataset.whatsappTitle];
-    for (const field of form.querySelectorAll('[data-label]:not([type="file"])')) {
-      if (field.value.trim()) lines.push(`${field.dataset.label}: ${field.value.trim()}`);
-    }
-    if (attachment.files.length) lines.push('I will attach the files in WhatsApp.');
-    const url = new URL('https://wa.me/256775251445');
-    url.searchParams.set('text', lines.join('\n'));
-    whatsapp.href = url.href;
-  });
-}
+(()=>{
+'use strict';
+const endpoint='/api/contact-submit',max=10000000;
+const types={pdf:'application/pdf',docx:'application/vnd.openxmlformats-officedocument.wordprocessingml.document',xlsx:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',pptx:'application/vnd.openxmlformats-officedocument.presentationml.presentation',csv:'text/csv',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',tif:'image/tiff',tiff:'image/tiff'};
+const make=(tag,text,attrs={})=>{let n=document.createElement(tag);if(text)n.textContent=text;for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;};
+const newKey=()=>({key:crypto.randomUUID(),capability:Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('')});
+const post=async b=>{const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),signal:AbortSignal.timeout(45000)});let x;try{x=await r.json();}catch{throw Error('Submission service unavailable. Please retry or contact us directly.');}if(!r.ok)throw Error(x.error||'Submission not confirmed. Please try again.');return x;};
+let configPromise,turnPromise;function config(){return configPromise||=(fetch(endpoint,{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error('Service unavailable');return r.json();}));}
+function turnstile(){return turnPromise||=new Promise((resolve,reject)=>{if(window.turnstile)return resolve(window.turnstile);let s=make('script','',{src:'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit',async:'',defer:''});s.onload=()=>{if(window.turnstile)window.turnstile.ready(()=>resolve(window.turnstile));else reject(Error('Security check unavailable.'));};s.onerror=()=>reject(Error('Security check unavailable.'));document.head.append(s);});}
+function collectFiles(input){const fs=Array.from(input?.files||[]);if(fs.length>5||fs.reduce((s,f)=>s+f.size,0)>max)throw Error('Select up to five files totalling 10 MB.');return fs.map(f=>{let ext=f.name.split('.').pop().toLowerCase(),mime=types[ext];if(!mime||!f.size||f.name.length>180)throw Error('Unsupported attachment. Use PDF, DOCX, XLSX, PPTX, CSV or approved images.');return {file:f,name:f.name,mime,size:f.size};});}
+function mount({form,button,panel,type,fields,attachment,onSuccess,validate}){if(!form||!button||!panel)return;button.disabled=true;const status=make('p','Checking submission availability…',{'role':'status','aria-live':'polite'});const widget=make('div','');const restart=make('button','Start a new submission',{type:'button',class:button.className||'btn light-btn'});restart.hidden=true;panel.append(widget,status,restart);let token='',wid=null,attempt=null,busy=false,received=false,ready=false,cfg;
+ function resetCheck(){token='';if(wid!==null)window.turnstile?.reset(wid);}
+ function lockFields(lock){for(const el of form.querySelectorAll('input,textarea,select')){if(el===attachment||el.type!=='hidden'){if(lock){if(!el.disabled){el.dataset.kaLocked='1';el.disabled=true;}}else if(el.dataset.kaLocked){delete el.dataset.kaLocked;el.disabled=false;}}}}
+ function checkFiles(){if(!attachment)return true;try{collectFiles(attachment);attachment.setCustomValidity('');return true;}catch(e){attachment.setCustomValidity(e.message);status.textContent=e.message;return false;}}
+ attachment?.addEventListener('change',checkFiles);
+ function update(){button.disabled=busy||received||!ready||(!attempt&&!token);}
+ restart.onclick=()=>{if(busy||received)return;if(!confirm('Abandon this unfinished upload and start a new request? If a receipt may already exist, retry confirmation first.'))return;attempt=null;restart.hidden=true;lockFields(false);resetCheck();status.textContent='Complete the security check and submit again.';update();};
+ async function handle(e){e?.preventDefault();if(busy||received||!ready)return;busy=true;update();try{
+   if(!attempt){if(!checkFiles()||!form.reportValidity()||(validate&&!validate()))throw Error('Please complete all required fields.');if(!token)throw Error('Complete the security check.');let fs=collectFiles(attachment);if(fs.length&&!cfg.uploads)throw Error('Online attachments are temporarily unavailable. Use a secure share link or send files separately.');let data=fields();attempt={...newKey(),fs,uploads:null};lockFields(true);status.textContent='Registering your request…';let x=await post({action:'begin',key:attempt.key,capability:attempt.capability,type,source:location.pathname.replace(/\/index\.html$/,'').replace(/\/$/,'')||'/',fields:data,files:fs.map(({name,mime,size})=>({name,mime,size})),token,honey:form.querySelector('[name="_honey"]')?.value||''});if(x.state==='received'){success(x);return;}if(!Array.isArray(x.uploads)||x.uploads.length!==fs.length)throw Error('Upload authorisation unavailable.');attempt.uploads=x.uploads;}
+   else if(!attempt.uploads){status.textContent='Checking whether your request was registered…';const x=await post({action:'finish',key:attempt.key,capability:attempt.capability});success(x);return;}
+   for(let i=0;i<attempt.fs.length;i++){let f=attempt.fs[i],u=attempt.uploads[i];if(f.done)continue;status.textContent=`Uploading attachment ${i+1} of ${attempt.fs.length}…`;const r=await fetch(u.url,{method:'PUT',headers:{'Content-Type':u.mime},body:f.file,signal:AbortSignal.timeout(180000)});if(r.ok){f.done=true;}else if([400,409].includes(r.status)){/* May be a lost response from an immutable upload. Finalize validates exact metadata. */}else throw Error('An attachment upload failed. Please retry.');}
+   status.textContent='Verifying receipt…';const x=await post({action:'finish',key:attempt.key,capability:attempt.capability});success(x);
+ }catch(err){status.textContent=err.message||'Request not confirmed. Please retry.';if(attempt){restart.hidden=false;button.textContent='Retry submission / confirmation';}else{resetCheck();} }finally{busy=false;update();}}
+ function success(x){if(x.state!=='received'||!x.reference)throw Error('Receipt could not be confirmed.');received=true;restart.hidden=true;status.replaceChildren(make('strong','Request received — '+x.reference),document.createTextNode(x.attachments?' Your files were received and are awaiting security inspection. Keep this reference for future correspondence.':' Your request has been registered. Keep this reference for future correspondence.'));button.textContent='Request received';onSuccess?.(x);}
+ button.addEventListener('click',handle);if(button.type==='submit')form.addEventListener('submit',handle); // also intercept keyboard submission on contact forms
+ config().then(async c=>{cfg=c;if(!c.enabled||!c.siteKey)throw Error('Online submission is temporarily unavailable. Please email info@kamogartistry.com or contact us on WhatsApp.');if(attachment&&!c.uploads){attachment.disabled=true;status.textContent='Online attachments are temporarily unavailable. Include a secure share link or send documents separately.';}else status.textContent='Complete the security check before submitting.';const t=await turnstile();wid=t.render(widget,{sitekey:c.siteKey,action:'enquiry_submit',theme:'auto',callback:v=>{token=v;ready=true;update();},'expired-callback':()=>{token='';update();},'error-callback':()=>{token='';status.textContent='Security verification unavailable. Use email or WhatsApp if it persists.';update();}});ready=true;update();}).catch(e=>{status.textContent=e.message;});
+ return {handle};}
+ window.KamogEnquiry={mount};
+ const path=location.pathname.replace(/\/index\.html$/,'').replace(/\/$/,'')||'/contact';const flows={'/contact':'general','/contact/general-inquiry':'general','/contact/request-quotation':'quotation','/contact/request-proposal':'proposal','/contact/free-10-minute-consult':'consultation','/contact/document-request-form':'document','/contact/tender-rfq-upload':'tender','/contact/vendor-onboarding-form':'vendor_onboarding'};
+ function boot(){for(const form of document.querySelectorAll('.contact-form')){const attachment=form.querySelector('input[type=file]'),wa=form.querySelector('[data-contact-whatsapp]'),button=form.querySelector('button[type=submit]');const fields=()=>Object.fromEntries(Array.from(form.querySelectorAll('[data-label]:not([type=file])')).map(f=>[f.name,f.value.trim()]));wa?.addEventListener('click',()=>{const lines=[form.dataset.whatsappTitle||'Kamog Artistry enquiry',...Array.from(form.querySelectorAll('[data-label]:not([type=file])')).filter(f=>f.value.trim()).map(f=>`${f.dataset.label}: ${f.value.trim()}`)];if(attachment?.files.length)lines.push('I will attach the files separately.');wa.href='https://wa.me/256775251445?text='+encodeURIComponent(lines.join('\n'));});let em=form.querySelector('[data-contact-email]');em?.addEventListener('click',()=>{const lines=Array.from(form.querySelectorAll('[data-label]:not([type=file])')).filter(f=>f.value.trim()).map(f=>`${f.dataset.label}: ${f.value.trim()}`);em.href='mailto:info@kamogartistry.com?subject='+encodeURIComponent(form.dataset.whatsappTitle||'Website enquiry')+'&body='+encodeURIComponent(lines.join('\n')+'\nPlease attach any documents separately.');});mount({form,button,panel:form.querySelector('[data-enquiry-panel]'),type:flows[path],fields,attachment});}}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();

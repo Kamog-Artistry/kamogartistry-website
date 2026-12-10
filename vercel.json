@@ -117,6 +117,19 @@
           "value": "public, max-age=300, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/admin/enquiries(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -881,6 +894,9 @@
     },
     "api/news-sitemap.js": {
       "includeFiles": "assets/data/editorial-news.json"
+    },
+    "api/contact-submit.js": {
+      "maxDuration": 60
     }
   }
 }
