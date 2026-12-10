@@ -130,6 +130,23 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/track-enquiry(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -897,6 +914,18 @@
     },
     "api/contact-submit.js": {
       "maxDuration": 60
+    },
+    "api/enquiry-events.js": {
+      "maxDuration": 30
+    },
+    "api/enquiry-maintenance.js": {
+      "maxDuration": 60
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/enquiry-maintenance",
+      "schedule": "0 3 * * *"
+    }
+  ]
 }

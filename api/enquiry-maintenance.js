@@ -1,0 +1,2 @@
+import {maintenance} from './contact-submit.js';
+export default async function handler(req,res){res.setHeader('Cache-Control','no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');if(req.method!=='GET')return res.status(405).json({error:'Use GET'});try{return res.status(200).json(await maintenance(req));}catch(e){const code=Number.isInteger(e.status)?e.status:503;return res.status(code).json({error:code===403?'Maintenance access denied.':'Maintenance unavailable. Retry later.'});}}
