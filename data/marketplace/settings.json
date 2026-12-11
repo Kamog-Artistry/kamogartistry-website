@@ -1,0 +1,7 @@
+{
+  "currency": "UGX",
+  "origin": "https://kamogartistry.com",
+  "checkoutMode": "request-only",
+  "cartKey": "kamog_cart",
+  "allowOnlinePayment": false
+}

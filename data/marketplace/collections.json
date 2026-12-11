@@ -1,0 +1,22 @@
+{
+  "home": {
+    "featured": [
+      "premium-polo-shirts",
+      "normal-mugs",
+      "small-base-roll-up-banners",
+      "standard-business-cards"
+    ],
+    "popular": [
+      "campaign-caps",
+      "magic-mugs-small",
+      "a5-receipt-books-50-pages",
+      "x-stand-banners"
+    ],
+    "recommended": [
+      "embroidered-polo-shirts",
+      "travel-mugs",
+      "pastel-paper-letterheads",
+      "light-box-signage-single-side"
+    ]
+  }
+}

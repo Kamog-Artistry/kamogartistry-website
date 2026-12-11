@@ -1,7 +1,9 @@
 {
   "type": "module",
   "scripts": {
-    "build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs && node scripts/analytics-test.js && node scripts/analytics-build.js && node scripts/analytics-build.js --check",
+    "build": "node scripts/marketplace-test.js && node scripts/marketplace-build.js && node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs && node scripts/analytics-test.js && node scripts/analytics-build.js && node scripts/analytics-build.js --check",
+    "marketplace:build": "node scripts/marketplace-build.js",
+    "marketplace:test": "node scripts/marketplace-test.js",
     "agentic:build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/news-discovery.mjs",
     "agentic:test": "node scripts/agentic-test.js",
     "indexnow": "node scripts/indexnow.js",
@@ -13,7 +15,5 @@
     "analytics:check": "node scripts/analytics-build.js --check",
     "analytics:test": "node scripts/analytics-test.js"
   },
-  "dependencies": {
-    "web-push": "3.6.7"
-  }
+  "dependencies": {"web-push": "3.6.7"}
 }
