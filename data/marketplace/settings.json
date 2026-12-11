@@ -23,5 +23,10 @@
     "deliveryFeeMode": "confirm-with-order",
     "eligibleAreas": [],
     "requireStaffConfirmation": true
+  },
+  "paymentPolicy": {
+    "customAdvancePercent": 50,
+    "onlinePayment": false,
+    "corporateTermsByAgreement": true
   }
 }

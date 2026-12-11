@@ -160,3 +160,24 @@ html.km3-cart-open{overflow:hidden}
 #km3-cart-drawer :focus-visible{outline:2px solid #f68521;outline-offset:3px}
 @media(max-width:480px){#km3-cart-drawer{border-radius:0}#km3-cart-drawer .km3-drawer-head,#km3-cart-drawer .km3-drawer-items,#km3-cart-drawer .km3-drawer-footer{padding-inline:14px}#km3-cart-drawer .km3-drawer-item{grid-template-columns:64px minmax(0,1fr) auto;gap:9px}#km3-cart-drawer .km3-drawer-image{width:64px;height:64px}.km3-market .km3-delivery-banner{gap:8px;padding:10px}.km3-market .km3-delivery-banner div{flex-basis:calc(100% - 32px)}.km3-market .km3-delivery-banner a{margin-left:32px}}
 @media(prefers-reduced-motion:reduce){#km3-cart-drawer[open]{animation:none}}
+
+/* Product rails and catalogue reference cards. Reuse home-faq from home-proof.css. */
+.km3-market .km3-product-rail{min-width:0}
+.km3-market .km3-rail-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.km3-market .km3-rail-controls{display:flex;gap:8px}
+.km3-market .km3-rail-controls[hidden]{display:none}
+.km3-market .km3-rail-controls button{width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink);font-size:1.6rem;line-height:1;cursor:pointer}
+.km3-market .km3-rail-controls button:disabled{opacity:.4;cursor:default}
+.km3-market .km3-rail-controls button:focus-visible,.km3-market .km3-slider-track:focus-visible,.km3-market .home-faq summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.km3-market .km3-grid.km3-slider-track{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin;padding-bottom:12px}
+.km3-market .km3-slider-track>.km3-card{scroll-snap-align:start}
+.km3-market .km3-card-description{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.km3-market .km3-card-specs{font-size:.81rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px}
+.km3-market .km3-card-specs summary{cursor:pointer;font-weight:650;color:var(--ink)}
+.km3-market .km3-card-specs ul{margin:8px 0 0;padding-left:18px;overflow-wrap:anywhere}
+.km3-market .home-reading .section-intro{margin-bottom:16px}
+@media(max-width:1024px){.km3-market .km3-grid.km3-slider-track{grid-auto-columns:calc((100% - 36px)/3)}}
+@media(max-width:760px){.km3-market .km3-grid.km3-slider-track{grid-auto-columns:calc((100% - 22px)/2);gap:10px}.km3-market .km3-rail-actions{gap:6px}.km3-market .km3-rail-actions>a{font-size:.8rem}.km3-market .km3-rail-controls button{width:40px;height:44px}.km3-market .km3-section-head{flex-wrap:wrap}}
+@media(max-width:380px){.km3-market .km3-grid.km3-slider-track{grid-auto-columns:75%}}
+
+.km3-collection-location{padding:18px;border:1px solid var(--rule);border-radius:14px;background:var(--mist);display:grid;gap:8px}.km3-collection-location h3,.km3-collection-location p{margin:0}.km3-collection-location .km3-actions{flex-wrap:wrap}#km-collection-location[hidden]{display:none!important}

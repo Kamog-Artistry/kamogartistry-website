@@ -29,7 +29,7 @@
 <div class="track-main-column">
 <section class="track-card card" aria-labelledby="track-title">
 <h2 id="track-title">Private tracking</h2><p>Paste the link from your confirmation or status email.</p>
-<form id="track-form" autocomplete="off" data-private="true"><label for="access-link">Private tracking link</label><div class="track-input"><input id="access-link" type="password" placeholder="Paste the link from your email" autocomplete="off" spellcheck="false" maxlength="512" required><button class="btn orange" id="track-button" type="submit" disabled>Track status</button></div></form><p id="tracking-message" role="status" aria-live="polite"></p><noscript><p>Tracking requires JavaScript. Please contact us using your request reference.</p></noscript>
+<form id="track-form" autocomplete="off" data-private="true"><label for="access-link">Private tracking link</label><div class="track-input"><input id="access-link" type="password" aria-describedby="tracking-message" placeholder="Paste the link from your email" autocomplete="off" spellcheck="false" maxlength="512" required><button class="btn orange" id="track-button" type="submit" disabled>Track status</button></div></form><p id="tracking-message" role="status" aria-live="polite" hidden></p><noscript><p>Tracking requires JavaScript. Please contact us using your request reference.</p></noscript>
 </section>
 <section id="tracking-result" class="track-card card" hidden aria-labelledby="result-title">
 <div class="result-heading"><div><p class="eyebrow">Request reference</p><h2 id="result-title"></h2><p id="request-type"></p></div><strong id="status-pill" class="status-pill"></strong></div>
