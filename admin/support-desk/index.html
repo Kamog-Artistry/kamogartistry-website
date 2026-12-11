@@ -13,14 +13,14 @@
 <link rel="stylesheet" href="/assets/css/support-desk.css">
 <link rel="stylesheet" href="/assets/css/support-workspace.css">
 <script type="module" src="/assets/js/support-desk.js"></script>
-</head>
+<link rel="stylesheet" href="/assets/css/admin-workspace-switch.css"></head>
 <body class="support-admin">
 <header class="support-header">
   <a class="support-brand" href="/admin/support-desk" aria-label="K Assistant Support Desk"><img class="support-logo-light" src="/assets/img/assistant/k-assistant-logo-light.svg" width="170" height="56" alt="K Assistant"><img class="support-logo-dark" src="/assets/img/assistant/k-assistant-logo-dark.svg" width="170" height="56" alt=""></a>
   <div class="support-identity"><strong>Support Desk</strong><small>Staff workspace</small></div>
   <div id="profile" hidden><div class="support-person"><img id="avatar" alt="" width="40" height="40"><div><strong id="staff-name"></strong><small id="staff-role"></small></div></div><button id="logout" type="button">Sign out</button></div>
   <button id="appearance" type="button" aria-label="Switch appearance">◐</button>
-</header>
+<details class="ka-workspace-switch"><summary aria-label="Switch administration workspace">Workspaces <span aria-hidden="true">▾</span></summary><nav aria-label="Administration workspaces"><a href="/admin/support-desk" aria-current="page">K Assistant</a><a href="/admin/enquiries">Enquiry Desk</a><a href="/admin/marketplace">Marketplace</a></nav></details></header>
 <main>
   <section id="login" class="login"><p class="support-kicker">Personnel access</p><h1>Support Desk</h1><p>Sign in to respond to customer conversations.</p><form id="login-form"><label>Work email<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">Sign in</button></form></section>
   <p id="status" role="status" aria-live="polite"></p>
