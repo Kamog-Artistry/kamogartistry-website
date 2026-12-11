@@ -7,3 +7,5 @@ test('existing metadata is preserved',()=>assert.deepEqual(productSearchMetadata
 test('eligible pages audited and drafts ignored',()=>assert.deepEqual(auditSearchPages([p,{...p,sku:'draft',status:'draft'}],files),{eligible:1,total:2,warnings:[]}));
 test('missing page and noindex fail closed',()=>{assert.throws(()=>auditSearchPages([p],new Map()),/no generated page/);assert.throws(()=>auditSearchPages([p],new Map([[p.url.slice(1)+'/index.html',html.replace('index, follow','noindex, follow')]])),/noindex/)});
 test('only discontinued products get supplemental crawl links',()=>{assert.equal(indexableProductLinks([p,{...p,status:'draft'}]),'');assert.match(indexableProductLinks([{...p,status:'discontinued'}]),/campaign-caps/)});
+
+test('renamed legacy product gets new default metadata without changing URL',()=>{const renamed={...p,pageStatus:'Existing',sourceName:'Campaign Caps',name:'Custom Promotional Caps'};const result=productSearchMetadata(renamed,'Campaign Caps in Uganda','Old description');assert.match(result.title,/Custom Promotional Caps/);assert.equal(renamed.url,p.url);});

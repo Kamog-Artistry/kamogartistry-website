@@ -5,7 +5,7 @@ const text=s=>String(s??'').replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validPath=p=>/^\/marketplace\/products\/[a-z0-9-]+\/[a-z0-9-]+$/.test(p);
 export function productSearchMetadata(p,oldTitle,oldDescription){
- const name=text(p.name),existing=p.pageStatus==='Existing';
+ const name=text(p.name),existing=p.pageStatus==='Existing'&&(!p.sourceName||p.name===p.sourceName);
  // Retain deliberate staff metadata and existing search titles; improve new defaults.
  const title=text(p.seoTitle)||(existing?text(oldTitle):'')||`${name} in Uganda | Kamog Artistry (U) Ltd`;
  let description=text(p.seoDescription)||(existing?text(oldDescription):'')||text(p.description);

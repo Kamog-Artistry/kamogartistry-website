@@ -8,7 +8,7 @@ const pick=(obj,keys)=>Object.fromEntries(keys.map(k=>[k,obj?.[k]??null]));
 const ordered=rows=>rows.sort((a,b)=>JSON.stringify(stable(a)).localeCompare(JSON.stringify(stable(b))));
 function signature(row,snapshot){
  const fields=['sku','name','category_id','subcategory','description','canonical_path','status','availability','base_price','maximum_price','pricing_model','unit_label','units_per_sale','minimum_quantity','maximum_quantity','price_approved','purchase_mode','specifications','seo_title','seo_description','replacement_sku'];
- const images=ordered((snapshot.media||[]).filter(m=>m.product_sku===row.sku&&m.approval_status==='approved'&&m.is_active).map(m=>pick(m,['file_path','image_role','display_order','file_checksum','alt_text','image_title','rights_confirmed','include_in_schema','include_in_image_sitemap'])));
+ const images=ordered((snapshot.media||[]).filter(m=>m.product_sku===row.sku&&m.approval_status==='approved'&&m.is_active).map(m=>pick(m,['file_path','image_role','display_order','colour_label','file_checksum','alt_text','image_title','rights_confirmed','include_in_schema','include_in_image_sitemap'])));
  const variants=ordered((snapshot.variants||[]).filter(v=>v.product_sku===row.sku&&v.is_active&&v.price_approved).map(v=>pick(v,['variant_code','name','price'])));
  const promotions=ordered((snapshot.promotions||[]).filter(v=>v.product_sku===row.sku&&v.status==='approved').map(v=>pick(v,['name','discount_type','discount_value','minimum_quantity','starts_at','ends_at','priority','terms'])));
  const category=pick((snapshot.categories||[]).find(c=>c.id===row.category_id),['name','is_active']);
