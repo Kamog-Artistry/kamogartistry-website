@@ -1,0 +1,7 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
+const source=fs.readFileSync(new URL('./marketplace-pages.js',import.meta.url),'utf8');const tips=source.slice(source.indexOf('export function orderingTips'),source.indexOf('function product(root,p,c,raw)')).replace('export function','function');const ctx={E:s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')};vm.runInNewContext(tips,ctx);
+test('roll-up advice is specific to the stand and base',()=>{const a=ctx.orderingTips({sku:'roll-up-banner',subcategory:'Portable displays',categoryId:'banners'});assert.match(a,/bottom base/);assert.match(a,/replacement graphic/)});
+test('non-stand banners do not suggest buying replacement stand graphics',()=>{const a=ctx.orderingTips({sku:'pvc-banner',subcategory:'Outdoor banners',categoryId:'banners'});assert.doesNotMatch(a,/Reusing stands/);assert.match(a,/Installation/)});
+test('receipt books have relevant print advice',()=>assert.match(ctx.orderingTips({sku:'receipt-books',subcategory:'Books',categoryId:'stationery'}),/duplicate or triplicate/));
+test('apparel caps do not have stand advice',()=>{const a=ctx.orderingTips({sku:'campaign-caps',subcategory:'Caps',categoryId:'apparels'});assert.match(a,/fastening type/);assert.doesNotMatch(a,/Reusing stands/)});
+test('unrecognised product category does not invent tips',()=>assert.equal(ctx.orderingTips({sku:'sample',subcategory:'Sample',categoryId:'other'}),''));
