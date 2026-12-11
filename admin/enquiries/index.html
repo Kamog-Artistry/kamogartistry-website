@@ -1,1 +1,58 @@
-<!doctype html><html lang="en-UG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#0c354b"><title>Kamog Artistry | Enquiry Desk</title><link rel="icon" href="/assets/img/assistant/k-assistant-icon.svg"><link rel="stylesheet" href="/assets/css/support-desk.css"><link rel="stylesheet" href="/assets/css/enquiry-desk.css"><script type="module" src="/assets/js/enquiry-desk.js"></script></head><body><header><span class="desk-label">Kamog Artistry · Enquiry Desk</span><div id="profile" hidden><span id="staff-name"></span><button id="logout" type="button">Sign out</button></div></header><main><section id="login" class="login"><h1>Personnel sign in</h1><form id="login-form"><label>Work email<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in</button></form></section><p id="status" role="status" aria-live="polite"></p><section id="desk" hidden><div class="summary"><div><small>Recent requests (up to 100)</small><strong id="total">0</strong></div><div><small>Received</small><strong id="new-count">0</strong></div><div><small>Under review</small><strong id="review-count">0</strong></div><div><button id="refresh" type="button">Refresh</button><button id="cleanup" type="button" hidden>Clean expired quarantine</button></div></div><div class="workspace"><aside><h2>Enquiries</h2><label>Search<input type="search" id="search" placeholder="Name, organisation or reference"></label><select id="filter" aria-label="Request status"><option value="all">All statuses</option><option value="received">Received</option><option value="under_review">Under review</option><option value="awaiting_client">Awaiting client</option><option value="quoted">Quoted</option><option value="accepted">Accepted</option><option value="completed">Completed</option><option value="closed">Closed</option><option value="spam">Spam</option></select><div id="inbox"></div></aside><section class="thread" id="detail"><h2 id="title">Select an enquiry</h2><div id="content"></div><div id="actions" hidden><h3>Update status</h3><label>Status<select id="new-status"></select></label><label>Message to client (optional unless awaiting information)<textarea id="client-message" rows="4" maxlength="2000" placeholder="Add a client-facing update"></textarea></label><p id="notify-note" role="status"></p><button id="save-status" type="button" class="primary">Save status &amp; notify client</button><h3>Staff assignment</h3><label>Assign to<select id="assignment"></select></label><button id="save-assignment" type="button">Save assignment</button><button id="retry" type="button" hidden>Retry pending email</button></div><div id="notes-panel" hidden><h3>Private staff notes</h3><label>Internal note<textarea id="internal-note" rows="4" maxlength="4000" placeholder="Visible to authorised staff only"></textarea></label><button id="save-note" type="button">Save internal note</button></div></section></div></section></main></body></html>
+<!doctype html>
+<html lang="en-UG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#08354a">
+<meta name="referrer" content="no-referrer">
+<title>Kamog Artistry | Enquiry Desk</title>
+<link rel="icon" href="/assets/img/favicon/favicon.svg">
+<link rel="stylesheet" href="/assets/css/support-desk.css">
+<link rel="stylesheet" href="/assets/css/enquiry-desk.css">
+<script type="module" src="/assets/js/enquiry-desk.js"></script>
+</head>
+<body class="enquiry-admin">
+<header class="desk-header">
+  <a class="desk-brand" href="/admin/enquiries" aria-label="Kamog Artistry Enquiry Desk"><img class="brand-light" src="/assets/img/brand/kamog-phase-two-horizontal-colour.svg" alt="Kamog Artistry (U) Ltd" width="170" height="50"><img class="brand-dark" src="/assets/img/brand/kamog-phase-two-horizontal-white.svg" alt="" width="170" height="50"></a>
+  <span class="desk-label">Enquiry Desk</span>
+  <div id="profile" hidden><span id="staff-name"></span><button id="logout" type="button">Sign out</button></div>
+  <button id="appearance" class="appearance" type="button" aria-label="Switch appearance">◐</button>
+</header>
+<main class="desk-main">
+  <section id="login" class="login"><p class="desk-kicker">Personnel access</p><h1>Enquiry Desk</h1><p>Sign in to review and manage customer requests.</p><form id="login-form"><label>Work email<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">Sign in</button></form></section>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="desk" hidden>
+    <div class="inbox-toolbar"><div><p class="desk-kicker">Customer communication</p><h1>Enquiries</h1><p class="desk-caption">Latest 100 authorised requests · East Africa Time</p></div><div class="toolbar-actions"><button id="refresh" type="button">Refresh</button><button id="cleanup" type="button" hidden>Clean quarantine</button></div></div>
+    <div class="summary enquiry-summary" role="group" aria-label="Enquiry counters">
+      <button type="button" data-group="all" aria-pressed="true"><span>All requests</span><strong id="total">0</strong></button>
+      <button type="button" data-group="open" aria-pressed="false"><span>Open</span><strong id="open-count">0</strong></button>
+      <button type="button" data-group="received" aria-pressed="false"><span>New</span><strong id="new-count">0</strong></button>
+      <button type="button" data-group="under_review" aria-pressed="false"><span>Under review</span><strong id="review-count">0</strong></button>
+      <button type="button" data-group="awaiting_client" aria-pressed="false"><span>Awaiting client</span><strong id="waiting-count">0</strong></button>
+      <button type="button" data-group="closed_group" aria-pressed="false"><span>Closed</span><strong id="closed-count">0</strong></button>
+      <button type="button" data-group="spam" aria-pressed="false"><span>Spam</span><strong id="spam-count">0</strong></button>
+    </div>
+    <div class="workspace enquiry-workspace">
+      <aside id="inbox-pane" aria-label="Enquiry inbox"><div class="inbox-head"><h2>Inbox</h2><span id="match-count" aria-live="polite"></span></div><label class="search-label">Search<input type="search" id="search" placeholder="Name, organisation or reference"></label><label class="filter-label">Filter by status<select id="filter"><option value="all">All statuses</option><option value="open">Open enquiries</option><option value="received">Received</option><option value="under_review">Under review</option><option value="awaiting_client">Awaiting client</option><option value="quoted">Quoted</option><option value="accepted">Accepted</option><option value="completed">Completed</option><option value="closed">Closed only</option><option value="closed_group">Closed and completed</option><option value="spam">Spam</option></select></label><div id="inbox"></div></aside>
+      <section class="thread" id="detail" aria-label="Selected enquiry">
+        <div class="thread-top"><button id="back-inbox" type="button" class="back-inbox">← Inbox</button><span class="desk-caption" id="detail-position"></span></div>
+        <div id="empty-detail" class="empty-detail"><h2>Select an enquiry</h2><p>Choose a request from the inbox to view its requirements, updates and communication history.</p></div>
+        <div id="detail-body" hidden>
+          <div class="request-heading"><div><p id="detail-type" class="desk-kicker"></p><h2 id="title" tabindex="-1">Select an enquiry</h2><p id="detail-reference" class="desk-caption"></p></div><span id="detail-badge" class="state-pill"></span></div>
+          <p id="detail-feedback" role="status" aria-live="polite"></p>
+          <div class="detail-tabs" role="group" aria-label="Enquiry sections"><button type="button" data-panel="overview" aria-pressed="true">Overview</button><button type="button" data-panel="activity" aria-pressed="false">Activity</button><button type="button" data-panel="emails" aria-pressed="false">Emails</button><button type="button" data-panel="manage" aria-pressed="false">Manage</button></div>
+          <div id="content" data-view="overview"></div>
+          <div id="activity-panel" data-view="activity" hidden></div>
+          <div id="emails-panel" data-view="emails" hidden><div id="email-history"></div><button id="retry" type="button" hidden>Retry pending email</button></div>
+          <div id="manage-panel" data-view="manage" hidden>
+            <div id="actions" hidden><section class="manage-card"><h3>Update status</h3><label>Status<select id="new-status"></select></label><label>Message to client<textarea id="client-message" rows="4" maxlength="2000" placeholder="Add a client-facing update"></textarea></label><p id="notify-note" role="status" class="desk-caption"></p><button id="save-status" type="button" class="primary">Save status &amp; notify client</button></section><section class="manage-card"><h3>Staff assignment</h3><label>Assign to<select id="assignment"></select></label><button id="save-assignment" type="button">Save assignment</button></section></div>
+            <div id="notes-panel" class="manage-card" hidden><h3>Private staff notes</h3><p class="desk-caption">Visible to authorised staff only. Never emailed to the client.</p><label>Internal note<textarea id="internal-note" rows="4" maxlength="4000" placeholder="Add an internal note"></textarea></label><button id="save-note" type="button">Save internal note</button></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+</body>
+</html>
