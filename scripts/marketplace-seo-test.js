@@ -1,0 +1,9 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {productSearchMetadata,indexableProductLinks,auditSearchPages} from './marketplace-seo.js';
+const p={sku:'caps',name:'Campaign Caps',status:'active',url:'/marketplace/products/apparels/campaign-caps',categoryId:'apparels',description:'Custom printed caps.'};
+const html=`<title>Campaign Caps in Uganda</title><link rel="canonical" href="https://kamogartistry.com${p.url}"><meta name="robots" content="index, follow"><meta name="description" content="Custom caps">`;
+const files=new Map([[p.url.slice(1)+'/index.html',html],['marketplace/products/index.html',`<a href="${p.url}">Caps</a>`]]);
+test('new product metadata includes Uganda and preserves approved metadata',()=>{assert.match(productSearchMetadata(p,'Campaign Caps','').title,/Uganda/);assert.match(productSearchMetadata(p,'','').description,/Kampala/);assert.equal(productSearchMetadata({...p,seoTitle:'Approved title'},'','').title,'Approved title')});
+test('existing metadata is preserved',()=>assert.deepEqual(productSearchMetadata({...p,pageStatus:'Existing'},'Existing title','Existing description'),{title:'Existing title',description:'Existing description'}));
+test('eligible pages audited and drafts ignored',()=>assert.deepEqual(auditSearchPages([p,{...p,sku:'draft',status:'draft'}],files),{eligible:1,total:2,warnings:[]}));
+test('missing page and noindex fail closed',()=>{assert.throws(()=>auditSearchPages([p],new Map()),/no generated page/);assert.throws(()=>auditSearchPages([p],new Map([[p.url.slice(1)+'/index.html',html.replace('index, follow','noindex, follow')]])),/noindex/)});
+test('only discontinued products get supplemental crawl links',()=>{assert.equal(indexableProductLinks([p,{...p,status:'draft'}]),'');assert.match(indexableProductLinks([{...p,status:'discontinued'}]),/campaign-caps/)});
