@@ -3,35 +3,35 @@
     "id": "apparels",
     "name": "Apparels",
     "url": "/marketplace/category/apparels",
-    "image": "/assets/img/marketplace/products/apparels/cover.webp",
+    "image": "/assets/img/marketplace/categories/apparels/apparels-collection-hero.webp",
     "sourceImage": "/assets/img/marketplace/products/apparels/cover.webp"
   },
   {
     "id": "branded-merchandise",
     "name": "Branded Merchandise",
     "url": "/marketplace/category/branded-merchandise",
-    "image": "/assets/img/marketplace/products/branded-merchandise/cover.webp",
+    "image": "/assets/img/marketplace/categories/branded-merchandise/branded-merchandise-collection-hero.webp",
     "sourceImage": "/assets/img/marketplace/products/branded-merchandise/cover.webp"
   },
   {
     "id": "banners",
     "name": "Banners and Event Displays",
     "url": "/marketplace/category/banners",
-    "image": "/assets/img/marketplace/products/banners/cover.webp",
+    "image": "/assets/img/marketplace/categories/banners/banners-collection-hero.webp",
     "sourceImage": "/assets/img/marketplace/products/banners/cover.webp"
   },
   {
     "id": "stationery",
     "name": "Branded Stationery",
     "url": "/marketplace/category/stationery",
-    "image": "/assets/img/marketplace/products/stationery/cover.webp",
+    "image": "/assets/img/marketplace/categories/stationery/stationery-collection-hero.webp",
     "sourceImage": "/assets/img/marketplace/products/stationery/cover.webp"
   },
   {
     "id": "signage",
     "name": "Signage",
     "url": "/marketplace/category/signage",
-    "image": "/assets/img/marketplace/products/signage/cover.webp",
+    "image": "/assets/img/marketplace/categories/signage/signage-collection-hero.webp",
     "sourceImage": "/assets/img/marketplace/products/signage/cover.webp"
   }
 ]

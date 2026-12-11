@@ -1,9 +1,9 @@
 {
   "type": "module",
   "scripts": {
-    "build": "node scripts/marketplace-test.js && node scripts/marketplace-build.js && node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs && node scripts/analytics-test.js && node scripts/analytics-build.js && node scripts/analytics-build.js --check",
-    "marketplace:build": "node scripts/marketplace-build.js",
-    "marketplace:test": "node scripts/marketplace-test.js",
+    "build": "node --test scripts/marketplace-admin-test.js scripts/marketplace-deployment-test.js scripts/marketplace-staged-test.js && node scripts/marketplace-pages-test.js && node scripts/marketplace-select-release.js && node scripts/marketplace-deployment-check.js && node scripts/marketplace-pages.js && node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/agentic-test.js && node scripts/news-discovery-test.mjs && node scripts/news-discovery.mjs && node scripts/analytics-test.js && node scripts/analytics-build.js && node scripts/analytics-build.js --check",
+    "marketplace:build": "node scripts/marketplace-select-release.js && node scripts/marketplace-deployment-check.js && node scripts/marketplace-pages.js",
+    "marketplace:test": "node scripts/marketplace-pages-test.js",
     "agentic:build": "node scripts/agentic-build.js && node scripts/assistant-gallery-index.js && node scripts/news-discovery.mjs",
     "agentic:test": "node scripts/agentic-test.js",
     "indexnow": "node scripts/indexnow.js",
@@ -13,7 +13,16 @@
     "news:test": "node scripts/news-discovery-test.mjs",
     "analytics:build": "node scripts/analytics-build.js",
     "analytics:check": "node scripts/analytics-build.js --check",
-    "analytics:test": "node scripts/analytics-test.js"
+    "analytics:test": "node scripts/analytics-test.js",
+    "marketplace:pages:test": "node scripts/marketplace-pages-test.js",
+    "marketplace:admin:test": "node --test scripts/marketplace-admin-test.js",
+    "marketplace:revision": "node scripts/marketplace-apply-revision.js",
+    "marketplace:merchant:review": "node scripts/marketplace-merchant-review.js",
+    "marketplace:preflight": "node scripts/marketplace-deployment-check.js",
+    "marketplace:deployment:test": "node --test scripts/marketplace-deployment-test.js",
+    "marketplace:staged:test": "node --test scripts/marketplace-staged-test.js"
   },
-  "dependencies": {"web-push": "3.6.7"}
+  "dependencies": {
+    "web-push": "3.6.7"
+  }
 }

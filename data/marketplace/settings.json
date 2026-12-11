@@ -3,5 +3,25 @@
   "origin": "https://kamogartistry.com",
   "checkoutMode": "request-only",
   "cartKey": "kamog_cart",
-  "allowOnlinePayment": false
+  "allowOnlinePayment": false,
+  "acceptReviewedReplacements": true,
+  "deliveryPolicy": {
+    "sameDayEnabled": true,
+    "allProductsEligible": true,
+    "timeZone": "Africa/Kampala",
+    "cutoff": "13:00",
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "collectionFree": true,
+    "collectionAddress": "Nasser Business Center, Kampala",
+    "deliveryFeeMode": "confirm-with-order",
+    "eligibleAreas": [],
+    "requireStaffConfirmation": true
+  }
 }

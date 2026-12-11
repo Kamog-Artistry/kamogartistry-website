@@ -17,6 +17,20 @@
       "travel-mugs",
       "pastel-paper-letterheads",
       "light-box-signage-single-side"
-    ]
-  }
+    ],
+    "frequentlyPurchased": [],
+    "quickDeals": [],
+    "newArrivals": [],
+    "seasonal": []
+  },
+  "limits": {
+    "featured": 8,
+    "popular": 4,
+    "recommended": 4,
+    "frequentlyPurchased": 4,
+    "quickDeals": 4,
+    "newArrivals": 4,
+    "seasonal": 4
+  },
+  "verifiedPurchaseCounts": {}
 }

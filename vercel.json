@@ -147,9 +147,66 @@
           "value": "no-referrer"
         }
       ]
+    },
+    {
+      "source": "/admin/marketplace(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/assets/data/marketplace-revision.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/assets/data/marketplace-public.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/img/marketplace/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/data/marketplace/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ],
   "rewrites": [
+    {
+      "source": "/data/marketplace/:path*",
+      "destination": "/api/marketplace-admin"
+    },
     {
       "source": "/services",
       "destination": "/services.html"
@@ -696,21 +753,6 @@
       "permanent": true
     },
     {
-      "source": "/marketplace/products/signage/single-pole-road-light-box-signage/index.html",
-      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/products/signage/double-sided-road-light-box-signage/index.html",
-      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/products/signage/light-box-signage-single-side/index.html",
-      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
-      "permanent": true
-    },
-    {
       "source": "/licensing",
       "destination": "/compliance",
       "permanent": true
@@ -776,33 +818,18 @@
       "permanent": true
     },
     {
-      "source": "/marketplace/products/signage/single-pole-road-light-box-signage",
-      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
-      "permanent": true
-    },
-    {
       "source": "/marketplace/products/single-pole-road-light-box-signage",
-      "destination": "/marketplace/category/signage#product-single-pole-road-light-box-signage",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/products/signage/double-sided-road-light-box-signage",
-      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
+      "destination": "/marketplace/products/signage/single-pole-road-light-box-signage",
       "permanent": true
     },
     {
       "source": "/marketplace/products/double-sided-road-light-box-signage",
-      "destination": "/marketplace/category/signage#product-double-sided-road-light-box-signage",
-      "permanent": true
-    },
-    {
-      "source": "/marketplace/products/signage/light-box-signage-single-side",
-      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
+      "destination": "/marketplace/products/signage/double-sided-road-light-box-signage",
       "permanent": true
     },
     {
       "source": "/marketplace/products/light-box-signage-single-side",
-      "destination": "/marketplace/category/signage#product-light-box-signage-single-side",
+      "destination": "/marketplace/products/signage/light-box-signage-single-side",
       "permanent": true
     },
     {
@@ -913,13 +940,18 @@
       "includeFiles": "assets/data/editorial-news.json"
     },
     "api/contact-submit.js": {
-      "maxDuration": 60
+      "maxDuration": 60,
+      "includeFiles": "data/marketplace/**"
     },
     "api/enquiry-events.js": {
       "maxDuration": 30
     },
     "api/enquiry-maintenance.js": {
       "maxDuration": 60
+    },
+    "api/marketplace-admin.js": {
+      "maxDuration": 60,
+      "includeFiles": "data/marketplace/**"
     }
   },
   "crons": [

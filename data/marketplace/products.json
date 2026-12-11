@@ -7,7 +7,7 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded Caps",
-      "description": "Custom embroidered caps suitable for companies, staff uniforms, schools, promotions and corporate branding.",
+      "description": "Caps embroidered with your logo for staff uniforms, schools and promotional events.",
       "url": "/marketplace/products/apparels/embroidered-caps",
       "plannedUrl": "/marketplace/products/apparels/embroidered-caps",
       "pageStatus": "Existing",
@@ -21,7 +21,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/embroidered-caps/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-front-three-quarter.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -29,7 +29,29 @@
       "sourceName": "Embroidered Caps",
       "sourceImage": "/assets/img/marketplace/products/apparels/embroidered-caps/cover.webp",
       "sourceUrl": "/marketplace/products/apparels/embroidered-caps",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Cap style",
+          "fabric",
+          "colours",
+          "embroidery positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-front-three-quarter.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-rear-adjustable-fastening.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-fabric-and-stitching-detail.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-embroidery-thread-detail.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-colour-selection.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-thumb.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-caps/embroidered-caps-og.jpg"
+      ]
     },
     {
       "sku": "dtf-printed-caps",
@@ -37,10 +59,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded Caps",
-      "description": "Affordable DTF printed caps ideal for events, giveaways, campaigns and branded merchandise.",
-      "url": "/marketplace/products#product-dtf-printed-caps",
+      "description": "Caps with DTF-printed artwork for events, giveaways and promotional orders.",
+      "url": "/marketplace/products/apparels/dtf-printed-caps",
       "plannedUrl": "/marketplace/products/apparels/dtf-printed-caps",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 15000,
         "currency": "UGX",
@@ -51,7 +73,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/dtf-printed-caps/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-front-three-quarter.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -59,7 +81,29 @@
       "sourceName": "DTF Printed Caps",
       "sourceImage": "/assets/img/marketplace/products/apparels/dtf-printed-caps/cover.webp",
       "sourceUrl": "/marketplace/products#product-dtf-printed-caps",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Cap style",
+          "fabric",
+          "colours",
+          "print size and positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-front-three-quarter.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-rear-adjustable-fastening.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-fabric-and-stitching-detail.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-dtf-print-detail.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-colour-selection.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-thumb.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-caps/dtf-printed-caps-og.jpg"
+      ]
     },
     {
       "sku": "campaign-caps",
@@ -67,10 +111,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded Caps",
-      "description": "Low-cost campaign caps suitable for political rallies, awareness campaigns and bulk promotional orders.",
-      "url": "/marketplace/products#product-campaign-caps",
+      "description": "Branded campaign caps for rallies, awareness activities and bulk distribution.",
+      "url": "/marketplace/products/apparels/campaign-caps",
       "plannedUrl": "/marketplace/products/apparels/campaign-caps",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 13000,
         "currency": "UGX",
@@ -81,7 +125,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/campaign-caps/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-front-three-quarter.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -89,7 +133,30 @@
       "sourceName": "Campaign Caps",
       "sourceImage": "/assets/img/marketplace/products/apparels/campaign-caps/cover.webp",
       "sourceUrl": "/marketplace/products#product-campaign-caps",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Cap style",
+          "fabric",
+          "colours",
+          "print method",
+          "bulk tiers"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-front-three-quarter.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-rear-adjustable-fastening.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-fabric-and-stitching-detail.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-colour-selection.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-thumb.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/campaign-caps/campaign-caps-og.jpg"
+      ]
     },
     {
       "sku": "sublimation-shuttle-tshirts",
@@ -97,10 +164,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "Affordable sublimation printed shuttle T-shirts suitable for campaign rallies, promotions and bulk orders.",
-      "url": "/marketplace/products#product-sublimation-shuttle-tshirts",
+      "description": "Shuttle T-shirts with sublimation printing for campaigns, promotions and bulk orders.",
+      "url": "/marketplace/products/apparels/sublimation-shuttle-tshirts",
       "plannedUrl": "/marketplace/products/apparels/sublimation-shuttle-tshirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 17000,
         "currency": "UGX",
@@ -111,7 +178,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -119,7 +186,29 @@
       "sourceName": "Sublimation Shuttle T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-sublimation-shuttle-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric composition",
+          "sizes",
+          "colours",
+          "print coverage"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/sublimation-shuttle-tshirts/sublimation-shuttle-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "dtf-printed-shuttle-tshirts",
@@ -127,10 +216,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "DTF printed shuttle T-shirts available in all colors and sizes for birthdays, events and personal branding.",
-      "url": "/marketplace/products#product-dtf-printed-shuttle-tshirts",
+      "description": "Shuttle T-shirts with DTF-printed artwork for events, birthdays and personal branding. Specify your colours and sizes when ordering.",
+      "url": "/marketplace/products/apparels/dtf-printed-shuttle-tshirts",
       "plannedUrl": "/marketplace/products/apparels/dtf-printed-shuttle-tshirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 20000,
         "currency": "UGX",
@@ -141,7 +230,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -149,7 +238,29 @@
       "sourceName": "DTF Printed Shuttle T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-dtf-printed-shuttle-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric",
+          "sizes",
+          "colours",
+          "print size and positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/dtf-printed-shuttle-tshirts/dtf-printed-shuttle-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "senlan-loodi-tshirts",
@@ -157,10 +268,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "Premium quality Senlan and Loodi Loodi T-shirts suitable for staff wear, companies and premium branding.",
-      "url": "/marketplace/products#product-senlan-loodi-tshirts",
+      "description": "Senlan and Loodi Loodi T-shirts for branded staff wear and corporate clothing.",
+      "url": "/marketplace/products/apparels/senlan-loodi-tshirts",
       "plannedUrl": "/marketplace/products/apparels/senlan-loodi-tshirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 28000,
         "currency": "UGX",
@@ -171,7 +282,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -179,7 +290,30 @@
       "sourceName": "Senlan / Loodi Loodi T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-senlan-loodi-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Brand",
+          "fabric weight",
+          "fit",
+          "sizes",
+          "branding method"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/senlan-loodi-tshirts/senlan-loodi-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "school-sportswear-tshirts",
@@ -187,7 +321,7 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "Custom school sportswear T-shirts printed with screen printing for sports days and school events.",
+      "description": "Screen-printed school sportswear T-shirts for sports days and team events.",
       "url": "/marketplace/products/apparels/school-sportswear-tshirts",
       "plannedUrl": "/marketplace/products/apparels/school-sportswear-tshirts",
       "pageStatus": "Existing",
@@ -201,7 +335,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -209,7 +343,29 @@
       "sourceName": "School Sportswear T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products/apparels/school-sportswear-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric",
+          "age sizes",
+          "house colours",
+          "screen print positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/school-sportswear-tshirts/school-sportswear-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "exam-success-tshirts",
@@ -217,10 +373,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "Personalized exam success T-shirts with names, messages and photos printed front and back.",
-      "url": "/marketplace/products#product-exam-success-tshirts",
+      "description": "Exam success T-shirts personalised with names, messages and photographs on the front and back.",
+      "url": "/marketplace/products/apparels/exam-success-tshirts",
       "plannedUrl": "/marketplace/products/apparels/exam-success-tshirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 25000,
         "currency": "UGX",
@@ -231,7 +387,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/exam-success-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -239,7 +395,29 @@
       "sourceName": "Exam Success T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/exam-success-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-exam-success-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Sizes",
+          "photo artwork",
+          "front/back print",
+          "fabric"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/exam-success-tshirts/exam-success-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "screen-printed-tshirts",
@@ -247,7 +425,7 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Branded T-Shirts",
-      "description": "Affordable screen printed T-shirts for bulk orders, campaigns and promotions.",
+      "description": "Screen-printed T-shirts for campaign merchandise, promotional events and bulk orders.",
       "url": "/marketplace/products/apparels/screen-printed-tshirts",
       "plannedUrl": "/marketplace/products/apparels/screen-printed-tshirts",
       "pageStatus": "Existing",
@@ -261,7 +439,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/screen-printed-tshirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -269,7 +447,30 @@
       "sourceName": "Screen Printed T-Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/screen-printed-tshirts/cover.webp",
       "sourceUrl": "/marketplace/products/apparels/screen-printed-tshirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric",
+          "sizes",
+          "ink colours",
+          "print positions",
+          "Minimum order quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-fabric-and-neckline-detail.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/screen-printed-tshirts/screen-printed-tshirts-og.jpg"
+      ]
     },
     {
       "sku": "embroidered-polo-shirts",
@@ -277,7 +478,7 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Polo Shirts",
-      "description": "Shuttle brand embroidered polo shirts with front and back branding for staff uniforms and corporate wear.",
+      "description": "Shuttle polo shirts with embroidered front and back branding for staff uniforms.",
       "url": "/marketplace/products/apparels/embroidered-polo-shirts",
       "plannedUrl": "/marketplace/products/apparels/embroidered-polo-shirts",
       "pageStatus": "Existing",
@@ -291,7 +492,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -299,7 +500,29 @@
       "sourceName": "Embroidered Polo Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/cover.webp",
       "sourceUrl": "/marketplace/products/apparels/embroidered-polo-shirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Brand",
+          "fabric",
+          "size allocation",
+          "embroidery positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-collar-and-fabric-detail.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-embroidery-placement-detail.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/embroidered-polo-shirts/embroidered-polo-shirts-og.jpg"
+      ]
     },
     {
       "sku": "premium-polo-shirts",
@@ -307,10 +530,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Polo Shirts",
-      "description": "Premium Senlan and Loodi Loodi embroidered polo shirts for executive and high-end branding.",
-      "url": "/marketplace/products#product-premium-polo-shirts",
+      "description": "Senlan and Loodi Loodi polo shirts with embroidered branding for corporate teams.",
+      "url": "/marketplace/products/apparels/premium-polo-shirts",
       "plannedUrl": "/marketplace/products/apparels/premium-polo-shirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 32000,
         "currency": "UGX",
@@ -321,7 +544,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/premium-polo-shirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -329,7 +552,30 @@
       "sourceName": "Premium Polo Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/premium-polo-shirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-premium-polo-shirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Brand",
+          "fabric weight",
+          "fit",
+          "colours",
+          "embroidery"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-collar-and-fabric-detail.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-branding-placement-example.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/premium-polo-shirts/premium-polo-shirts-og.jpg"
+      ]
     },
     {
       "sku": "mixed-branding-polo-shirts",
@@ -337,10 +583,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Polo Shirts",
-      "description": "Polo shirts with a mix of embroidery, DTF and screen printing for front and back branding.",
-      "url": "/marketplace/products#product-mixed-branding-polo-shirts",
+      "description": "Polo shirts combining embroidery, DTF and screen printing on the front and back.",
+      "url": "/marketplace/products/apparels/mixed-branding-polo-shirts",
       "plannedUrl": "/marketplace/products/apparels/mixed-branding-polo-shirts",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 25000,
         "currency": "UGX",
@@ -351,7 +597,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -359,7 +605,28 @@
       "sourceName": "Mixed Branding Polo Shirts",
       "sourceImage": "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/cover.webp",
       "sourceUrl": "/marketplace/products#product-mixed-branding-polo-shirts",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric",
+          "sizes",
+          "Branding methods and positions"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-front-view.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-back-view.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-collar-and-fabric-detail.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-branding-placement-example.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-thumb.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/mixed-branding-polo-shirts/mixed-branding-polo-shirts-og.jpg"
+      ]
     },
     {
       "sku": "single-color-reflective-jackets",
@@ -367,10 +634,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Reflective Jackets",
-      "description": "Single color reflective jackets with screen or sublimation print for safety and field staff branding.",
-      "url": "/marketplace/products#product-single-color-reflective-jackets",
+      "description": "Reflective jackets with single-colour screen or sublimation printing for field staff.",
+      "url": "/marketplace/products/apparels/single-color-reflective-jackets",
       "plannedUrl": "/marketplace/products/apparels/single-color-reflective-jackets",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 9000,
         "currency": "UGX",
@@ -381,7 +648,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -389,7 +656,30 @@
       "sourceName": "Single Color Reflective Jackets",
       "sourceImage": "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/cover.webp",
       "sourceUrl": "/marketplace/products#product-single-color-reflective-jackets",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Garment type",
+          "sizes",
+          "Reflective tape",
+          "print method",
+          "Required safety standard (if applicable)"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-front-view.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-rear-reflective-layout.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-tape-and-fastening-detail.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-thumb.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/single-color-reflective-jackets/single-color-reflective-jackets-og.jpg"
+      ]
     },
     {
       "sku": "full-color-reflective-jackets",
@@ -397,10 +687,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Reflective Jackets",
-      "description": "Full color reflective jackets with DTF printing suitable for events and field activations.",
-      "url": "/marketplace/products#product-full-color-reflective-jackets",
+      "description": "Reflective jackets with full-colour DTF branding for field teams and outdoor events.",
+      "url": "/marketplace/products/apparels/full-color-reflective-jackets",
       "plannedUrl": "/marketplace/products/apparels/full-color-reflective-jackets",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 13000,
         "currency": "UGX",
@@ -411,7 +701,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -419,7 +709,30 @@
       "sourceName": "Full Color Reflective Jackets",
       "sourceImage": "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/cover.webp",
       "sourceUrl": "/marketplace/products#product-full-color-reflective-jackets",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Garment type",
+          "Reflective tape",
+          "sizes",
+          "DTF print area",
+          "Required safety standard (if applicable)"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-front-view.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-rear-reflective-layout.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-tape-and-fastening-detail.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-thumb.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/full-color-reflective-jackets/full-color-reflective-jackets-og.jpg"
+      ]
     },
     {
       "sku": "pocket-reflective-jackets",
@@ -427,10 +740,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Reflective Jackets",
-      "description": "Premium pocket reflective jackets with durable branding for companies and field teams.",
-      "url": "/marketplace/products#product-pocket-reflective-jackets",
+      "description": "Reflective jackets with pockets and custom branding for company field teams.",
+      "url": "/marketplace/products/apparels/pocket-reflective-jackets",
       "plannedUrl": "/marketplace/products/apparels/pocket-reflective-jackets",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 25000,
         "currency": "UGX",
@@ -441,7 +754,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -449,7 +762,31 @@
       "sourceName": "Pocket Reflective Jackets",
       "sourceImage": "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/cover.webp",
       "sourceUrl": "/marketplace/products#product-pocket-reflective-jackets",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Pockets",
+          "closure",
+          "Reflective tape",
+          "sizes",
+          "branding",
+          "Required safety standard (if applicable)"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-front-view.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-rear-reflective-layout.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-tape-and-fastening-detail.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-thumb.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/pocket-reflective-jackets/pocket-reflective-jackets-og.jpg"
+      ]
     },
     {
       "sku": "custom-scarves",
@@ -457,10 +794,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Custom Scarves",
-      "description": "DTF printed custom scarves suitable for schools, events, clubs and corporate branding.",
-      "url": "/marketplace/products#product-custom-scarves",
+      "description": "DTF-printed scarves for schools, clubs, events and corporate groups.",
+      "url": "/marketplace/products/apparels/custom-scarves",
       "plannedUrl": "/marketplace/products/apparels/custom-scarves",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 30000,
         "currency": "UGX",
@@ -471,7 +808,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/custom-scarves/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-laid-flat.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -479,7 +816,29 @@
       "sourceName": "Custom Scarves",
       "sourceImage": "/assets/img/marketplace/products/apparels/custom-scarves/cover.webp",
       "sourceUrl": "/marketplace/products#product-custom-scarves",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "material",
+          "edge finish",
+          "print coverage"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-laid-flat.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-reverse-side.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-fabric-and-edge-detail.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-printed-branding-example.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-folded-presentation.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-thumb.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/custom-scarves/custom-scarves-og.jpg"
+      ]
     },
     {
       "sku": "kaaki-overalls",
@@ -487,10 +846,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Company Overalls",
-      "description": "Kaaki overalls with embroidered front logo, screen printed back and reflective tape.",
-      "url": "/marketplace/products#product-kaaki-overalls",
+      "description": "Kaaki overalls with an embroidered front logo, screen-printed back and reflective tape.",
+      "url": "/marketplace/products/apparels/kaaki-overalls",
       "plannedUrl": "/marketplace/products/apparels/kaaki-overalls",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 75000,
         "currency": "UGX",
@@ -501,7 +860,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/kaaki-overalls/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-front-full-length.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -509,7 +868,30 @@
       "sourceName": "Kaaki Overalls",
       "sourceImage": "/assets/img/marketplace/products/apparels/kaaki-overalls/cover.webp",
       "sourceUrl": "/marketplace/products#product-kaaki-overalls",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric",
+          "sizes",
+          "pockets",
+          "Reflective tape",
+          "Front and back branding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-front-full-length.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-rear-full-length.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-pocket-and-seam-detail.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-branding-placement-example.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-thumb.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/kaaki-overalls/khaki-overalls-og.jpg"
+      ]
     },
     {
       "sku": "pv-imported-overalls",
@@ -517,10 +899,10 @@
       "category": "Apparels",
       "categoryId": "apparels",
       "subcategory": "Company Overalls",
-      "description": "Imported PV overalls suitable for industrial workers, mechanics and branded company uniforms.",
-      "url": "/marketplace/products#product-pv-imported-overalls",
+      "description": "Imported PV overalls for industrial staff, mechanics and company uniforms.",
+      "url": "/marketplace/products/apparels/pv-imported-overalls",
       "plannedUrl": "/marketplace/products/apparels/pv-imported-overalls",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 50000,
         "currency": "UGX",
@@ -531,7 +913,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/apparels/pv-imported-overalls/cover.webp",
+      "image": "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-front-full-length.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -539,7 +921,30 @@
       "sourceName": "Imported PV Overalls",
       "sourceImage": "/assets/img/marketplace/products/apparels/pv-imported-overalls/cover.webp",
       "sourceUrl": "/marketplace/products#product-pv-imported-overalls",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Fabric composition",
+          "sizes",
+          "pockets",
+          "closure",
+          "branding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-front-full-length.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-rear-full-length.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-pocket-and-seam-detail.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-branding-placement-example.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-folded-bulk-presentation.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-thumb.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-schema-1x1.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-schema-16x9.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-schema-4x3.webp",
+        "/assets/img/marketplace/products/apparels/pv-imported-overalls/pv-imported-overalls-og.jpg"
+      ]
     },
     {
       "sku": "normal-mugs",
@@ -547,7 +952,7 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Mugs",
-      "description": "Custom printed mugs suitable for gifts, office branding and promotional merchandise.",
+      "description": "Custom-printed mugs for office use, client gifts and promotional orders.",
       "url": "/marketplace/products/branded-merchandise/normal-mugs",
       "plannedUrl": "/marketplace/products/branded-merchandise/normal-mugs",
       "pageStatus": "Existing",
@@ -561,7 +966,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/normal-mugs/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-three-quarter-handle-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -569,7 +974,30 @@
       "sourceName": "Normal Mugs",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/normal-mugs/cover.webp",
       "sourceUrl": "/marketplace/products/branded-merchandise/normal-mugs",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Capacity",
+          "Material",
+          "colour",
+          "printable area",
+          "packaging"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-three-quarter-handle-view.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-opposite-side.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-rim-and-handle-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-custom-print-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-packaging-presentation.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/normal-mugs/normal-mugs-og.jpg"
+      ]
     },
     {
       "sku": "travel-mugs",
@@ -577,7 +1005,7 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Mugs",
-      "description": "Insulated travel mugs suitable for hot and cold drinks with custom branding.",
+      "description": "Insulated travel mugs for hot and cold drinks, customised with your branding.",
       "url": "/marketplace/products/branded-merchandise/travel-mugs",
       "plannedUrl": "/marketplace/products/branded-merchandise/travel-mugs",
       "pageStatus": "Existing",
@@ -591,7 +1019,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/travel-mugs/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-three-quarter-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -599,7 +1027,30 @@
       "sourceName": "Travel Mugs",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/travel-mugs/cover.webp",
       "sourceUrl": "/marketplace/products/branded-merchandise/travel-mugs",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Capacity",
+          "lid",
+          "insulation",
+          "material",
+          "branding method"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-three-quarter-view.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-reverse-side.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-lid-and-opening-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-custom-branding-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-packaging-presentation.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/travel-mugs/travel-mugs-og.jpg"
+      ]
     },
     {
       "sku": "magic-mugs-small",
@@ -607,10 +1058,10 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Mugs",
-      "description": "Small magic mugs that change color and reveal artwork when hot liquid is added.",
-      "url": "/marketplace/products#product-magic-mugs-small",
+      "description": "Small heat-sensitive mugs that reveal printed artwork when hot liquid is added.",
+      "url": "/marketplace/products/branded-merchandise/magic-mugs-small",
       "plannedUrl": "/marketplace/products/branded-merchandise/magic-mugs-small",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 25000,
         "currency": "UGX",
@@ -621,7 +1072,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-cold-appearance.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -629,7 +1080,29 @@
       "sourceName": "Magic Mugs Small",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/cover.webp",
       "sourceUrl": "/marketplace/products#product-magic-mugs-small",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Capacity",
+          "Artwork revealed when heated",
+          "printable area",
+          "Care requirements"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-cold-appearance.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-heated-appearance.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-handle-and-surface-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-heat-reveal-branding-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-packaging-presentation.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-small/magic-mugs-small-og.jpg"
+      ]
     },
     {
       "sku": "magic-mugs-large",
@@ -637,10 +1110,10 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Mugs",
-      "description": "Large color-changing magic mugs suitable for premium gifts and branding.",
-      "url": "/marketplace/products#product-magic-mugs-large",
+      "description": "Large heat-sensitive mugs that reveal printed artwork when hot liquid is added.",
+      "url": "/marketplace/products/branded-merchandise/magic-mugs-large",
       "plannedUrl": "/marketplace/products/branded-merchandise/magic-mugs-large",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 35000,
         "currency": "UGX",
@@ -651,7 +1124,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-cold-appearance.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -659,7 +1132,29 @@
       "sourceName": "Magic Mugs Large",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/cover.webp",
       "sourceUrl": "/marketplace/products#product-magic-mugs-large",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Capacity",
+          "Artwork revealed when heated",
+          "printable area",
+          "Care requirements"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-cold-appearance.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-heated-appearance.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-handle-and-surface-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-heat-reveal-branding-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-packaging-presentation.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/magic-mugs-large/magic-mugs-large-og.jpg"
+      ]
     },
     {
       "sku": "insulated-bamboo-flasks",
@@ -667,7 +1162,7 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Flasks",
-      "description": "Insulated bamboo flasks for premium gifts, executive branding and eco-friendly merchandise.",
+      "description": "Insulated flasks with a bamboo finish, customised for corporate gifts.",
       "url": "/marketplace/products/branded-merchandise/insulated-bamboo-flasks",
       "plannedUrl": "/marketplace/products/branded-merchandise/insulated-bamboo-flasks",
       "pageStatus": "Existing",
@@ -681,7 +1176,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-three-quarter-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -689,7 +1184,30 @@
       "sourceName": "Insulated Bamboo Flasks",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/cover.webp",
       "sourceUrl": "/marketplace/products/branded-merchandise/insulated-bamboo-flasks",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Capacity",
+          "liner",
+          "lid",
+          "bamboo finish",
+          "branding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-three-quarter-view.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-reverse-side.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-lid-and-material-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-custom-branding-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-gift-packaging.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/insulated-bamboo-flasks/insulated-bamboo-flasks-og.jpg"
+      ]
     },
     {
       "sku": "branded-umbrella-stripped-small-sublimation-printed",
@@ -697,10 +1215,10 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Umbrellas",
-      "description": "Compact striped small umbrellas with sublimation branding for giveaways, staff use and outdoor activations.",
-      "url": "/marketplace/products#product-branded-umbrella-stripped-small-sublimation-printed",
+      "description": "Compact striped umbrellas with sublimation printing for staff and promotional giveaways.",
+      "url": "/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed",
       "plannedUrl": "/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 28000,
         "currency": "UGX",
@@ -711,7 +1229,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-open-canopy.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -719,7 +1237,30 @@
       "sourceName": "Branded Umbrella Stripped Small Sublimation Printed",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/cover.webp",
       "sourceUrl": "/marketplace/products#product-branded-umbrella-stripped-small-sublimation-printed",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Canopy diameter",
+          "ribs",
+          "shaft",
+          "stripes",
+          "branding panels"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-open-canopy.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-closed-profile.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-handle-and-rib-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-printed-panel-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-canopy-colour-selection.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-umbrella-stripped-small-sublimation-printed/branded-umbrella-striped-small-sublimation-printed-og.jpg"
+      ]
     },
     {
       "sku": "branded-corporate-umbrellas-big-with-dtf-printing",
@@ -727,7 +1268,7 @@
       "category": "Branded Merchandise",
       "categoryId": "branded-merchandise",
       "subcategory": "Branded Umbrellas",
-      "description": "Large corporate umbrellas with DTF logo branding for executive gifts, events and outdoor brand visibility.",
+      "description": "Large corporate umbrellas with DTF-printed logos for events and client gifts.",
       "url": "/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing",
       "plannedUrl": "/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing",
       "pageStatus": "Existing",
@@ -741,7 +1282,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/cover.webp",
+      "image": "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-open-canopy.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -749,7 +1290,30 @@
       "sourceName": "Branded Corporate Umbrellas Big with DTF Printing",
       "sourceImage": "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/cover.webp",
       "sourceUrl": "/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Canopy diameter",
+          "ribs",
+          "handle",
+          "fabric",
+          "print panels"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-open-canopy.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-closed-profile.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-handle-and-rib-detail.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-printed-panel-example.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-canopy-colour-selection.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-thumb.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-schema-1x1.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-schema-16x9.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-schema-4x3.webp",
+        "/assets/img/marketplace/products/branded-merchandise/branded-corporate-umbrellas-big-with-dtf-printing/branded-corporate-umbrellas-big-with-dtf-printing-og.jpg"
+      ]
     },
     {
       "sku": "small-base-roll-up-banners",
@@ -757,7 +1321,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Roll Up Banners",
-      "description": "Small base roll up banners supplied with assembled print, base and carry bag.",
+      "description": "Retractable roll-up banners with a small base, printed display and carry bag.",
       "url": "/marketplace/products/banners/small-base-roll-up-banners",
       "plannedUrl": "/marketplace/products/banners/small-base-roll-up-banners",
       "pageStatus": "Existing",
@@ -771,7 +1335,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/small-base-roll-up-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -779,7 +1343,29 @@
       "sourceName": "Small Base Roll Up Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/small-base-roll-up-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/small-base-roll-up-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Visible dimensions",
+          "base",
+          "print media",
+          "carry bag"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-rear-support.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-base-mechanism-detail.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-packed-stand-and-bag.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/small-base-roll-up-banners/small-base-roll-up-banners-og.jpg"
+      ]
     },
     {
       "sku": "plastic-broad-base-roll-up-banners",
@@ -787,10 +1373,10 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Roll Up Banners",
-      "description": "Plastic broad base roll up banners with stronger support and assembled print.",
-      "url": "/marketplace/products#product-plastic-broad-base-roll-up-banners",
+      "description": "Retractable roll-up banners with a broad plastic base and printed display.",
+      "url": "/marketplace/products/banners/plastic-broad-base-roll-up-banners",
       "plannedUrl": "/marketplace/products/banners/plastic-broad-base-roll-up-banners",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 230000,
         "currency": "UGX",
@@ -801,7 +1387,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -809,7 +1395,29 @@
       "sourceName": "Plastic Broad Base Roll Up Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/cover.webp",
       "sourceUrl": "/marketplace/products#product-plastic-broad-base-roll-up-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Visible dimensions",
+          "base material",
+          "print media",
+          "carry bag"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-rear-support.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-base-mechanism-detail.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-packed-stand-and-bag.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/plastic-broad-base-roll-up-banners/plastic-broad-base-roll-up-banners-og.jpg"
+      ]
     },
     {
       "sku": "aluminium-broad-base-roll-up-banners",
@@ -817,7 +1425,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Roll Up Banners",
-      "description": "Premium aluminium broad base roll up banners for exhibitions and corporate events.",
+      "description": "Retractable roll-up banners with a broad aluminium base for exhibitions and corporate events.",
       "url": "/marketplace/products/banners/aluminium-broad-base-roll-up-banners",
       "plannedUrl": "/marketplace/products/banners/aluminium-broad-base-roll-up-banners",
       "pageStatus": "Existing",
@@ -831,7 +1439,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -839,7 +1447,29 @@
       "sourceName": "Aluminium Broad Base Roll Up Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/aluminium-broad-base-roll-up-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Visible dimensions",
+          "base material",
+          "print media",
+          "carry bag"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-rear-support.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-base-mechanism-detail.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-packed-stand-and-bag.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/aluminium-broad-base-roll-up-banners/aluminium-broad-base-roll-up-banners-og.jpg"
+      ]
     },
     {
       "sku": "curve-tear-drop-banners",
@@ -847,10 +1477,10 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Tear Drop Banners",
-      "description": "Curve shaped tear drop banners available in 3m, 4m and 5m sizes.",
-      "url": "/marketplace/products#product-curve-tear-drop-banners",
+      "description": "Curved teardrop banners in 3 m, 4 m and 5 m sizes.",
+      "url": "/marketplace/products/banners/curve-tear-drop-banners",
       "plannedUrl": "/marketplace/products/banners/curve-tear-drop-banners",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 200000,
         "currency": "UGX",
@@ -862,15 +1492,38 @@
         "variants": [],
         "maximum": 280000
       },
-      "image": "/assets/img/marketplace/products/banners/curve-tear-drop-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Curve Tear Drop Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/curve-tear-drop-banners/cover.webp",
       "sourceUrl": "/marketplace/products#product-curve-tear-drop-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Height (3 m, 4 m or 5 m)",
+          "base",
+          "Printed sides",
+          "fabric",
+          "pole"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-reverse-side.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-pole-and-base-detail.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-printed-flag-example.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/curve-tear-drop-banners/curve-teardrop-banners-og.jpg"
+      ]
     },
     {
       "sku": "l-shape-tear-drop-banners",
@@ -878,7 +1531,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Tear Drop Banners",
-      "description": "Telescopic L-shape tear drop banners suitable for outdoor events and roadshows.",
+      "description": "L-shaped teardrop banners with telescopic poles for outdoor displays and roadshows.",
       "url": "/marketplace/products/banners/l-shape-tear-drop-banners",
       "plannedUrl": "/marketplace/products/banners/l-shape-tear-drop-banners",
       "pageStatus": "Existing",
@@ -893,15 +1546,38 @@
         "variants": [],
         "maximum": 285000
       },
-      "image": "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "L-Shape Tear Drop Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/l-shape-tear-drop-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Height",
+          "base",
+          "telescopic pole",
+          "Printed sides",
+          "fabric"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-reverse-side.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-pole-and-base-detail.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-printed-flag-example.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/l-shape-tear-drop-banners/l-shape-teardrop-banners-og.jpg"
+      ]
     },
     {
       "sku": "feather-shape-tear-drop-banners",
@@ -909,10 +1585,10 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Tear Drop Banners",
-      "description": "Feather shape tear drop banners ideal for event branding, forecourts and activations.",
-      "url": "/marketplace/products#product-feather-shape-tear-drop-banners",
+      "description": "Feather-shaped banners for events, forecourts and outdoor promotions.",
+      "url": "/marketplace/products/banners/feather-shape-tear-drop-banners",
       "plannedUrl": "/marketplace/products/banners/feather-shape-tear-drop-banners",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 215000,
         "currency": "UGX",
@@ -924,15 +1600,38 @@
         "variants": [],
         "maximum": 290000
       },
-      "image": "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Feather Shape Tear Drop Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/cover.webp",
       "sourceUrl": "/marketplace/products#product-feather-shape-tear-drop-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Height",
+          "base",
+          "pole",
+          "Printed sides",
+          "fabric"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-reverse-side.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-pole-and-base-detail.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-printed-flag-example.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/feather-shape-tear-drop-banners/feather-shape-teardrop-banners-og.jpg"
+      ]
     },
     {
       "sku": "pop-up-stand-banners",
@@ -940,10 +1639,10 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Event Displays",
-      "description": "Pop up stand banners for exhibitions, events and corporate displays.",
-      "url": "/marketplace/products#product-pop-up-stand-banners",
+      "description": "Pop-up display stands with printed graphics for exhibitions and corporate events.",
+      "url": "/marketplace/products/banners/pop-up-stand-banners",
       "plannedUrl": "/marketplace/products/banners/pop-up-stand-banners",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 330000,
         "currency": "UGX",
@@ -954,7 +1653,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/pop-up-stand-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -962,7 +1661,29 @@
       "sourceName": "Pop-Up Stand Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/pop-up-stand-banners/cover.webp",
       "sourceUrl": "/marketplace/products#product-pop-up-stand-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Frame size",
+          "panel type",
+          "graphics",
+          "carry case"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-rear-frame.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-frame-connection-detail.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/pop-up-stand-banners/pop-up-stand-banners-og.jpg"
+      ]
     },
     {
       "sku": "x-stand-banners",
@@ -970,7 +1691,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Event Displays",
-      "description": "X-stand banners suitable for promotions, retail shops and indoor displays.",
+      "description": "X-frame banner stands for retail displays and indoor promotions.",
       "url": "/marketplace/products/banners/x-stand-banners",
       "plannedUrl": "/marketplace/products/banners/x-stand-banners",
       "pageStatus": "Existing",
@@ -984,7 +1705,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/x-stand-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -992,7 +1713,29 @@
       "sourceName": "X-Stand Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/x-stand-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/x-stand-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Frame size",
+          "print material",
+          "grommets",
+          "carry bag"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-rear-x-frame.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-corner-fixing-detail.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/x-stand-banners/x-stand-banners-og.jpg"
+      ]
     },
     {
       "sku": "door-frame-banners",
@@ -1000,7 +1743,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Event Displays",
-      "description": "Door frame banners suitable for entrances, retail spaces and exhibitions.",
+      "description": "Door-frame banner stands for entrances, retail spaces and exhibitions.",
       "url": "/marketplace/products/banners/door-frame-banners",
       "plannedUrl": "/marketplace/products/banners/door-frame-banners",
       "pageStatus": "Existing",
@@ -1014,7 +1757,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/door-frame-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1022,7 +1765,29 @@
       "sourceName": "Door Frame Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/door-frame-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/door-frame-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "frame material",
+          "print media",
+          "base"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-rear-frame.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-base-and-fixing-detail.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-printed-display-example.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/door-frame-banners/door-frame-banners-og.jpg"
+      ]
     },
     {
       "sku": "backdrop-banners",
@@ -1030,7 +1795,7 @@
       "category": "Banners and Event Displays",
       "categoryId": "banners",
       "subcategory": "Event Displays",
-      "description": "Adjustable backdrop stand with printed banner suitable for events, media walls and photography.",
+      "description": "Adjustable backdrop stands with printed banners for events, media walls and photography.",
       "url": "/marketplace/products/banners/backdrop-banners",
       "plannedUrl": "/marketplace/products/banners/backdrop-banners",
       "pageStatus": "Existing",
@@ -1044,7 +1809,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/banners/backdrop-banners/cover.webp",
+      "image": "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-assembled-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1052,7 +1817,29 @@
       "sourceName": "Backdrop Banners",
       "sourceImage": "/assets/img/marketplace/products/banners/backdrop-banners/cover.webp",
       "sourceUrl": "/marketplace/products/banners/backdrop-banners",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Width and height",
+          "frame",
+          "print media",
+          "Transport and setup"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-assembled-front.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-rear-support-frame.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-adjustable-joint-detail.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-printed-backdrop-example.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-packed-hardware.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-thumb.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-schema-1x1.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-schema-16x9.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-schema-4x3.webp",
+        "/assets/img/marketplace/products/banners/backdrop-banners/backdrop-banners-og.jpg"
+      ]
     },
     {
       "sku": "a5-receipt-books-50-pages",
@@ -1060,10 +1847,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Receipt Books",
-      "description": "A5 receipt books with 50 pages for everyday cash sales, record keeping and customer issue slips.",
-      "url": "/marketplace/products#product-a5-receipt-books-50-pages",
+      "description": "A5 receipt books with 50 pages for cash sales and transaction records.",
+      "url": "/marketplace/products/stationery/a5-receipt-books-50-pages",
       "plannedUrl": "/marketplace/products/stationery/a5-receipt-books-50-pages",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 17000,
         "currency": "UGX",
@@ -1074,7 +1861,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1082,7 +1869,30 @@
       "sourceName": "A5 Receipt Books 50 Pages",
       "sourceImage": "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/cover.webp",
       "sourceUrl": "/marketplace/products#product-a5-receipt-books-50-pages",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Sheets or sets",
+          "duplicates",
+          "numbering",
+          "paper",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-binding-and-page-count-detail.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-thumb.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-50-pages/a5-receipt-books-50-pages-og.jpg"
+      ]
     },
     {
       "sku": "a5-receipt-books-100-pages",
@@ -1090,10 +1900,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Receipt Books",
-      "description": "A5 receipt books with 100 pages for businesses that need longer-running transaction books.",
-      "url": "/marketplace/products#product-a5-receipt-books-100-pages",
+      "description": "A5 receipt books with 100 pages for cash sales and transaction records.",
+      "url": "/marketplace/products/stationery/a5-receipt-books-100-pages",
       "plannedUrl": "/marketplace/products/stationery/a5-receipt-books-100-pages",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 27000,
         "currency": "UGX",
@@ -1104,7 +1914,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1112,7 +1922,30 @@
       "sourceName": "A5 Receipt Books 100 Pages",
       "sourceImage": "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/cover.webp",
       "sourceUrl": "/marketplace/products#product-a5-receipt-books-100-pages",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Sheets or sets",
+          "duplicates",
+          "numbering",
+          "paper",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-binding-and-page-count-detail.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-thumb.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/a5-receipt-books-100-pages/a5-receipt-books-100-pages-og.jpg"
+      ]
     },
     {
       "sku": "full-color-receipt-books",
@@ -1120,10 +1953,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Receipt Books",
-      "description": "Full color receipt books that add stronger branding and a more polished front-office presentation.",
-      "url": "/marketplace/products#product-full-color-receipt-books",
+      "description": "Receipt books printed in full colour with your business details and branding.",
+      "url": "/marketplace/products/stationery/full-color-receipt-books",
       "plannedUrl": "/marketplace/products/stationery/full-color-receipt-books",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 45000,
         "currency": "UGX",
@@ -1134,7 +1967,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/full-color-receipt-books/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1142,7 +1975,30 @@
       "sourceName": "Full Color Receipt Books",
       "sourceImage": "/assets/img/marketplace/products/stationery/full-color-receipt-books/cover.webp",
       "sourceUrl": "/marketplace/products#product-full-color-receipt-books",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Size",
+          "copies",
+          "colour coverage",
+          "numbering",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-binding-and-numbering-detail.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-thumb.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/full-color-receipt-books/full-color-receipt-books-og.jpg"
+      ]
     },
     {
       "sku": "a5-invoice-books",
@@ -1150,10 +2006,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Invoice Books",
-      "description": "A5 invoice books for mobile teams, service providers and businesses that issue compact invoices.",
-      "url": "/marketplace/products#product-a5-invoice-books",
+      "description": "A5 invoice books for compact billing documents and field-based teams.",
+      "url": "/marketplace/products/stationery/a5-invoice-books",
       "plannedUrl": "/marketplace/products/stationery/a5-invoice-books",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 27000,
         "currency": "UGX",
@@ -1164,7 +2020,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/a5-invoice-books/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1172,7 +2028,30 @@
       "sourceName": "A5 Invoice Books",
       "sourceImage": "/assets/img/marketplace/products/stationery/a5-invoice-books/cover.webp",
       "sourceUrl": "/marketplace/products#product-a5-invoice-books",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Copies",
+          "sets",
+          "numbering",
+          "paper",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-binding-and-numbering-detail.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-thumb.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/a5-invoice-books/a5-invoice-books-og.jpg"
+      ]
     },
     {
       "sku": "a4-invoice-books",
@@ -1180,10 +2059,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Invoice Books",
-      "description": "A4 invoice books with more writing space for detailed billing and office paperwork.",
-      "url": "/marketplace/products#product-a4-invoice-books",
+      "description": "A4 invoice books with space for itemised billing and business details.",
+      "url": "/marketplace/products/stationery/a4-invoice-books",
       "plannedUrl": "/marketplace/products/stationery/a4-invoice-books",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 40000,
         "currency": "UGX",
@@ -1194,7 +2073,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/a4-invoice-books/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1202,7 +2081,30 @@
       "sourceName": "A4 Invoice Books",
       "sourceImage": "/assets/img/marketplace/products/stationery/a4-invoice-books/cover.webp",
       "sourceUrl": "/marketplace/products#product-a4-invoice-books",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Copies",
+          "sets",
+          "numbering",
+          "paper",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-binding-and-numbering-detail.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-thumb.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/a4-invoice-books/a4-invoice-books-og.jpg"
+      ]
     },
     {
       "sku": "full-color-invoice-books",
@@ -1210,10 +2112,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Invoice Books",
-      "description": "Full color invoice books for companies that want a more premium, brand-aligned billing document.",
-      "url": "/marketplace/products#product-full-color-invoice-books",
+      "description": "Invoice books printed in full colour with your company branding.",
+      "url": "/marketplace/products/stationery/full-color-invoice-books",
       "plannedUrl": "/marketplace/products/stationery/full-color-invoice-books",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 60000,
         "currency": "UGX",
@@ -1224,7 +2126,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/full-color-invoice-books/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-closed-book.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1232,7 +2134,30 @@
       "sourceName": "Full Color Invoice Books",
       "sourceImage": "/assets/img/marketplace/products/stationery/full-color-invoice-books/cover.webp",
       "sourceUrl": "/marketplace/products#product-full-color-invoice-books",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Size",
+          "copies",
+          "colour coverage",
+          "numbering",
+          "binding"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-closed-book.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-open-interior-pages.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-binding-and-numbering-detail.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-printed-layout-example.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-stacked-booklets.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-thumb.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/full-color-invoice-books/full-color-invoice-books-og.jpg"
+      ]
     },
     {
       "sku": "bond-paper-letterheads",
@@ -1240,10 +2165,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Letterheads",
-      "description": "Bond paper letterheads for formal correspondence, quotations and routine company communication.",
-      "url": "/marketplace/products#product-bond-paper-letterheads",
+      "description": "Bond paper letterheads for business correspondence, quotations and official documents.",
+      "url": "/marketplace/products/stationery/bond-paper-letterheads",
       "plannedUrl": "/marketplace/products/stationery/bond-paper-letterheads",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 45000,
         "currency": "UGX",
@@ -1254,7 +2179,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/bond-paper-letterheads/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-single-sheet.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1262,7 +2187,30 @@
       "sourceName": "Bond Paper Letterheads",
       "sourceImage": "/assets/img/marketplace/products/stationery/bond-paper-letterheads/cover.webp",
       "sourceUrl": "/marketplace/products#product-bond-paper-letterheads",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Size",
+          "Paper weight (gsm)",
+          "paper",
+          "Printed sides",
+          "pack quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-single-sheet.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-reverse-or-edge-view.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-paper-texture-detail.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-printed-letterhead-example.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-stacked-sheets.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-thumb.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/bond-paper-letterheads/bond-paper-letterheads-og.jpg"
+      ]
     },
     {
       "sku": "pastel-paper-letterheads",
@@ -1270,10 +2218,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Letterheads",
-      "description": "Pastel paper letterheads that create a refined look for premium corporate communication.",
-      "url": "/marketplace/products#product-pastel-paper-letterheads",
+      "description": "Letterheads printed on pastel paper for formal business correspondence.",
+      "url": "/marketplace/products/stationery/pastel-paper-letterheads",
       "plannedUrl": "/marketplace/products/stationery/pastel-paper-letterheads",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 75000,
         "currency": "UGX",
@@ -1284,7 +2232,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-single-sheet.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1292,7 +2240,30 @@
       "sourceName": "Pastel Paper Letterheads",
       "sourceImage": "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/cover.webp",
       "sourceUrl": "/marketplace/products#product-pastel-paper-letterheads",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Paper colour",
+          "Paper weight (gsm)",
+          "texture",
+          "Printed sides",
+          "Pack quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-single-sheet.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-reverse-or-edge-view.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-paper-texture-detail.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-printed-letterhead-example.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-stacked-sheets.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-thumb.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/pastel-paper-letterheads/pastel-paper-letterheads-og.jpg"
+      ]
     },
     {
       "sku": "standard-business-cards",
@@ -1300,10 +2271,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Business Cards",
-      "description": "Entry-level business cards for everyday networking, sales meetings and front-desk use.",
-      "url": "/marketplace/products#product-standard-business-cards",
+      "description": "Printed business cards for staff, sales teams and professional introductions.",
+      "url": "/marketplace/products/stationery/standard-business-cards",
       "plannedUrl": "/marketplace/products/stationery/standard-business-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 25000,
         "currency": "UGX",
@@ -1314,7 +2285,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/standard-business-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-front-and-back.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1322,7 +2293,31 @@
       "sourceName": "Standard Business Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/standard-business-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-standard-business-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Paper stock",
+          "Paper weight (gsm)",
+          "Printed sides",
+          "finish",
+          "Pack quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-front-and-back.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-stacked-edge-view.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-paper-and-finish-detail.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-printed-card-example.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-packed-quantity.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/standard-business-cards/standard-business-cards-og.jpg"
+      ]
     },
     {
       "sku": "premium-business-cards",
@@ -1330,10 +2325,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Business Cards",
-      "description": "Premium business cards on thicker stock with upgraded finishing for a stronger first impression.",
-      "url": "/marketplace/products#product-premium-business-cards",
+      "description": "Business cards printed on thicker stock with upgraded finishing options.",
+      "url": "/marketplace/products/stationery/premium-business-cards",
       "plannedUrl": "/marketplace/products/stationery/premium-business-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 35000,
         "currency": "UGX",
@@ -1344,15 +2339,39 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/premium-business-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-front-and-back.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Premium Business Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/premium-business-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-premium-business-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Paper stock",
+          "Paper weight (gsm)",
+          "lamination",
+          "finish",
+          "Pack quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-front-and-back.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-stacked-edge-view.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-paper-and-finish-detail.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-printed-card-example.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-packed-quantity.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/premium-business-cards/premium-business-cards-og.jpg"
+      ]
     },
     {
       "sku": "metalic-branded-pens",
@@ -1360,7 +2379,7 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Branded Pens",
-      "description": "Metal branded pens suitable for executive giveaways, office use and client appreciation packs.",
+      "description": "Metal pens customised for office use, client gifts and corporate giveaways.",
       "url": "/marketplace/products/stationery/metalic-branded-pens",
       "plannedUrl": "/marketplace/products/stationery/metalic-branded-pens",
       "pageStatus": "Existing",
@@ -1374,7 +2393,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/metalic-branded-pens/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-full-length-three-quarter.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1382,7 +2401,29 @@
       "sourceName": "Metalic Branded Pens",
       "sourceImage": "/assets/img/marketplace/products/stationery/metalic-branded-pens/cover.webp",
       "sourceUrl": "/marketplace/products/stationery/metalic-branded-pens",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Metal finish",
+          "ink colour",
+          "mechanism",
+          "branding method"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-full-length-three-quarter.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-opposite-side.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-clip-and-tip-detail.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-branding-example.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-bulk-presentation.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-thumb.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/metalic-branded-pens/metal-branded-pens-og.jpg"
+      ]
     },
     {
       "sku": "branded-plastic-pens",
@@ -1390,7 +2431,7 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Branded Pens",
-      "description": "Budget-friendly branded plastic pens for promotions, front-desk use and mass giveaway campaigns.",
+      "description": "Custom-branded plastic pens for offices, promotions and bulk giveaways.",
       "url": "/marketplace/products/stationery/branded-plastic-pens",
       "plannedUrl": "/marketplace/products/stationery/branded-plastic-pens",
       "pageStatus": "Existing",
@@ -1404,7 +2445,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/branded-plastic-pens/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-full-length-three-quarter.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1412,7 +2453,29 @@
       "sourceName": "Branded Plastic Pens",
       "sourceImage": "/assets/img/marketplace/products/stationery/branded-plastic-pens/cover.webp",
       "sourceUrl": "/marketplace/products/stationery/branded-plastic-pens",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Body colour",
+          "ink",
+          "mechanism",
+          "print area"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-full-length-three-quarter.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-opposite-side.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-clip-and-tip-detail.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-branding-example.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-bulk-presentation.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-thumb.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/branded-plastic-pens/branded-plastic-pens-og.jpg"
+      ]
     },
     {
       "sku": "invitation-cards",
@@ -1421,9 +2484,9 @@
       "categoryId": "stationery",
       "subcategory": "Invitation Cards",
       "description": "Printed invitation cards for birthdays, weddings, launches and formal events.",
-      "url": "/marketplace/products#product-invitation-cards",
+      "url": "/marketplace/products/stationery/invitation-cards",
       "plannedUrl": "/marketplace/products/stationery/invitation-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 2200,
         "currency": "UGX",
@@ -1434,7 +2497,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/invitation-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1442,7 +2505,30 @@
       "sourceName": "Invitation Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/invitation-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-invitation-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Paper stock",
+          "Printed sides",
+          "envelopes",
+          "finish"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-front-view.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-reverse-or-interior.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-paper-and-finish-detail.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-printed-invitation-example.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-envelope-and-presentation.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/invitation-cards/invitation-cards-og.jpg"
+      ]
     },
     {
       "sku": "corporate-invitation-cards",
@@ -1450,10 +2536,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Invitation Cards",
-      "description": "Premium invitation cards for company dinners, launches, conferences and formal corporate events.",
-      "url": "/marketplace/products#product-corporate-invitation-cards",
+      "description": "Printed corporate invitations for company dinners, launches and conferences.",
+      "url": "/marketplace/products/stationery/corporate-invitation-cards",
       "plannedUrl": "/marketplace/products/stationery/corporate-invitation-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 3500,
         "currency": "UGX",
@@ -1464,7 +2550,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/corporate-invitation-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1472,7 +2558,30 @@
       "sourceName": "Corporate Invitation Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/corporate-invitation-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-corporate-invitation-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Paper stock",
+          "finish",
+          "envelopes",
+          "personalisation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-front-view.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-reverse-or-interior.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-paper-and-finish-detail.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-printed-invitation-example.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-envelope-and-presentation.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/corporate-invitation-cards/corporate-invitation-cards-og.jpg"
+      ]
     },
     {
       "sku": "laser-cut-invitation-cards",
@@ -1480,10 +2589,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Invitation Cards",
-      "description": "Premium laser cut invitation cards with intricate details for weddings, VIP events and luxury presentations.",
-      "url": "/marketplace/products#product-laser-cut-invitation-cards",
+      "description": "Laser-cut invitation cards with intricate cut patterns for weddings and formal occasions.",
+      "url": "/marketplace/products/stationery/laser-cut-invitation-cards",
       "plannedUrl": "/marketplace/products/stationery/laser-cut-invitation-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 8000,
         "currency": "UGX",
@@ -1494,7 +2603,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-front-view.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1502,7 +2611,30 @@
       "sourceName": "Laser Cut Invitation Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-laser-cut-invitation-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Paper stock",
+          "cut pattern",
+          "insert",
+          "envelope"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-front-view.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-open-interior.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-laser-cut-detail.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-printed-invitation-example.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-envelope-and-presentation.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/laser-cut-invitation-cards/laser-cut-invitation-cards-og.jpg"
+      ]
     },
     {
       "sku": "printed-a4-certificates-normal-artboard-paper",
@@ -1510,7 +2642,7 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Certificates",
-      "description": "Printed A4 certificates on normal artboard paper for schools, trainings, awards and recognition events.",
+      "description": "A4 certificates printed on artboard for schools, training programmes and awards.",
       "url": "/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper",
       "plannedUrl": "/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper",
       "pageStatus": "Existing",
@@ -1524,7 +2656,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-flat-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1532,7 +2664,29 @@
       "sourceName": "Printed A4 Certificates Normal Artboard Paper",
       "sourceImage": "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/cover.webp",
       "sourceUrl": "/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "A4 stock",
+          "Paper weight (gsm)",
+          "Printed sides",
+          "personalisation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-flat-front.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-angled-sheet.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-paper-texture-detail.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-printed-certificate-example.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-stacked-certificates.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-thumb.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/printed-a4-certificates-normal-artboard-paper/printed-a4-certificates-normal-artboard-paper-og.jpg"
+      ]
     },
     {
       "sku": "pastel-cream-certificate",
@@ -1540,7 +2694,7 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Certificates",
-      "description": "Premium cream certificate printing on textured pastel stock for awards, graduations and formal recognition.",
+      "description": "Certificates printed on textured pastel cream paper for graduations and recognition.",
       "url": "/marketplace/products/stationery/pastel-cream-certificate",
       "plannedUrl": "/marketplace/products/stationery/pastel-cream-certificate",
       "pageStatus": "Existing",
@@ -1554,7 +2708,7 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/pastel-cream-certificate/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-flat-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
@@ -1562,7 +2716,30 @@
       "sourceName": "Pastel Cream Certificate",
       "sourceImage": "/assets/img/marketplace/products/stationery/pastel-cream-certificate/cover.webp",
       "sourceUrl": "/marketplace/products/stationery/pastel-cream-certificate",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Size",
+          "cream stock",
+          "Paper weight (gsm)",
+          "texture",
+          "personalisation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-flat-front.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-angled-sheet.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-paper-texture-detail.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-printed-certificate-example.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-stacked-certificates.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-thumb.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/pastel-cream-certificate/pastel-cream-certificate-og.jpg"
+      ]
     },
     {
       "sku": "spot-uv-business-cards",
@@ -1570,10 +2747,10 @@
       "category": "Branded Stationery",
       "categoryId": "stationery",
       "subcategory": "Business Cards",
-      "description": "Business cards with selective gloss highlights that make logos and details stand out.",
-      "url": "/marketplace/products#product-spot-uv-business-cards",
+      "description": "Business cards with selective UV gloss on logos or other design details.",
+      "url": "/marketplace/products/stationery/spot-uv-business-cards",
       "plannedUrl": "/marketplace/products/stationery/spot-uv-business-cards",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 45000,
         "currency": "UGX",
@@ -1584,15 +2761,38 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/stationery/spot-uv-business-cards/cover.webp",
+      "image": "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-front-and-back.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Spot UV Business Cards",
       "sourceImage": "/assets/img/marketplace/products/stationery/spot-uv-business-cards/cover.webp",
       "sourceUrl": "/marketplace/products#product-spot-uv-business-cards",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Paper stock",
+          "dimensions",
+          "spot UV area",
+          "lamination",
+          "Pack quantity"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-front-and-back.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-stacked-edge-view.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-spot-uv-gloss-detail.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-printed-card-example.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-packed-quantity.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-thumb.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-schema-1x1.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-schema-16x9.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-schema-4x3.webp",
+        "/assets/img/marketplace/products/stationery/spot-uv-business-cards/spot-uv-business-cards-og.jpg"
+      ]
     },
     {
       "sku": "light-box-signage-single-side",
@@ -1600,10 +2800,10 @@
       "category": "Signage",
       "categoryId": "signage",
       "subcategory": "Light Box Signage",
-      "description": "Single side aluminium light box signage suitable for shops, offices and commercial buildings.",
-      "url": "/marketplace/products#product-light-box-signage-single-side",
+      "description": "Single-sided aluminium lightbox signage for shops, offices and commercial buildings.",
+      "url": "/marketplace/products/signage/light-box-signage-single-side",
       "plannedUrl": "/marketplace/products/signage/light-box-signage-single-side",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 800000,
         "currency": "UGX",
@@ -1620,15 +2820,38 @@
           }
         ]
       },
-      "image": "/assets/img/marketplace/products/signage/light-box-signage-single-side/cover.webp",
+      "image": "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-front-unlit.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Light Box Signage Single Side",
       "sourceImage": "/assets/img/marketplace/products/signage/light-box-signage-single-side/cover.webp",
       "sourceUrl": "/marketplace/products#product-light-box-signage-single-side",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "Sign face",
+          "frame",
+          "illumination",
+          "installation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-front-unlit.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-illuminated-front.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-side-frame-detail.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-mounting-and-construction.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-printed-face-example.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-thumb.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-schema-1x1.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-schema-16x9.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-schema-4x3.webp",
+        "/assets/img/marketplace/products/signage/light-box-signage-single-side/light-box-signage-single-side-og.jpg"
+      ]
     },
     {
       "sku": "single-pole-road-light-box-signage",
@@ -1636,10 +2859,10 @@
       "category": "Signage",
       "categoryId": "signage",
       "subcategory": "Road Light Box Signage",
-      "description": "Double-sided pole-mounted road light box signage for roadside advertising.",
-      "url": "/marketplace/products#product-single-pole-road-light-box-signage",
+      "description": "Double-sided lightbox signage mounted on a single pole for roadside displays.",
+      "url": "/marketplace/products/signage/single-pole-road-light-box-signage",
       "plannedUrl": "/marketplace/products/signage/single-pole-road-light-box-signage",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 650000,
         "currency": "UGX",
@@ -1650,15 +2873,39 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/cover.webp",
+      "image": "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-installed-form-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Single Pole Road Light Box Signage",
       "sourceImage": "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/cover.webp",
       "sourceUrl": "/marketplace/products#product-single-pole-road-light-box-signage",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "pole",
+          "Sign faces",
+          "lighting",
+          "foundations",
+          "installation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-installed-form-front.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-opposite-face.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-pole-and-frame-detail.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-illuminated-face.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-base-and-mounting-detail.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-thumb.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-schema-1x1.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-schema-16x9.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-schema-4x3.webp",
+        "/assets/img/marketplace/products/signage/single-pole-road-light-box-signage/single-pole-road-light-box-signage-og.jpg"
+      ]
     },
     {
       "sku": "double-sided-road-light-box-signage",
@@ -1666,10 +2913,10 @@
       "category": "Signage",
       "categoryId": "signage",
       "subcategory": "Road Light Box Signage",
-      "description": "Premium double-sided road light box signage with aluminium finishing.",
-      "url": "/marketplace/products#product-double-sided-road-light-box-signage",
+      "description": "Double-sided road lightbox signage with aluminium finishing.",
+      "url": "/marketplace/products/signage/double-sided-road-light-box-signage",
       "plannedUrl": "/marketplace/products/signage/double-sided-road-light-box-signage",
-      "pageStatus": "New",
+      "pageStatus": "Generated",
       "pricing": {
         "amount": 870000,
         "currency": "UGX",
@@ -1680,15 +2927,39 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/cover.webp",
+      "image": "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-installed-form-front.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Double-Sided Road Light Box Signage",
       "sourceImage": "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/cover.webp",
       "sourceUrl": "/marketplace/products#product-double-sided-road-light-box-signage",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "frame",
+          "Sign faces",
+          "lighting",
+          "supports",
+          "installation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-installed-form-front.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-opposite-face.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-pole-and-frame-detail.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-illuminated-face.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-base-and-mounting-detail.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-thumb.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-schema-1x1.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-schema-16x9.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-schema-4x3.webp",
+        "/assets/img/marketplace/products/signage/double-sided-road-light-box-signage/double-sided-road-light-box-signage-og.jpg"
+      ]
     },
     {
       "sku": "painted-metal-road-signage",
@@ -1696,7 +2967,7 @@
       "category": "Signage",
       "categoryId": "signage",
       "subcategory": "Road Signage",
-      "description": "Painted metal road signage with poles and stencil hand-painted finish.",
+      "description": "Metal road signs with poles and a hand-painted stencil finish.",
       "url": "/marketplace/products/signage/painted-metal-road-signage",
       "plannedUrl": "/marketplace/products/signage/painted-metal-road-signage",
       "pageStatus": "Existing",
@@ -1710,15 +2981,39 @@
         "tiers": [],
         "variants": []
       },
-      "image": "/assets/img/marketplace/products/signage/painted-metal-road-signage/cover.webp",
+      "image": "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-front-face.webp",
       "gallery": [],
       "imageReview": "existing-cover-unverified",
       "availability": "request-confirmation",
-      "purchaseMode": "quote-review",
+      "purchaseMode": "quote-only",
       "sourceName": "Painted Metal Road Signage",
       "sourceImage": "/assets/img/marketplace/products/signage/painted-metal-road-signage/cover.webp",
       "sourceUrl": "/marketplace/products/signage/painted-metal-road-signage",
-      "specifications": {}
+      "specifications": {
+        "requestFields": [
+          "Dimensions",
+          "metal gauge",
+          "paint",
+          "poles",
+          "reflective option",
+          "installation"
+        ]
+      },
+      "status": "active",
+      "publishedAt": null,
+      "replacementSku": null,
+      "media": [
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-front-face.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-rear-face.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-pole-and-fixing-detail.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-painted-lettering-detail.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-full-sign-assembly.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-thumb.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-schema-1x1.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-schema-16x9.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-schema-4x3.webp",
+        "/assets/img/marketplace/products/signage/painted-metal-road-signage/painted-metal-road-signage-og.jpg"
+      ]
     }
   ]
 }
