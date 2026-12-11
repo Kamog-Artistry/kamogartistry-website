@@ -1,0 +1,10 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {validateDocument,validateDecision,documentObject} from '../lib/marketplace-order-documents.js';
+const doc={kind:'quotation',reference:'KA-Q-100',filename:'quotation.pdf',data:Buffer.from('%PDF-1.7\n%%EOF').toString('base64')};
+test('accepts PDF signature and calculates hash',()=>{const d=validateDocument(doc);assert.equal(d.sha256.length,64);assert.equal(d.kind,'quotation')});
+test('rejects unsupported kind',()=>assert.throws(()=>validateDocument({...doc,kind:'other'})));
+test('rejects unsafe filename',()=>assert.throws(()=>validateDocument({...doc,filename:'../test.pdf'})));
+test('rejects non-PDF and oversized uploads',()=>{assert.throws(()=>validateDocument({...doc,data:Buffer.from('not a PDF').toString('base64')}));assert.throws(()=>validateDocument({...doc,data:'A'.repeat(3000000)}))});
+test('revision requests require instructions',()=>assert.throws(()=>validateDecision('revision-requested','  ')));
+test('approval and revision responses normalise comments',()=>{assert.deepEqual(validateDecision('approved','  '),{decision:'approved',message:''});assert.equal(validateDecision('revision-requested',' Change logo ').message,'Change logo')});
+test('immutable scoped object path',()=>assert.equal(documentObject('order-id','document-id'),'order-id/document-id.pdf'));
+test('SQL contains row locks and service-only grants',()=>{const s=fs.readFileSync(new URL('../database/26_marketplace_documents_and_artwork.sql',import.meta.url),'utf8');assert.match(s,/FOR UPDATE/);assert.match(s,/ENABLE ROW LEVEL SECURITY/);assert.match(s,/REVOKE ALL ON FUNCTION public.kamog_mp_respond_to_proof.*FROM PUBLIC,anon,authenticated/);assert.match(s,/proof_state<>'pending'/);assert.match(s,/verified.*receipt_reference=p_reference/)});
