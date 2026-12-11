@@ -19,3 +19,98 @@
 .km3-delivery-banner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;border:1px solid currentColor;border-radius:.8rem;padding:1rem 1.2rem;margin:1rem 0 1.6rem}.km3-delivery-banner svg{width:2rem;height:2rem;flex:none;color:#f68521}.km3-delivery-banner div{flex:1 1 240px}.km3-delivery-banner p{font-size:.88rem;margin:.25rem 0 0}.km3-delivery-banner a{font-size:.85rem}.km3-delivery-card{font-size:.82rem;font-weight:600;margin:.3rem 0}.km3-policy{max-width:850px}.km3-policy h2{margin-top:1.7rem}.km3-policy p{line-height:1.7}@media(max-width:500px){.km3-delivery-banner{gap:.7rem;padding:.9rem}.km3-delivery-banner a{margin-left:2.7rem}}
 .km-active-offer{font-weight:700;color:#0b6c48;margin:.4rem 0}.km3-section[data-km-offers][hidden],.km3-card[hidden]{display:none!important}
 .km-campaigns[hidden]{display:none!important}.km-campaign{padding:clamp(1rem,3vw,2rem);border:1px solid currentColor;border-radius:1rem;margin-bottom:1rem}.km-campaign h2{margin:.3rem 0}.km-campaign .km3-actions{flex-wrap:wrap;gap:.5rem}
+
+/* Product-specific editorial content: shared marketplace layout, independent of service-page CSS. */
+.km3-market .km3-editorial-content{display:grid;gap:18px;min-width:0}
+.km3-market .km3-editorial h2{font-size:clamp(1.3rem,2.5vw,2rem);line-height:1.2;margin:0;overflow-wrap:anywhere}
+.km3-market .km3-editorial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.km3-market .km3-editorial-card{min-width:0;display:flex;flex-direction:column;gap:10px;padding:clamp(18px,2.2vw,26px);background:var(--paper);border:1px solid var(--rule);border-radius:14px;box-shadow:0 5px 16px #092d4009;overflow-wrap:anywhere}
+.km3-market .km3-editorial-card h3{font-size:1.04rem;line-height:1.4;margin:0;color:var(--ink)}
+.km3-market .km3-editorial-card p{font-size:.94rem;line-height:1.65;margin:0;color:var(--muted)}
+.km3-market .km3-editorial-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.km3-market .km3-editorial-links li{min-width:0;margin:0;padding:0;display:flex}
+.km3-market .km3-editorial-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;min-width:0;min-height:54px;padding:15px 18px;background:var(--paper);color:var(--link-color);border:1px solid var(--rule);border-radius:12px;font-weight:700;font-size:.92rem;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+.km3-market .km3-editorial-links a::after{content:'→';flex:none;color:var(--link-color)}
+.km3-market .km3-editorial-links a:hover,.km3-market .km3-editorial-links a:focus-visible{border-color:var(--link-color);text-decoration:underline}
+@media(max-width:1024px){.km3-market .km3-editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.km3-market .km3-editorial-grid,.km3-market .km3-editorial-links{grid-template-columns:minmax(0,1fr);gap:12px}.km3-market .km3-editorial-content{gap:14px}}
+
+/* Marketplace page system: consistent page rhythm, FAQ and commercial forms. */
+.km3-market [hidden]{display:none!important}
+.km3-market .km3-section{scroll-margin-top:1rem}
+.km3-market .km3-hero-copy h1{margin:0}
+.km3-market .km3-list-head{padding-block:12px 22px}
+.km3-market .km3-list-head h1,.km3-market .km3-transaction-heading h1,.km3-market .km3-policy h1{font-size:clamp(1.9rem,3.3vw,3rem);margin:0;line-height:1.15}
+.km3-market .km3-cat-card>div:last-child{flex:1;align-content:start}
+.km3-market .km3-cat-card span{margin-top:auto}
+.km3-market .km3-filter{margin-top:0}
+.km3-market [data-km3-catalogue]{margin-top:24px}
+.km3-market .km3-card-body .km3-btn{margin-top:auto}
+.km3-market .km3-card-description{flex:0}
+.km3-market .km3-card-body .km3-price{margin-top:auto}
+.km3-market .km3-card-body .km3-price+.km3-delivery-card{margin-top:0}
+.km3-market .km3-product-info .km3-actions{align-items:stretch}
+.km3-market .km3-field>span{line-height:1.4}
+.km3-market .km3-faq{display:grid;gap:18px}
+.km3-market .km3-faq-head h2,.km3-market .km3-faq>h2{font-size:clamp(1.3rem,2.5vw,2rem);line-height:1.2;margin:0}
+.km3-market .km3-faq-copy{display:grid;gap:8px}
+.km3-market .km3-faq-copy p{color:var(--muted);font-size:.92rem;max-width:72ch}
+.km3-market .km3-faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.km3-market .km3-faq-card{border:1px solid var(--rule);background:var(--paper);padding:clamp(16px,2vw,24px);border-radius:14px;display:grid;gap:9px;align-content:start;min-width:0;overflow-wrap:anywhere}
+.km3-market .km3-faq-card h3{font-size:1.04rem;line-height:1.4;margin:0}
+.km3-market .km3-faq-card p{font-size:.92rem;line-height:1.65;color:var(--muted);margin:0}
+.km3-market .km3-footer-cta{padding-block:34px;min-height:0}
+.km3-market .km3-footer-cta-card{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:clamp(18px,3vw,32px);border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink)}
+.km3-market .km3-footer-cta-card h2{font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.3;margin:0 0 6px}
+.km3-market .km3-footer-cta-card p{font-size:.92rem;color:var(--muted);margin:0}
+.km3-market .km3-footer-cta-card .km3-actions{flex-shrink:0}
+.km3-market .km-campaign{display:grid;gap:10px;background:var(--mist);border-color:var(--rule);padding:clamp(16px,2vw,24px)}
+.km3-market .km-campaign h2{font-size:clamp(1.2rem,2vw,1.6rem);margin:0}
+.km3-market .km-campaign .km3-actions .km3-btn{font-size:.8rem;min-height:38px}
+.km3-market .km3-transaction{margin:clamp(18px,3vw,36px) 0 clamp(36px,5vw,64px)}
+.km3-market .km3-transaction-heading{display:grid;gap:10px;margin-bottom:24px}
+.km3-market .km3-transaction-heading p{color:var(--muted);max-width:75ch;line-height:1.6}
+.km3-market .km3-transaction-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(16px,3vw,30px);align-items:start}
+.km3-market .km3-cart-layout{grid-template-columns:minmax(0,1fr);max-width:1000px;margin-inline:auto}
+.km3-market .km3-transaction-card{min-width:0;border:1px solid var(--rule);border-radius:16px;background:var(--paper);padding:clamp(16px,2.6vw,28px);box-shadow:0 5px 16px #092d4009}
+.km3-market #km-order-form{margin:0;max-width:none;gap:22px}
+.km3-market .km3-order-summary{display:grid;gap:12px}
+.km3-market .km3-order-summary h2{font-size:1.25rem;margin:0}
+.km3-market .km3-order-line{margin:0;grid-template-columns:76px minmax(0,1fr);padding:12px;gap:12px}
+.km3-market .km3-order-line img{width:76px;height:76px;object-fit:contain}
+.km3-market #km-order-items{display:grid;gap:10px;min-width:0}
+.km3-market .km3-order-line>div{gap:5px;overflow-wrap:anywhere}
+.km3-market .km3-order-line p{font-size:.86rem;line-height:1.5}
+.km3-market .km3-order-title{font-size:1rem;line-height:1.4}
+.km3-market .km3-order-notes{color:var(--muted);font-size:.79rem}
+.km3-market .km3-order-line .km3-actions label{display:flex;align-items:center;gap:8px;font-size:.85rem}
+.km3-market .km3-summary-total{display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--rule)}
+.km3-market #km-order-total,.km3-market #km-order-notice{margin:0;font-size:.9rem;line-height:1.55;overflow-wrap:anywhere}
+.km3-market .km3-edit-cart,.km3-market .km3-transaction-back{font-size:.9rem;font-weight:700}
+.km3-market .km3-transaction-back{grid-column:1/-1}
+.km3-market .km3-form-group{display:grid;gap:14px;min-width:0;padding:0 0 20px;margin:0;border:0;border-bottom:1px solid var(--rule)}
+.km3-market .km3-form-group legend{padding:0;margin-bottom:14px;color:var(--ink);font-size:1.1rem;font-weight:750}
+.km3-market .km3-form-group .km3-fields{gap:15px}
+.km3-market .km3-field input,.km3-market .km3-field select{min-height:46px}
+.km3-market .km3-field input:disabled,.km3-market .km3-field select:disabled{opacity:.65;cursor:not-allowed}
+.km3-market .km3-delivery-note,.km3-market .km3-checkout-terms{font-size:.85rem;line-height:1.55;color:var(--muted)}
+.km3-market .km3-review-check{display:flex;align-items:flex-start;gap:10px;min-width:0;font-size:.87rem;font-weight:600;line-height:1.55;cursor:pointer}
+.km3-market .km3-review-check input[type=checkbox]{appearance:auto;flex:none;width:19px;height:19px;min-height:0;margin:2px 0 0;padding:0;accent-color:#f68521}
+.km3-market #km-order-submit{width:100%;min-height:48px}
+.km3-market #km-order-submit:disabled{cursor:not-allowed;opacity:.65}
+.km3-market #km-order-panel{display:grid;gap:10px;min-width:0;font-size:.88rem;overflow-wrap:anywhere}
+.km3-market #km-order-panel iframe{max-width:100%}
+.km3-market #km-order-panel [role=status]{color:var(--muted)}
+.km3-market #km-order-receipt{display:grid;justify-items:center;text-align:center;gap:16px;max-width:690px;margin:12px auto 0;padding:clamp(22px,4vw,44px);border:1px solid var(--rule);border-radius:18px;background:var(--paper);box-shadow:0 8px 26px #092d400c;scroll-margin-top:1rem}
+.km3-market #km-order-receipt h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;margin:0}
+.km3-market #km-order-receipt p{max-width:52ch;font-size:.94rem;line-height:1.6;color:var(--muted);margin:0}
+.km3-market .km3-receipt-icon{display:grid;place-items:center;width:52px;height:52px;border:1px solid #1b8055;border-radius:50%;font-size:1.7rem;color:#1b8055;background:#eaf8ef}
+.km3-market .km3-receipt-reference{display:grid;gap:6px;justify-items:center;width:100%;border:1px solid var(--rule);background:var(--mist);border-radius:10px;padding:14px;overflow-wrap:anywhere}
+.km3-market .km3-receipt-reference span{font-size:.79rem;color:var(--muted)}
+.km3-market .km3-receipt-reference strong{font-size:1rem;max-width:100%;overflow-wrap:anywhere}
+.km3-market .km3-receipt-actions{justify-content:center;width:100%}
+.km3-market .km3-policy{display:grid;gap:12px;max-width:880px;margin-inline:auto}
+.km3-market .km3-policy h2{font-size:clamp(1.2rem,2vw,1.5rem);margin:14px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+@media(max-width:1024px){.km3-market .km3-transaction-layout{grid-template-columns:minmax(0,1fr)}.km3-market .km3-order-summary{grid-row:1}.km3-market .km3-footer-cta-card{align-items:flex-start;flex-direction:column}.km3-market .km3-footer-cta-card .km3-actions{flex-shrink:1}}
+@media(max-width:760px){.km3-market .km3-faq-grid,.km3-market .km3-form-group .km3-fields{grid-template-columns:minmax(0,1fr)}.km3-market .km3-transaction-heading{margin-bottom:18px}.km3-market .km3-transaction-card{padding:16px}.km3-market .km3-footer-cta{padding-block:22px}.km3-market .km3-delivery-banner a{margin-left:0}.km3-market .km3-delivery-banner{align-items:flex-start;border-color:var(--rule)}.km3-market .km3-receipt-actions>.km3-btn,.km3-market .km3-cart-actions>.km3-btn{width:100%}}
+@media(max-width:480px){.km3-market .km3-order-line{grid-template-columns:64px minmax(0,1fr);padding:10px;gap:10px}.km3-market .km3-order-line img{width:64px;height:64px}.km3-market .km3-card-body{gap:8px}.km3-market .km3-footer-cta-card .km3-actions{width:100%}.km3-market .km3-footer-cta-card .km3-btn{width:100%}}
