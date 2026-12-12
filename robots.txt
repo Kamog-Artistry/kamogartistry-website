@@ -11,3 +11,5 @@ Sitemap: https://kamogartistry.com/exhibitions/sitemap.xml
 Sitemap: https://kamogartistry.com/sitemap-home-images.xml
 Sitemap: https://kamogartistry.com/sitemap-services-images.xml
 Sitemap: https://kamogartistry.com/sitemap-about-images.xml
+Sitemap: https://kamogartistry.com/sitemap-marketplace.xml
+Sitemap: https://kamogartistry.com/sitemap-marketplace-images.xml
