@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {effectivePrice} from '../assets/js/marketplace-offers.js';
+const source=fs.readFileSync(new URL('./marketplace-pages.js',import.meta.url),'utf8');
+const ctx={E:s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'),json:JSON.stringify,orderable:p=>p.status==='active'&&p.purchaseMode!=='disabled'&&p.availability!=='out-of-stock'};
+vm.createContext(ctx);vm.runInContext(source.slice(source.indexOf('function cardActions('),source.indexOf('\nfunction card(',source.indexOf('function cardActions('))),ctx);
+const p={sku:'mug',name:'Custom mug',status:'active',purchaseMode:'order-request',availability:'made-to-order',pricing:{model:'fixed',amount:18500,unitLabel:'per piece',minimumSalesUnits:1},url:'/marketplace/products/merchandise/mug'};
+test('fixed-price card has direct add and permanent product link',()=>{const h=ctx.cardActions(p);assert.match(h,/data-km-card-add/);assert.match(h,/Add to cart/);assert.match(h,/href="\/marketplace\/products\/merchandise\/mug"/);});
+test('unavailable, quote-only and variable-price cards cannot quick-add',()=>{for(const x of [{...p,status:'unavailable'},{...p,availability:'out-of-stock'},{...p,purchaseMode:'quote-only'},{...p,pricing:{...p.pricing,model:'range'}}])assert(!ctx.cardActions(x).includes('data-km-card-add'));});
+test('minimum sales quantity is visible in quick-add',()=>assert.match(ctx.cardActions({...p,pricing:{...p.pricing,minimumSalesUnits:5}}),/Add 5 to cart/));
+const now=Date.parse('2026-12-12T08:00:00Z');const offer={id:'sale',product_sku:'mug',name:'Festive offer',status:'approved',starts_at:'2026-12-12T07:00:00Z',ends_at:'2026-12-12T09:00:00Z',minimum_quantity:1,priority:1,discount_type:'percentage',discount_value:10};const deals=x=>({enabled:true,promotions:[x]});
+test('discount uses published price and dates; regular price returns at expiry',()=>{assert.equal(effectivePrice('mug',18500,1,deals(offer),now).amount,16650);assert.equal(effectivePrice('mug',18500,1,deals(offer),Date.parse(offer.ends_at)).amount,18500);assert.equal(effectivePrice('mug',18500,1,deals(offer),Date.parse(offer.starts_at)-1).amount,18500);});
+test('paused and bulk-only offers cannot mislead single-unit buyers',()=>{assert.equal(effectivePrice('mug',18500,1,deals({...offer,status:'paused'}),now).amount,18500);assert.equal(effectivePrice('mug',18500,1,deals({...offer,minimum_quantity:5}),now).amount,18500);assert.equal(effectivePrice('mug',18500,5,deals({...offer,minimum_quantity:5}),now).amount,16650);});
+test('fixed-amount and sale-price discounts use same engine',()=>{assert.equal(effectivePrice('mug',18500,1,deals({...offer,discount_type:'fixed-amount',discount_value:2000}),now).amount,16500);assert.equal(effectivePrice('mug',18500,1,deals({...offer,discount_type:'sale-price',discount_value:15000}),now).amount,15000);});
