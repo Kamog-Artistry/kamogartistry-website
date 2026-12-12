@@ -6,7 +6,7 @@ const text=s=>String(s??'').replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validPath=p=>/^\/marketplace\/products\/[a-z0-9-]+\/[a-z0-9-]+$/.test(p);
 export function productSearchMetadata(p,oldTitle,oldDescription){
- const existing=p.pageStatus==='Existing'&&(!p.sourceName||p.name===p.sourceName);
+ const existing=p.specifications?.seoStrategy!=='automatic'&&p.pageStatus==='Existing'&&(!p.sourceName||p.name===p.sourceName);
  const defaults=suggestedProductMetadata(p);
  return {title:text(p.seoTitle)||(existing?text(oldTitle):'')||defaults.title,description:text(p.seoDescription)||(existing?text(oldDescription):'')||defaults.description};
 }
@@ -36,6 +36,8 @@ export function auditSearchPages(products,staged,categories=[]){
   const html=staged.get(p.url.slice(1)+'/index.html');if(!html)throw Error('SEO: no generated page for '+p.sku);
   const canon=[...html.matchAll(/<link\b[^>]*rel="canonical"[^>]*>/gi)].map(m=>m[0]);
   if(canon.length!==1||!canon[0].includes(`href="${BASE+p.url}"`))throw Error('SEO: canonical mismatch '+p.sku);
+  const expected=BASE+p.url;const og=[...html.matchAll(/<meta\b[^>]*property="og:url"[^>]*>/gi)].map(m=>m[0]);if(og.length!==1||!og[0].includes(`content="${expected}"`))throw Error('SEO: Open Graph URL mismatch '+p.sku);
+  const ld=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];if(ld.length!==1)throw Error('SEO: expected one structured data graph '+p.sku);let graph;try{graph=JSON.parse(ld[0][1])['@graph'];}catch{throw Error('SEO: malformed structured data '+p.sku);}const page=graph?.find(n=>n['@id']===expected+'#webpage'),entity=graph?.find(n=>n['@id']===expected+'#product');if(page?.url!==expected||entity?.url!==expected||page?.mainEntity?.['@id']!==entity?.['@id']||entity?.offers&&entity.offers.url!==expected)throw Error('SEO: product structured data URL mismatch '+p.sku);
   if(/<meta\b[^>]*name="robots"[^>]*content="[^\"]*noindex/i.test(html))throw Error('SEO: indexable product has noindex '+p.sku);
   const title=text(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]);if(!title)throw Error('SEO: missing title '+p.sku);
   if(titles.has(title))warnings.push(`Duplicate title: ${p.sku} and ${titles.get(title)}`);titles.set(title,p.sku);
