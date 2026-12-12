@@ -12,7 +12,7 @@ export function sameDayWindow(p,at=new Date()){
  const c=localDeliveryClock(p,at),[h,m]=p.cutoff.split(':').map(Number);return p.sameDayEnabled&&p.workingDays.includes(c.weekday)&&c.minutes<h*60+m;
 }
 export function deliveryHeadline(p){return p.sameDayEnabled?'Collection and delivery · Same-day requests where feasible':'Collection and delivery by arrangement';}
-export function deliveryPromise(p){return p.sameDayEnabled?`Same-day delivery may be requested before ${cutoffLabel(p)} (EAT), subject to production readiness, destination, transport capacity and confirmation.`:'We confirm your collection or delivery date and charges before accepting your order.';}
+export function deliveryPromise(p){return p.sameDayEnabled?`Same-day delivery for eligible orders confirmed and artwork approved before ${cutoffLabel(p)} (EAT), ${deliveryDays(p)}. Bulk orders are subject to agreed turnaround times.`:'We confirm your collection or delivery date and charges before accepting your order.';}
 export function deliveryDays(p){return p.workingDays.join(',')==='1,2,3,4,5,6'?'Monday–Saturday':p.workingDays.map(x=>['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][x]).join(', ');}
 export function validateDeliveryPreference(b,p,now=new Date()){
  validateDeliveryPolicy(p);const preference=b.deliveryPreference??(b.delivery==='pickup'?'collection':'earliest');const date=b.preferredDate??'';
