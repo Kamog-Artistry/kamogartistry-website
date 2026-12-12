@@ -9,6 +9,6 @@ export function selectMerchandising(c,key,eligible,imageAllowed,now=Date.now()){
  if(cfg&&(!cfg.enabled||cfg.startsAt&&Date.parse(cfg.startsAt)>now||cfg.endsAt&&Date.parse(cfg.endsAt)<=now))return [];
  const pool=c.products.filter(p=>eligible(p)&&(!cat||p.categoryId===cat));
  // Preserve current default until staff make their first selection. Never substitute for an explicitly selected SKU.
- const choices=cfg?.items?.length?cfg.items:pool.map(p=>({sku:p.sku}));
+ const choices=cfg?.items?.length?cfg.items:[...pool].sort((a,b)=>Number(!!a.legacyContinuity)-Number(!!b.legacyContinuity)).map(p=>({sku:p.sku}));
  const result=[],seen=new Set();for(const item of choices){const p=pool.find(x=>x.sku===item.sku);if(!p||seen.has(p.sku))continue;const image=hero&&item.image&&imageAllowed(p,item.image)?item.image:p.image;if(hero&&!image)continue;seen.add(p.sku);result.push({...p,heroImage:image});if(result.length===limit)break;}return result;
 }

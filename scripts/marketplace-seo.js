@@ -1,3 +1,4 @@
+import {suggestedProductMetadata} from '../assets/js/marketplace-seo-copy.js';
 // Search discovery must follow the published catalogue, not the draft SKU register.
 const BASE='https://kamogartistry.com';
 const eligible=p=>['active','unavailable','discontinued'].includes(p.status);
@@ -5,14 +6,21 @@ const text=s=>String(s??'').replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validPath=p=>/^\/marketplace\/products\/[a-z0-9-]+\/[a-z0-9-]+$/.test(p);
 export function productSearchMetadata(p,oldTitle,oldDescription){
- const name=text(p.name),existing=p.pageStatus==='Existing'&&(!p.sourceName||p.name===p.sourceName);
- // Retain deliberate staff metadata and existing search titles; improve new defaults.
- const title=text(p.seoTitle)||(existing?text(oldTitle):'')||`${name} in Uganda | Kamog Artistry (U) Ltd`;
- let description=text(p.seoDescription)||(existing?text(oldDescription):'')||text(p.description);
- if(!description)description=name;
- if(!p.seoDescription&&!existing&&!/\b(?:Uganda|Kampala)\b/i.test(description))description=description.replace(/[.!?]?$/,'.')+' Request a quotation in Kampala, Uganda.';
- return {title,description};
+ const existing=p.pageStatus==='Existing'&&(!p.sourceName||p.name===p.sourceName);
+ const defaults=suggestedProductMetadata(p);
+ return {title:text(p.seoTitle)||(existing?text(oldTitle):'')||defaults.title,description:text(p.seoDescription)||(existing?text(oldDescription):'')||defaults.description};
 }
+const hubCopy={
+ '/marketplace':['Branded Products in Uganda | Kamog Artistry (U) Ltd','Order branded apparel, corporate gifts, stationery, event displays and signage in Kampala, Uganda. Collection and nationwide delivery by arrangement.'],
+ '/marketplace/products':['All Branded Products in Uganda | Kamog Artistry (U) Ltd','Browse branded apparel, promotional merchandise, banners, stationery and signage. Compare products and request an order or quotation in Uganda.'],
+ '/marketplace/categories':['Shop by Product Category | Kamog Artistry (U) Ltd','Explore apparel, corporate merchandise, event displays, branded stationery and signage in Uganda. Find the right products for your business or event.'],
+ '/marketplace/category/apparels':['Branded Apparel & Workwear in Uganda | Kamog Artistry (U) Ltd','Custom T-shirts, polo shirts, caps, uniforms, reflective jackets and overalls for businesses, schools, campaigns and events in Uganda.'],
+ '/marketplace/category/branded-merchandise':['Branded Merchandise in Uganda | Kamog Artistry (U) Ltd','Branded mugs, flasks, umbrellas and promotional gifts for businesses, campaigns and events in Uganda. Request your preferred quantity and branding.'],
+ '/marketplace/category/banners':['Banners & Event Displays in Uganda | Kamog Artistry (U) Ltd','Roll-up banners, teardrop flags, X-stands and backdrops for exhibitions, corporate events and outdoor promotions in Uganda.'],
+ '/marketplace/category/stationery':['Branded Stationery in Uganda | Kamog Artistry (U) Ltd','Custom business cards, receipt books, invoice books, letterheads, pens and certificates for businesses and institutions in Uganda.'],
+ '/marketplace/category/signage':['Custom Signage in Uganda | Kamog Artistry (U) Ltd','Road signs and illuminated lightboxes for businesses in Uganda. Request signage fabricated to your dimensions and installation requirements.']
+};
+export function marketplaceHubMetadata(url){const pair=hubCopy[url];return pair?{title:pair[0],description:pair[1]}:null;}
 export function indexableProductLinks(products,categoryId){
  // Active and unavailable items are already rendered in the existing product grid.
  // Add only discontinued public pages omitted by that grid, preserving crawl paths.
