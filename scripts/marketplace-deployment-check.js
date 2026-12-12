@@ -5,10 +5,12 @@ import {fileURLToPath} from 'node:url';
 import {dimensions} from './marketplace-release-model.js';
 import {loadCatalogue} from './marketplace-build.js';
 import {published} from '../assets/js/marketplace-order-model.js';
+import {dynamicMedia} from './marketplace-dynamic-registry.js';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const safe=/^\/assets\/img\/marketplace\/(?:products|categories)\/[a-z0-9/-]+\.(?:webp|jpg)$/;
-export function auditReleaseImages(root, {write=false}={}) {
+export function auditReleaseImages(root, {write=false,extra=[]}={}) {
  const c=loadCatalogue(root), m=JSON.parse(fs.readFileSync(path.join(root,'data/marketplace/image-assets.json'),'utf8')).images;
+ const existing=new Set(m.map(x=>x.path));for(const x of extra)if(!existing.has(x.path)){m.push({...x,approved:false});existing.add(x.path);}
  const active=new Set(c.products.filter(published).map(p=>p.sku)),cats=new Set(c.categories.map(c=>c.id));
  const staged=c.settings.adminControlledPublication===true;
  const required=staged?m:m.filter(x=>x.type==='Category'?cats.has(x.sku):active.has(x.sku));
@@ -29,7 +31,6 @@ export function auditReleaseImages(root, {write=false}={}) {
  if(write&&errors.length===0){const f=path.join(root,'data/marketplace/release-image-audit.json');fs.writeFileSync(f,JSON.stringify({version:1,records,pending},null,2)+'\n');}
  return result;
 }
-// A production Vercel build must not deploy an administration system with a missing migration.
 export async function verifyDatabase(env=process.env,fetcher=fetch){
  if(!['production','preview'].includes(env.VERCEL_ENV))return {checked:false};
  const {SUPABASE_URL:url,SUPABASE_SECRET_KEY:key,SUPABASE_PUBLISHABLE_KEY:pub}=env;
@@ -42,8 +43,9 @@ export async function verifyDatabase(env=process.env,fetcher=fetch){
  }
  return {checked:true};
 }
+// Latest draft media is audited separately from the immutable selected revision.
+export async function fetchDraftMedia(root,env=process.env,fetcher=fetch){if(!['production','preview'].includes(env.VERCEL_ENV))return [];const {SUPABASE_URL:url,SUPABASE_SECRET_KEY:key}=env;if(!/^https:\/\/ijptacwyakpplgwluzoy\.supabase\.co\/?$/.test(url||'')||!key)throw Error('Missing catalogue database credentials');const headers={apikey:key,...(key.startsWith('eyJ')?{Authorization:'Bearer '+key}:{})};async function all(table,query,order){const rows=[];for(let offset=0;offset<100000;offset+=500){const r=await fetcher(url.replace(/\/$/,'')+'/rest/v1/kamog_marketplace_'+table+'?'+query+'&order='+order+'&limit=500&offset='+offset,{headers,cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('Unable to audit registered draft media');const data=await r.json();if(!Array.isArray(data))throw Error('Invalid draft audit response');rows.push(...data);if(data.length<500)return rows;}throw Error('Draft audit limit exceeded');}const [products,media]=await Promise.all([all('products','select=sku,category_id','sku.asc'),all('media','select=product_sku,file_path,image_role,display_order,planned_width,planned_height,placeholder_sha256,image_title,production_instruction&product_sku=not.is.null','id.asc')]);const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/marketplace/image-assets.json'),'utf8')).images;const registered=new Set(manifest.filter(m=>m.type==='Product').map(m=>m.sku));const fresh=products.filter(p=>!registered.has(p.sku));return dynamicMedia(media.filter(m=>fresh.some(p=>p.sku===m.product_sku)),fresh);}
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- const r=auditReleaseImages(process.cwd(),{write:true});console.log(`Marketplace image audit: ${r.passed}/${r.required} registered paths have verified files; ${r.pending.length} unapproved paths are missing or need correction. Only required approved images can block this deployment.`);
- if(r.failed){for(const x of r.errors.slice(0,30))console.error(x.path+': '+x.message);if(r.failed>30)console.error(`${r.failed-30} more failed records`);process.exitCode=1;}
- else try{const d=await verifyDatabase();console.log(d.checked?'Marketplace database prerequisites verified.':'Local image audit complete; database check runs on Vercel.');}catch(e){console.error(e.message);process.exitCode=1;}
+ try{await verifyDatabase();const extra=await fetchDraftMedia(process.cwd());const r=auditReleaseImages(process.cwd(),{write:true,extra});console.log(`Marketplace image audit: ${r.passed}/${r.required} registered paths have verified files; ${r.pending.length} unapproved paths are missing or need correction.`);if(r.failed){for(const x of r.errors.slice(0,30))console.error(x.path+': '+x.message);if(r.failed>30)console.error(`${r.failed-30} more failed records`);process.exitCode=1;}}
+ catch(e){console.error(e.message);process.exitCode=1;}
 }
